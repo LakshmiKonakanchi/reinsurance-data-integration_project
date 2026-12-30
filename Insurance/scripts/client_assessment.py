@@ -1,39 +1,3 @@
-"""
-Munich Re – Life Insurance File Assessment Pipeline
-===================================================
-
-A single-file version of Stages 1–12.
-
-Install dependencies:
-    pip install pandas openpyxl pdfplumber
-    # Optional, only if you need legacy .xls files:
-    pip install xlrd
-
-Recommended project structure:
-    munich_re_project/
-        data/
-        output/
-        logs/
-        munich_re_assessment.py
-
-Run the complete assessment:
-    python munich_re_assessment.py
-
-Use a different input folder:
-    python munich_re_assessment.py --data-dir "D:/MunichRe/data"
-
-Change expected records per source file:
-    python munich_re_assessment.py --expected-records 1000
-
-Run selected stages:
-    python munich_re_assessment.py --stages inventory profile extract consolidate quality reconcile layout failures
-
-Notes:
-- Source files are never modified.
-- Extraction outputs are standardised, but source values are not silently corrected.
-- Exceptions are reported for review.
-- PDF table extraction depends on the layout of each client's PDF.
-"""
 
 from __future__ import annotations
 
