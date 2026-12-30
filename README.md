@@ -1,36 +1,39 @@
 # Life Insurance Data Integration, Reconciliation & Analytics Platform
 
-## Project Overview:
+## Project Overview
 
 This project demonstrates an end-to-end Python-based data integration solution for processing life insurance data received from multiple clients in different file formats.
+
 The objective is to simulate real-world insurance data engineering challenges, including file assessment, data ingestion, extraction, standardisation, data quality validation, reconciliation and exception handling.
+
 The project uses synthetic life insurance datasets for learning and portfolio demonstration purposes.
 
-## Business Problem:
+## Business Problem
 
 Insurance organisations receive data from multiple clients and external partners in different formats and structures. These files may contain:
-  
-  - Different column names and data layouts.
-  - Missing or invalid values.
-  - Inconsistent date and number formats.
-  - Duplicate records.
-  - Unreadable or corrupted files.
-  - Changes in file structures between submissions.
+
+- Different column names and data layouts.
+- Missing or invalid values.
+- Inconsistent date and number formats.
+- Duplicate records.
+- Unreadable or corrupted files.
+- Changes in file structures between submissions.
 
 Manually processing these files can be time-consuming and can introduce data quality issues.
+
 This project demonstrates how Python can automate the ingestion and assessment process.
 
-## Project Objectives:
+## Project Objectives
 
-  - Automate the inventory of incoming client files.
-  - Profile CSV files and inspect Excel structures.
-  - Extract data from CSV, Excel, TXT and PDF files.
-  - Standardise different source layouts into a common data structure.
-  - Capture source file and extraction metadata.
-  - Identify missing, invalid and inconsistent records.
-  - Perform source-to-target reconciliation.
-  - Generate data quality and exception reports.
-  - Maintain traceability through logging and source metadata.
+- Automate the inventory of incoming client files.
+- Profile CSV files and inspect Excel structures.
+- Extract data from CSV, Excel, TXT and PDF files.
+- Standardise different source layouts into a common data structure.
+- Capture source file and extraction metadata.
+- Identify missing, invalid and inconsistent records.
+- Perform source-to-target reconciliation.
+- Generate data quality and exception reports.
+- Maintain traceability through logging and source metadata.
 
 ## Technologies Used
 
