@@ -186,48 +186,6 @@ The pipeline generates reports and consolidated datasets, including:
 - File readability assessment report.
 - Execution logs.
 
-## How to Run the Project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/life-insurance-data-integration-platform.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd life-insurance-data-integration-platform
-```
-
-### 3. Create a virtual environment
-
-```bash
-python3 -m venv ds_env
-```
-
-### 4. Activate the environment
-
-```bash
-source ds_env/bin/activate
-```
-
-### 5. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 6. Configure the input data directory
-
-Place the synthetic input files in the expected data directory structure.
-
-### 7. Execute the pipeline
-
-Run the Python scripts in the correct stage order, beginning with file inventory and profiling.
-
-Alternatively, open the Jupyter Notebook in VS Code and execute the stages sequentially.
-
 ## Key Learning Outcomes
 
 This project demonstrates practical experience in:
