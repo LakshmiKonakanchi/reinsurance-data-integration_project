@@ -1,0 +1,1001 @@
+﻿ClientCode,ClientName,PolicyNumber,InsuredFirstName,InsuredLastName,ProductType,PolicyStatus,InceptionDate,ReportDate,PremiumAmount,Currency,PaymentFrequency,BrokerCode,BranchCode,TransactionReference,TransactionDate,SourceSystem,SourceFile
+C006,FirstHarbour Assurance,C006-451684,Aarav,Patel,Term Life,Paid Up,2022-11-30,2026-11-30,932.64,EUR,Quarterly,BR0058,010,TX-C006-0000001,2026-10-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-208219,Thandi,Wilson,Group Life,Pending,2016-06-23,2026-11-30,"EUR 5,633.69",EUR,Annual,BR0075,021,TX-C006-0000002,2026-10-02,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-987431,Mia,Wilson,Whole Life,Pending,2023-02-16,2026-11-30,7988.83,EUR,Quarterly,BR0071,002,TX-C006-0000003,2026-11-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-156117,Ethan,Patel,Credit Life,Lapsed,2024-05-24,2026-11-30,4716.41,EUR,Semi-Annual,BR0028,004,TX-C006-0000004,2026-11-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-779048,Noah,Khan,Term Life,Active,2016-12-29,2026-11-30,1435.85,EUR,Annual,BR0074,030,TX-C006-0000005,2026-11-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-218933,Mia,Singh,Universal Life,Active,2019-01-01,2026-11-30,4826.99,EUR,Semi-Annual,BR0096,021,TX-C006-0000006,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-564763,Priya,Smith,Universal Life,Active,2016-11-08,2026-11-30,4529.43,EUR,Quarterly,BR0022, 005,TX-C006-0000007,2026-10-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-140016,Amara,Pillay,Whole Life,Active,2022-03-15,2026-11-30,6728.35,EUR,Monthly,BR0057,018,,2026-10-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-429714,Thandi,Pillay,Term Life,Lapsed,2014-04-23,2026-11-30,1498.81,EUR,Quarterly,BR0102,037,TX-C006-0000009,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-562716,Isla,Patel,Universal Life,Surrendered,2019-02-09,2026-11-30,1580.61,EUR,Quarterly,BR0012,030,TX-C006-0000010,2026-10-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-991327,Isla,Jones,Whole Life,Active,2022-04-13,2026-11-30,270.06,EUR,Semi-Annual,BR0070,019,TX-C006-0000011,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-797354,Mia,Pillay,Whole Life,Active,2010-10-31,2026-11-30,5019.42,EUR,Semi-Annual,BR0074,008,TX-C006-0000012,2026-10-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-745467,Ethan,Clark,Group Life,Active,2015-04-17,2026-11-30,3869.30,EUR,Semi-Annual,BR0059, 039,TX-C006-0000013,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-762429,Aarav,Jones,Whole Life,Pending,2023-05-18,2026-11-30,683.34,EUR,Semi-Annual,BR0068,020,TX-C006-0000014,2026-10-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-640232,Aisha,Singh,Whole Life,Active,2013-03-13,2026-11-30,6177.06,EUR,Semi-Annual,BR0022,015,TX-C006-0000015,2026-11-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-581840,Arjun,Smith,Term Life,Active,2025-07-26,2026-11-30,1063.48,EUR,Quarterly,BR0018,039,TX-C006-0000016,2026-10-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-796135,Aarav,Mokoena,Group Life,Active,2014-05-29,2026-11-30,6603.46,EUR,Quarterly,BR0063,025,TX-C006-0000017,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-775070,Noah,Chen,Term Life,Active,2022-02-18,2026-11-30,1103.69,EUR,Quarterly,BR0141,017,TX-C006-0000018,2026-11-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-525441,Aisha,Pillay,Term Life,Active,2019-04-05,2026-11-30,4330.80,EUR,Quarterly,BR0023,015,TX-C006-0000019,2026-10-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-823058,Grace,Wilson,Universal Life,Lapsed,2013-10-11,2026-11-30,4368.59,EUR,Semi-Annual,BR0067,017,TX-C006-0000020,2026-10-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-462113,Ethan,Jones,Whole Life,Active,2019-06-27,2026-11-30,4307.94,EUR,Quarterly,BR0015,030,TX-C006-0000021,2026-10-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-921794,Mia,Clark,Endowment,Active,2016-04-15,2026-11-30,7414.33,EUR,Annual,BR0033,025,TX-C006-0000022,2026-11-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-980829,Oliver,Adams,Credit Life,Paid Up,16/02/2018,2026-11-30,3573.38,EUR,Annual,BR0052,011,TX-C006-0000023,2026-11-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-707858,Liam,Patel,Group Life,Active,2024-01-16,2026-11-30,4941.57,EUR,Monthly,BR0020,034,TX-C006-0000024,2026-10-27,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-640737,Ethan,Singh,Universal Life,Pending,2010-11-21,2026-11-30,4784.83,EUR,Quarterly,BR0027,027,TX-C006-0000025,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-214342,Mia,Jones,Universal Life,Active,2017-06-02,2026-11-30,793.17,EUR,Annual,BR0100,036,TX-C006-0000026,2026-11-08,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-478677,Amara,Adams,Whole Life,Paid Up,2016-12-10,2026-11-30,,EUR,Monthly,BR0111,029,TX-C006-0000027,2026-10-31,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-192296,Mia,Naidoo,Whole Life,Active,2021-10-05,2026-11-30,5269.42,EUR,Semi-Annual,BR0134,037,TX-C006-0000028,2026-11-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-816140,Zara,Dlamini,Whole Life,Active,2018-03-03,2026-11-30,7630.04,EUR,Quarterly,BR0008,037,TX-C006-0000029,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-627840,Aarav,Jones,Term Life,Active,2016-12-02,2026-11-30,8264.63,EUR,Monthly,BR0074,037,TX-C006-0000030,2026-10-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-620041,Isla,Taylor,Endowment,Paid Up,2015-12-18,2026-11-30,8046.46,EUR,Annual,BR0095,001,TX-C006-0000031,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-266887,Oliver,Naidoo,Term Life,Paid Up,2010-11-20,2026-11-30,4001.10,EUR,Quarterly,BR0065,009,TX-C006-0000032,2026-11-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-161175,Mia,Wilson,Endowment,Active,2015-04-07,2026-11-30,2618.42,EUR,Annual,BR0031,006,TX-C006-0000033,2026-11-17,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-111080,Ethan,Chen,Whole Life,Lapsed,2013-04-26,2026-11-30,4126.56,EUR,Annual,BR0064,041,TX-C006-0000034,2026-10-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-992826,Liam,Khan,Group Life,Active,2011-06-14,2026-11-30,1773.14,EUR,Quarterly,BR0042,024,TX-C006-0000035,2026-10-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-209830,Noah,Mokoena,Universal Life,Lapsed,2013-03-03,2026-11-30,5757.45,EUR,Monthly,BR0129,018,TX-C006-0000036,2026-10-28,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-534468,Grace,Brown,Universal Life,Paid Up,2011-06-22,2026-11-30,793.89,EUR,Annual,BR0085,022,TX-C006-0000037,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-623135,Ethan,Mokoena,Whole Life,Active,2024-09-02,2026-11-30,1901.95,EUR,Semi-Annual,BR0046,022,TX-C006-0000038,2026-11-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-516871,Arjun,Singh,Whole Life,Active,2024-07-18,2026-11-30,6421.49,EUR,Quarterly,BR0110,017,TX-C006-0000039,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-924912,Isla,Khan,Credit Life,Active,2022-07-18,2026-11-30,8489.82,EUR,Annual,BR0022,017,TX-C006-0000040,2026-10-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-489602,Priya,Adams,Endowment,Active,2017-04-12,2026-11-30,2988.90,EUR,Monthly,BR0149,040,TX-C006-0000041,2026-11-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-154238,Aarav,Singh,Endowment,Active,2018-07-02,2026-11-30,426.23,EUR,Monthly,BR0146,043,TX-C006-0000042,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-473953,Thandi,Taylor,Credit Life,Active,2023-11-16,2026-11-30,6492.21,EUR,Monthly,BR0142,019,TX-C006-0000043,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-164535,Isla,Clark,Term Life,Active,2018-09-14,2026-11-30,7201.68,EUR,Monthly,BR0137,045,TX-C006-0000044,2026-10-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-670498,Mia,Martin,Group Life,Active,2010-01-23,2026-11-30,,EUR,Monthly,BR0063,031,TX-C006-0000045,2026-11-30,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-596579,Amara,Clark,Whole Life,Pending,2015-12-18,2026-11-30,6924.72,EUR,Monthly,BR0079,012,TX-C006-0000046,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-539929,Thandi,Khan,Term Life,Active,2015-06-06,2026-11-30,7732.51,EUR,Semi-Annual,BR0090,012,TX-C006-0000047,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-577863,Aisha,Mokoena,Whole Life,Active,2022-03-04,2026-11-30,7710.51,EUR,Annual,BR0027,004,TX-C006-0000048,2026-11-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-423931,Zara,Chen,Credit Life,Paid Up,2011-06-21,2026-11-30,5302.41,EUR,Annual,BR0096,027,TX-C006-0000049,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-425288,Lucas,Patel,Term Life,Lapsed,2024-02-06,2026-11-30,7723.85,EUR,Quarterly,BR0021,023,TX-C006-0000050,2026-11-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-971373,Amara,Naidoo,Credit Life,Active,2012-08-15,2026-11-30,465.37,EUR,Semi-Annual,BR0031,006,TX-C006-0000051,2026-10-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-353060,Zara,Adams,Group Life,Active,2020-10-03,2026-11-30,1918.68,EUR,Monthly,BR0148,038,TX-C006-0000052,2026-10-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-714940,Priya,Brown,Group Life,Active,2023-09-12,2026-11-30,7387.55,EUR,Annual,BR0125,039,TX-C006-0000053,2026-10-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-583818,Aarav,Adams,Credit Life,Active,2012-12-09,2026-11-30,8080.68,EUR,Semi-Annual,BR0116,038,TX-C006-0000054,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-801999,Grace,Chen,Credit Life,Actve,2017-05-20,2026-11-30,7270.06,EUR,Monthly,BR0073,030,TX-C006-0000055,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-771683,Arjun,Chen,Group Life,Active,2012-05-14,2026-11-30,2477.75,EUR,Annual,BR0022,034,TX-C006-0000056,2026-10-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-622521,Isla,Pillay,Universal Life,Active,2013-11-05,2026-11-30,4193.64,EUR,Quarterly,BR0001,041,TX-C006-0000057,2026-11-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-657145,Liam,Adams,Credit Life,Active,2015-05-23,2026-11-30,8125.33,EUR,Quarterly,BR0031,043,TX-C006-0000058,2026-11-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-413758,Aisha,Brown,Term Life,In Force,2021-03-16,2026-11-30,5524.83,EUR,Semi-Annual,BR0008,001,TX-C006-0000059,2026-11-12,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-394752,Amara,Clark,Group Life,Active,2025-09-11,2026-11-30,4756.11,EUR,Semi-Annual,BR0033,003,TX-C006-0000060,2026-11-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-326863,Aisha,Patel,Credit Life,Paid Up,2016-11-24,2026-11-30,5656.33,EUR,Annual,BR0030,009,TX-C006-0000061,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-291372,Zara,Pillay,Endowment,Active,2010-01-11,2026-11-30,631.79,EUR,Monthly,BR0016,025,TX-C006-0000062,2026-11-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-287361,Zara,Naidoo,Universal Life,Pending,2018-03-10,2026-11-30,7128.25,EUR,Quarterly,BR0008,031,TX-C006-0000063,2026-11-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-584484,Oliver,Wilson,Endowment,Lapsed,2014-07-24,2026-11-30,3747.25,EUR,Monthly,BR0051,014,TX-C006-0000064,2026-10-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-443199,Grace,Mokoena,Term Life,Active,2023-08-24,2026-11-30,4384.13,EUR,Semi-Annual,BR0011,014,TX-C006-0000065,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-763451,Thandi,Naidoo,Endowment,In Force,2024-04-15,2026-11-30,2717.42,EUR,Monthly,BR0145,012,TX-C006-0000066,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-319730,Priya,Patel,Credit Life,Active,2015-01-19,2026-11-30,2608.32,EUR,Quarterly,BR0049,002,TX-C006-0000067,2026-11-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-778475,Mia,Pillay,Whole Life,Lapsed,2014-05-07,2026-11-30,3518.00,EUR,Monthly,BR0059,045,TX-C006-0000068,2026-11-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-575717,Daniel,Wilson,Whole Life,Paid Up,2013-08-19,2026-11-30,1116.76,EUR,Annual,BR0075,037,TX-C006-0000069,2026-10-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-593971,Isla,Mokoena,Credit Life,In Force,2024-02-19,2026-11-30,7320.79,EUR,Annual,BR0107,027,TX-C006-0000070,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-256230,Daniel,Clark,Endowment,Pending,2013-04-28,2026-11-30,1133.44,EUR,Quarterly,BR0052,009,TX-C006-0000071,2026-10-12,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-386411,Aisha,Pillay,Universal Life,Active,2024-01-07,2026-11-30,6556.63,EUR,Monthly,BR0063,009,TX-C006-0000072,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-553195,Ethan,Adams,Whole Life,Active,2019-11-09,2026-11-30,6930.72,EUR,Quarterly,BR0066,022,TX-C006-0000073,2026-11-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-182272,Grace,Taylor,Credit Life,Paid Up,2017-01-09,2026-11-30,3563.28,EUR,Monthly,BR0081,025,TX-C006-0000074,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-412853,Priya,Martin,Term Life,Active,2017-03-14,2026-11-30,6912.36,EUR,Annual,BR0094,004,TX-C006-0000075,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-487379,Arjun,Jones,Whole Life,Active,2015-12-15,2026-11-30,7537.86,EUR,Monthly,BR0131,033,TX-C006-0000076,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-909149,Aarav,Pillay,Term Life,Active,2024-06-25,2026-11-30,6843.52,EUR,Annual,BR0040,030,TX-C006-0000077,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-132231,Ethan,Smith,Term Life,Active,2016-04-14,2026-11-30,3555.00,EUR,Annual,BR0024,033,TX-C006-0000078,2026-10-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-170602,Grace,Jones,Credit Life,Active,2013-07-19,2026-11-30,6508.87,EUR,Annual,BR0073,012,TX-C006-0000079,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-546292,Mia,Wilson,Term Life,Surrendered,2019-09-12,2026-11-30,"EUR 7,452.36",EUR,Quarterly,BR0088,025,TX-C006-0000080,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-358585,Aisha,Jones,Universal Life,Active,2021-03-09,2026-11-30,4802.98,EUR,Quarterly,BR0134,044,TX-C006-0000081,2026-10-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-435697,Isla,Brown,Group Life,Lapsed,2021-02-16,2026-11-30,5738.14,EUR,Quarterly,BR0138,045,TX-C006-0000082,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-766385,Thandi,Martin,Group Life,Active,2015-10-17,2026-11-30,8279.22,EUR,Quarterly,BR0053,031,TX-C006-0000083,2026-10-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-260143,Oliver,Wilson,Endowment,Active,2021-02-25,2026-11-30,6728.61,EUR,Semi-Annual,BR0008,031,TX-C006-0000084,2026-11-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-720306,Thandi,Khan,Endowment,Pending,2014-09-27,2026-11-30,3157.44,EUR,Semi-Annual,BR0106,029,TX-C006-0000085,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-858494,Liam,Smith,Credit Life,Active,2021-02-14,2026-11-30,5735.53,EUR,Quarterly,BR0059,013,TX-C006-0000086,2026-10-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-373925,Mia,Brown,Whole Life,In Force,2011-06-18,2026-11-30,4032.37,EUR,Monthly,BR0141,011,TX-C006-0000087,2026-10-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-728570,Oliver,Adams,Endowment,In Force,2016-11-08,2026-11-30,4316.49,EUR,Annual,BR0116,030,TX-C006-0000088,2026-10-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-500843,Isla,Brown,Term Life,Active,2020-05-07,2026-11-30,6148.78,EUR,Quarterly,BR0116,003,TX-C006-0000089,2026-10-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-345624,Aisha,Singh,Endowment,Paid Up,2019-01-11,2026-11-30,2907.53,EUR,Quarterly,BR0056,031,TX-C006-0000090,2026-10-11,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-993784,Aisha,Clark,Group Life,Active,2016-10-28,2026-11-30,4913.11,EUR,Quarterly,BR0036,005,TX-C006-0000091,2026-11-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-519098,Daniel,Clark,Endowment,In Force,2012-04-02,2026-11-30,385.14,EUR,Monthly,BR0051,015,TX-C006-0000092,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-383766,Daniel,Pillay,Credit Life,Active,2022-08-05,2026-11-30,4850.48,EUR,Semi-Annual,BR0076,016,TX-C006-0000093,2026-10-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-410566,Zara,Dlamini,Whole Life,In Force,2023-10-23,2026-11-30,3271.40,EUR,Semi-Annual,BR0005,045,TX-C006-0000094,2026-10-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-812810,Aarav,Jones,Whole Life,Active,2022-12-27,2026-11-30,1078.20,EUR,Monthly,BR0145,017,TX-C006-0000095,2026-11-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-125816,Oliver,Mokoena,Universal Life,Active,2015-04-16,2026-11-30,4696.92,EUR,Annual,BR0024,042,TX-C006-0000096,2026-10-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-168682,Aarav,Pillay,Group Life,Active,2013-07-13,2026-11-30,349.84,EUR,Monthly,BR0116,028,TX-C006-0000097,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-611559,Liam,Adams,Universal Life,Active,2025-04-28,2026-11-30,3245.57,EUR,Semi-Annual,BR0037,029,TX-C006-0000098,2026-10-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-956948,Noah,Mokoena,Universal Life,Active,2019-12-17,2026-11-30,7865.16,EUR,Annual,BR0005,005,TX-C006-0000099,2026-10-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-112854,Thandi,Wilson,Universal Life,Surrendered,2015-02-11,2026-11-30,2098.81,EUR,Quarterly,BR0057,001,TX-C006-0000100,2026-10-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-165404,Zara,Dlamini,Whole Life,Active,2018-04-04,2026-11-30,1772.46,EUR,Quarterly,BR0134,019,TX-C006-0000101,2026-10-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-858694,Aisha,Martin,Term Life,Actve,2014-07-26,2026-11-30,7489.60,EUR,Annual,BR0086,001,TX-C006-0000102,2026-10-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-475908,Lucas,Adams,Credit Life,Active,2013-01-19,2026-11-30,7777.85,EUR,Annual,BR0074,038,TX-C006-0000103,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-566950,Aarav,Smith,Universal Life,Active,2011-05-31,2026-11-30,4761.08,EUR,Quarterly,BR0052,033,TX-C006-0000104,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-519216,Lucas,Naidoo,Term Life,Paid Up,2019-09-29,2026-11-30,607.33,EUR,Monthly,BR0109,012,TX-C006-0000105,2026-10-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-628651,Thandi,Khan,Credit Life,Active,2024-09-28,2026-11-30,2354.70,EUR,Annual,BR0013,039,TX-C006-0000106,2026-11-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-663280,Isla,Patel,Group Life,Active,2021-03-14,2026-11-30,3635.58,EUR,Semi-Annual,BR0102,014,TX-C006-0000107,2026-11-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-316610,Liam,Wilson,Credit Life,Paid Up,2011-07-18,2026-11-30,5474.02,EUR,Monthly,BR0006,009,TX-C006-0000108,2026-11-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-952828,Aarav,Jones,Credit Life,Active,2011-03-03,2026-11-30,6963.97,EUR,Annual,BR0094,026,TX-C006-0000109,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-912447,Ethan,Taylor,Whole Life,Paid Up,2022-08-05,2026-11-30,7714.78,EUR,Quarterly,BR0055,016,TX-C006-0000110,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-638153,Priya,Martin,Universal Life,Active,2020-07-07,2026-11-30,"5,725.76",EUR,Annual,BR0091,016,TX-C006-0000111,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-633642,Arjun,Jones,Group Life,Pending,2014-07-15,2026-11-30,8163.04,EUR,Annual,BR0129,038,TX-C006-0000112,2026-11-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-176889,Aarav,Clark,Endowment,Surrendered,2018-08-14,2026-11-30,6560.01,EUR,Semi-Annual,BR0020,018,TX-C006-0000113,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-200949,Lucas,Mokoena,Universal Life,Active,2025-09-05,2026-11-30,3096.26,EUR,Quarterly,BR0020,032,TX-C006-0000114,2026-11-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-521102,Aisha,Naidoo,Credit Life,Surrendered,2023-03-18,2026-11-30,3150.39,EUR,Annual,BR0091,004,TX-C006-0000115,2026-10-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-319164,Oliver,Chen,Term Life,Active,2016-12-03,2026-11-30,8061.43,EUR,Monthly,BR0135,017,TX-C006-0000116,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-847661,Oliver,Smith,Credit Life,Active,2024-12-28,2026-11-30,4921.06,EUR,Semi-Annual,BR0047,013,TX-C006-0000117,2026-11-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-691116,Isla,Wilson,Group Life,Paid Up,2025-10-26,2026-11-30,8444.99,EUR,Quarterly,BR0082,025,TX-C006-0000118,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-161024,Mia,Naidoo,Group Life,Active,2022-01-06,2026-11-30,1909.20,EUR,Annual,BR0124,038,TX-C006-0000119,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-379611,Oliver,Taylor,Universal Life,Paid Up,2016-03-06,2026-11-30,8020.51,EUR,Monthly,BR0017, 037,TX-C006-0000120,2026-11-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-937084,Amara,Martin,Term Life,Active,2017-03-14,2026-11-30,1407.80,EUR,Semi-Annual,BR0074,006,TX-C006-0000121,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-306203,Mia,Jones,Endowment,Active,2022-05-07,2026-11-30,631.45,EUR,Quarterly,BR0100,021,TX-C006-0000122,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-949114,Aisha,Clark,Whole Life,Active,2022-03-21,2026-11-30,1821.58,EUR,Annual,BR0065,044,TX-C006-0000123,2026-10-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-946310,Ethan,Wilson,Endowment,Paid Up,2015-06-20,2026-11-30,7201.33,EUR,Quarterly,BR0097,035,TX-C006-0000124,2026-10-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-218055,Isla,Khan,Credit Life,Active,2019-04-15,2026-11-30,4277.76,EUR,Semi-Annual,BR0061,039,TX-C006-0000125,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-284785,Mia,Brown,Term Life,Active,2013-03-07,2026-11-30,335.01,EUR,Annual,BR0071,022,TX-C006-0000126,2026-10-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-732183,Aarav,Smith,Term Life,Active,2017-05-24,2026-11-30,8110.56,EUR,Annual,BR0088,015,TX-C006-0000127,2026-10-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-251215,Lucas,Singh,Group Life,Active,2021-09-16,2026-11-30,1398.62,EUR,Monthly,BR0045,010,TX-C006-0000128,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-550657,Amara,Martin,Endowment,Active,2014-12-29,2026-11-30,3304.58,EUR,Monthly,BR0060,009,TX-C006-0000129,2026-10-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-880805,Arjun,Khan,Endowment,Active,2013-10-11,2026-11-30,6107.11,EUR,Semi-Annual,BR0060,004,TX-C006-0000130,2026-10-04,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-846560,Zara,Singh,Universal Life,Active,2022-12-26,2026-11-30,4489.21,EUR,Monthly,BR0118,029,TX-C006-0000131,2026-11-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-107079 ,Noah,Brown,Endowment,Pending,2013-10-20,2026-11-30,3271.59,EUR,Monthly,BR0063,019,TX-C006-0000132,2026-11-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-488448,Zara,Adams,Group Life,Active,2018-02-13,2026-11-30,6729.67,EUR,Quarterly,BR0060,031,TX-C006-0000133,2026-10-31,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-695774,Aisha,Adams,Universal Life,Active,2011-05-17,2026-11-30,1297.71,EUR,Annual,BR0069,011,TX-C006-0000134,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-876029,Grace,Clark,Group Life,In Force,2015-02-08,2026-11-30,5862.79,EUR,Annual,BR0057,013,TX-C006-0000135,2026-10-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-824357,Thandi,Smith,Endowment,Pending,2022-10-22,2026-11-30,256.87,EUR,Monthly,BR0118,009,TX-C006-0000136,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-115880,Liam,Chen,Credit Life,Pending,2010-11-22,2026-11-30,2341.41,EUR,Annual,BR0112,027,TX-C006-0000137,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-888779,Noah,Martin,Credit Life,Pending,2012-02-16,2026-11-30,7991.66,EUR,Annual,BR0145,009,TX-C006-0000138,2026-10-05,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-320646,Ethan,Naidoo,Whole Life,Active,2016-08-17,2026-11-30,4840.84,EUR,Annual,BR0115,025,TX-C006-0000139,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-301288,Mia,Naidoo,Whole Life,Active,2023-09-06,2026-11-30,754.92,EUR,Semi-Annual,BR0087,010,TX-C006-0000140,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-388621,Aisha,Brown,Endowment,Active,2024-07-30,2026-11-30,3602.66,EUR,Quarterly,BR0126,044,TX-C006-0000141,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-471062,Aisha,Taylor,Group Life,Pending,2019-04-03,2026-11-30,7858.73,EUR,Monthly,BR0037,037,TX-C006-0000142,2026-10-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-597996,Noah,Singh,Endowment,Active,2015-04-16,2026-11-30,4991.88,EUR,Annual,BR0113,009,TX-C006-0000143,2026-10-17,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-174225,Noah,Taylor,Universal Life,Paid Up,2019-09-19,2026-11-30,4947.40,EUR,Semi-Annual,BR0022,023,TX-C006-0000144,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-309284,Zara,Clark,Whole Life,Active,2013-05-13,2026-11-30,,EUR,Monthly,BR0045,005,TX-C006-0000145,2026-10-31,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-233560,Noah,Khan,Universal Life,Active,2018-03-26,2026-11-30,4121.53,EUR,Monthly,BR0072,010,,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-247982,Lucas,Pillay,Endowment,Active,2016-07-23,2026-11-30,1791.25,EUR,Quarterly,BR0149,036,TX-C006-0000147,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-555176,Priya,Taylor,Whole Life,Active,2016-06-21,2026-11-30,8101.26,EUR,Quarterly,BR0043,022,TX-C006-0000148,2026-10-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-346389,Lucas,Taylor,Term Life,Active,2020-04-13,2026-11-30,4707.10,EUR,Quarterly,BR0050,004,TX-C006-0000149,2026-11-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-951220,Isla,Brown,Term Life,Active,2020-06-24,2026-11-30,754.17,EUR,Monthly,BR0014,045,TX-C006-0000150,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-596053,Arjun,Dlamini,Whole Life,Active,2013-01-12,2026-11-30,4139.93,EUR,Monthly,BR0064,045,TX-C006-0000151,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-365579,Ethan,Clark,Whole Life,Active,2017-04-22,2026-11-30,,EUR,Monthly,BR0149,006,TX-C006-0000152,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-895815,Oliver,Naidoo,Universal Life,Active,2015-07-12,2026-11-30,2740.85,EUR,Annual,BR0036,024,TX-C006-0000153,2026-11-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-244733,Lucas,Pillay,Endowment,Active,2012-06-25,2026-11-30,3608.45,EUR,Quarterly,BR0131,040,TX-C006-0000154,2026-10-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-447266,Daniel,Singh,Credit Life,Active,2020-01-16,2026-11-30,4275.04,EUR,Semi-Annual,BR0091, 015,TX-C006-0000155,2026-11-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-603936,Daniel,Mokoena,Group Life,Active,2024-04-06,2026-11-30,991.01,EUR,Annual,BR0016, 020,TX-C006-0000156,2026-10-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-953097,Liam,Singh,Whole Life,Pending,2010-08-16,2026-11-30,1169.11,EUR,Semi-Annual,BR0148,009,TX-C006-0000157,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-140853,Liam,Naidoo,Endowment,Active,2018-07-01,2026-11-30,2718.02,EUR,Semi-Annual,BR0007,045,TX-C006-0000158,2026-11-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-332963,Daniel,Adams,Group Life,Active,2010-02-16,2026-11-30,3075.95,EUR,Semi-Annual,BR0048,024,TX-C006-0000159,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-275318,Liam,Singh,Term Life,In Force,2023-08-21,2026-11-30,7758.03,EUR,Quarterly,BR0085,043,TX-C006-0000160,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-944192,Priya,Adams,Term Life,Active,2018-03-20,2026-11-30,2360.06,EUR,Annual,BR0025,008,TX-C006-0000161,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-134106,Liam,Pillay,Universal Life,Active,2017-02-18,2026-11-30,4809.68,EUR,Quarterly,BR0064,029,TX-C006-0000162,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-389275,Mia,Smith,Group Life,Active,2025-09-28,2026-11-30,7892.96,EUR,Quarterly,BR0065,001,TX-C006-0000163,2026-10-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-256348,Zara,Adams,Group Life,Lapsed,2019-06-10,2026-11-30,3781.64,EUR,Annual,BR0049,024,TX-C006-0000164,2026-10-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-737697,Daniel,Mokoena,Credit Life,Active,2013-03-09,2026-11-30,2716.27,EUR,Annual,BR0032,045,TX-C006-0000165,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-883988,Mia,Taylor,Endowment,Active,2019-11-15,2026-11-30,6196.57,EUR,Quarterly,BR0027,029,TX-C006-0000166,2026-11-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-594951,Aarav,Martin,Endowment,In Force,2017-10-28,2026-11-30,8044.72,EUR,Monthly,BR0122,003,TX-C006-0000167,2026-11-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-183135,Isla,Brown,Universal Life,Active,2025-07-25,2026-11-30,7326.40,EUR,Monthly,BR0088,028,TX-C006-0000168,2026-11-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-477213,Zara,Chen,Whole Life,Active,2016-10-16,2026-11-30,1881.25,EUR,Annual,BR0139,040,TX-C006-0000169,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-224017,Grace,Smith,Whole Life,Active,31/13/2024,2026-11-30,6861.28,EUR,Semi-Annual,BR0034,020,TX-C006-0000170,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-629539,Amara,Chen,Term Life,Lapsed,2015-08-21,2026-11-30,4161.18,EUR,Semi-Annual,BR0069,006,TX-C006-0000171,2026-10-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-415541,Priya,Pillay,Group Life,Lapsed,31/13/2024,2026-11-30,2663.49,EUR,Monthly,BR0062,002,TX-C006-0000172,2026-10-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-210880,Isla,Chen,Credit Life,Active,2012-04-16,2026-11-30,2817.52,EUR,Monthly,BR0054,027,TX-C006-0000173,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-697050,Grace,Khan,Group Life,Paid Up,2015-09-04,2026-11-30,6760.12,EUR,Annual,BR0023,037,TX-C006-0000174,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-340466,Ethan,Wilson,Credit Life,Paid Up,2013-04-09,2026-11-30,690.83,EUR,Annual,BR0092,040,TX-C006-0000175,2026-10-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-261649,Oliver,Patel,Universal Life,Active,2014-06-06,2026-11-30,6370.10,EUR,Annual,BR0035,041,TX-C006-0000176,2026-10-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-586639,Mia,Smith,Whole Life,Active,2019-03-24,2026-11-30,5534.45,EUR,Semi-Annual,BR0093,008,TX-C006-0000177,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-149408,Mia,Brown,Credit Life,Paid Up,2021-06-16,2026-11-30,493.95,EUR,Annual,BR0126,039,TX-C006-0000178,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-302650,Oliver,Taylor,Credit Life,Active,2013-08-14,2026-11-30,7065.12,EUR,Annual,BR0098, 003,TX-C006-0000179,2026-11-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-828509,Noah,Singh,Group Life,In Force,2022-04-24,2026-11-30,,EUR,Monthly,BR0103,021,TX-C006-0000180,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-582200,Amara,Brown,Group Life,Paid Up,2015-05-14,2026-11-30,2733.60,EUR,Quarterly,BR0050,001,TX-C006-0000181,2026-10-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-935489,Amara,Wilson,Group Life,Active,2025-02-14,2026-11-30,2333.18,EUR,Monthly,BR0072,041,TX-C006-0000182,2026-10-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-169819,Priya,Dlamini,Credit Life,In Force,2021-05-05,2026-11-30,6821.03,EUR,Annual,BR0078,044,TX-C006-0000183,2026-11-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-791521,Ethan,Taylor,Term Life,Active,31/13/2024,2026-11-30,2092.04,EUR,Annual,BR0112,035,TX-C006-0000184,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-456497,Lucas,Pillay,Universal Life,Active,2019-11-28,2026-11-30,4209.13,EUR,Semi-Annual,BR0001,032,TX-C006-0000185,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-738077,Aarav,Taylor,Universal Life,Lapsed,2014-12-01,2026-11-30,3582.34,EUR,Quarterly,BR0040,034,TX-C006-0000186,2026-11-11,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-469449,Aisha,Wilson,Credit Life,Active,2019-06-08,2026-11-30,1388.56,EUR,Semi-Annual,BR0029,015,TX-C006-0000187,2026-10-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-291631,Lucas,Dlamini,Whole Life,Lapsed,2025-05-08,2026-11-30,5597.76,EUR,Monthly,BR0036,035,TX-C006-0000188,2026-11-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-565337,Zara,Brown,Group Life,Lapsed,2018-06-13,2026-11-30,5507.08,EUR,Annual,BR0127,026,TX-C006-0000189,2026-10-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-433420,Lucas,Patel,Term Life,Active,2022-03-14,2026-11-30,4667.58,EUR,Quarterly,BR0006,042,TX-C006-0000190,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-890662,Daniel,Smith,Whole Life,In Force,2013-09-29,2026-11-30,4715.54,EUR,Monthly,BR0075,026,TX-C006-0000191,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-472490,Priya,Brown,Endowment,Active,2022-07-14,2026-11-30,3727.74,EUR,Quarterly,BR0039,031,TX-C006-0000192,2026-10-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-195177,Aarav,Dlamini,Whole Life,In Force,2013-05-01,2026-11-30,4363.27,EUR,Quarterly,BR0081,040,TX-C006-0000193,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-447990,Daniel,Clark,Whole Life,Pending,2024-11-25,2026-11-30,5093.70,EUR,Annual,BR0139,019,TX-C006-0000194,2026-10-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-433042,Oliver,Mokoena,Endowment,Surrendered,2023-01-17,2026-11-30,2308.18,EUR,Semi-Annual,BR0078,033,TX-C006-0000195,2026-11-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-875039,Aarav,Smith,Group Life,In Force,2017-05-27,2026-11-30,546.34,EUR,Monthly,BR0049,037,TX-C006-0000196,2026-11-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-112252,Thandi,Dlamini,Group Life,Active,2015-02-05,2026-11-30,5682.02,EUR,Semi-Annual,BR0024,042,TX-C006-0000197,2026-11-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-271115,Liam,Khan,Credit Life,In Force,2011-05-27,2026-11-30,6918.28,EUR,Quarterly,BR0121,018,TX-C006-0000198,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-179397,Daniel,Pillay,Credit Life,Active,2015-03-14,2026-11-30,3752.79,EUR,Annual,BR0098,021,TX-C006-0000199,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-742733,Amara,Wilson,Universal Life,Active,2013-03-07,2026-11-30,1397.31,EUR,Monthly,BR0056,005,TX-C006-0000200,2026-11-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-943467,Daniel,Adams,Credit Life,Active,2018-08-31,2026-11-30,2980.99,EUR,Semi-Annual,BR0132,008,TX-C006-0000201,2026-10-31,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-882121,Grace,Brown,Universal Life,Active,2019-06-14,2026-11-30,3628.18,EUR,Annual,BR0100,005,TX-C006-0000202,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-784990,Lucas,Clark,Term Life,Active,2019-05-26,2026-11-30,1650.40,EUR,Quarterly,BR0148,001,TX-C006-0000203,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-999716,Liam,Patel,Endowment,Active,2012-04-19,2026-11-30,5255.71,EUR,Semi-Annual,BR0086,019,TX-C006-0000204,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-634386,Ethan,Martin,Group Life,Active,2019-06-05,2026-11-30,7262.33,EUR,Quarterly,BR0106,021,TX-C006-0000205,2026-11-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-139014,Aarav,Taylor,Group Life,Active,2020-11-25,2026-11-30,5530.85,EUR,Semi-Annual,BR0027,001,TX-C006-0000206,2026-11-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-429647,Oliver,Taylor,Term Life,Active,2023-03-04,2026-11-30,5147.75,EUR,Quarterly,BR0093,012,TX-C006-0000207,2026-10-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-197843,Daniel,Patel,Whole Life,Active,2016-03-23,2026-11-30,2937.68,EUR,Quarterly,BR0062,004,TX-C006-0000208,2026-10-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-144017,Oliver,Clark,Universal Life,Active,2023-08-31,2026-11-30,6236.93,EUR,Quarterly,BR0091,004,TX-C006-0000209,2026-11-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-810313,Mia,Jones,Universal Life,Active,2013-07-21,2026-11-30,6140.06,EUR,Monthly,BR0026,016,TX-C006-0000210,2026-11-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-856946,Thandi,Patel,Universal Life,Active,2024-05-28,2026-11-30,892.26,EUR,Annual,BR0046,028,TX-C006-0000211,2026-10-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-655999,Isla,Chen,Universal Life,Pending,2020-04-01,2026-11-30,2839.06,EUR,Monthly,BR0045,008,TX-C006-0000212,2026-11-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-456616,Lucas,Chen,Whole Life,Active,2021-08-12,2026-11-30,6784.80,EUR,Semi-Annual,BR0042,003,TX-C006-0000213,2026-10-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-972343,Aarav,Smith,Universal Life,Active,2010-06-27,2026-11-30,6254.36,EUR,Monthly,BR0119,027,TX-C006-0000214,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-144280,Arjun,Singh,Group Life,Paid Up,2022-01-05,2026-11-30,4483.02,EUR,Semi-Annual,BR0103,008,TX-C006-0000215,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-681635,Zara,Brown,Universal Life,Active,2012-11-30,2026-11-30,5262.59,EUR,Monthly,BR0068,033,TX-C006-0000216,2026-11-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-353983,Mia,Khan,Whole Life,Paid Up,2016-05-26,2026-11-30,3508.69,EUR,Annual,BR0110,031,TX-C006-0000217,2026-10-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-168140,Oliver,Taylor,Whole Life,Surrendered,2025-03-26,2026-11-30,3880.96,EUR,Semi-Annual,BR0025,040,TX-C006-0000218,2026-11-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-588926,Aisha,Brown,Endowment,Active,2024-09-19,2026-11-30,8498.47,EUR,Semi-Annual,BR0038,021,TX-C006-0000219,2026-11-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-484357,Isla,Pillay,Whole Life,In Force,31/13/2024,2026-11-30,,EUR,Annual,BR0095, 014,TX-C006-0000220,2026-10-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-695010,Thandi,Brown,Whole Life,Active,2013-09-22,2026-11-30,7177.69,EUR,Quarterly,BR0033,040,TX-C006-0000221,2026-10-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-755646,Lucas,Clark,Endowment,Actve,2019-11-21,2026-11-30,3922.91,EUR,Monthly,BR0025,021,TX-C006-0000222,2026-11-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-834989,Daniel,Mokoena,Credit Life,Actve,2017-02-20,2026-11-30,2549.19,EUR,Monthly,BR0131,040,TX-C006-0000223,2026-11-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-995120,Mia,Adams,Group Life,Active,2025-09-01,2026-11-30,1583.70,EUR,Annual,BR0057,005,TX-C006-0000224,2026-10-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-798575,Aarav,Chen,Group Life,In Force,2014-12-10,2026-11-30,2420.11,EUR,Annual,BR0128,035,TX-C006-0000225,2026-11-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-714019,Ethan,Naidoo,Group Life,Active,2018-09-22,2026-11-30,5509.45,EUR,Quarterly,BR0027,022,TX-C006-0000226,2026-10-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-787767,Grace,Mokoena,Universal Life,Active,2019-11-11,2026-11-30,5862.93,EUR,Annual,BR0092,032,TX-C006-0000227,2026-11-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-815124,Ethan,Brown,Credit Life,Paid Up,2023-05-09,2026-11-30,3871.65,EUR,Annual,BR0118,043,TX-C006-0000228,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-728454,Mia,Pillay,Group Life,Active,2024-12-25,2026-11-30,909.15,EUR,Annual,BR0036,029,TX-C006-0000229,2026-10-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-930392,Aisha,Smith,Universal Life,Paid Up,2010-05-11,2026-11-30,5288.75,EUR,Semi-Annual,BR0083,027,TX-C006-0000230,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-460225,Ethan,Chen,Endowment,Active,2021-05-02,2026-11-30,7323.82,EUR,Annual,BR0058,020,TX-C006-0000231,2026-10-02,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-565589,Oliver,Dlamini,Term Life,Active,2016-06-22,2026-11-30,4559.98,EUR,Annual,BR0060,016,TX-C006-0000232,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-879452,Daniel,Wilson,Endowment,Lapsed,2011-02-20,2026-11-30,4651.32,EUR,Monthly,BR0083,001,TX-C006-0000233,2026-10-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-153198,Lucas,Brown,Group Life,Lapsed,2025-06-27,2026-11-30,1503.43,EUR,Quarterly,BR0146,007,TX-C006-0000234,2026-10-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-250738,Oliver,Dlamini,Whole Life,In Force,2014-06-15,2026-11-30,4880.45,EUR,Annual,BR0123,022,TX-C006-0000235,2026-11-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-458787,Zara,Jones,Credit Life,Active,2013-06-01,2026-11-30,3070.40,EUR,Monthly,BR0132,020,TX-C006-0000236,2026-10-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-104690,Lucas,Clark,Credit Life,Active,2016-01-05,2026-11-30,5658.24,EUR,Annual,BR0009,017,TX-C006-0000237,2026-10-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-330290,Aarav,Smith,Whole Life,Paid Up,2025-11-05,2026-11-30,"EUR 4,260.45",EUR,Monthly,BR0040,013,TX-C006-0000238,2026-10-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-684324,Liam,Patel,Term Life,Paid Up,2012-02-29,2026-11-30,4919.74,EUR,Annual,BR0137,013,TX-C006-0000239,2026-11-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-211381,Lucas,Wilson,Endowment,Active,2018-04-13,2026-11-30,6451.36,EUR,Quarterly,BR0086,018,TX-C006-0000240,2026-10-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-843574,Noah,Wilson,Credit Life,Active,2021-12-08,2026-11-30,5306.54,EUR,Semi-Annual,BR0133,005,TX-C006-0000241,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-485412,Liam,Brown,Credit Life,Active,2014-07-21,2026-11-30,4610.59,EUR,Semi-Annual,BR0121,002,TX-C006-0000242,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-883869,Mia,Dlamini,Group Life,Active,2010-04-25,2026-11-30,825.77,EUR,Quarterly,BR0008,032,TX-C006-0000243,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-830339,Daniel,Mokoena,Universal Life,Active,2021-05-07,2026-11-30,3488.74,EUR,Annual,BR0051,018,TX-C006-0000244,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-505049,Daniel,Brown,Credit Life,Active,2014-03-22,2026-11-30,3691.08,EUR,Annual,BR0022,017,TX-C006-0000245,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-712278,Mia,Martin,Whole Life,Paid Up,2020-03-22,2026-11-30,3915.48,EUR,Annual,BR0050,026,TX-C006-0000246,2026-10-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-699160,Arjun,Singh,Credit Life,Surrendered,2020-10-28,2026-11-30,7651.73,EUR,Annual,BR0066,002,TX-C006-0000247,2026-11-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-506101,Grace,Adams,Universal Life,In Force,2010-12-21,2026-11-30,2792.24,EUR,Monthly,BR0042,035,TX-C006-0000248,2026-11-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-974076,Liam,Mokoena,Group Life,Active,2020-11-03,2026-11-30,5624.78,EUR,Quarterly,BR0108,035,TX-C006-0000249,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-235273,Isla,Patel,Whole Life,In Force,2014-08-05,2026-11-30,504.93,EUR,Quarterly,BR0045,039,TX-C006-0000250,2026-11-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-680986,Daniel,Mokoena,Group Life,Surrendered,2023-05-01,2026-11-30,5650.80,EUR,Annual,BR0071,041,TX-C006-0000251,2026-11-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-352433,Aisha,Smith,Universal Life,Lapsed,2025-11-21,2026-11-30,5902.46,EUR,Annual,BR0070,022,TX-C006-0000252,2026-11-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-573621,Aisha,Clark,Universal Life,In Force,2024-01-18,2026-11-30,5133.49,EUR,Annual,BR0029,026,TX-C006-0000253,2026-11-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-116847,Daniel,Pillay,Term Life,Lapsed,2018-09-12,2026-11-30,"3,754.38",EUR,Monthly,BR0111,030,TX-C006-0000254,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-511495,Isla,Taylor,Endowment,Active,2012-02-26,2026-11-30,1119.60,EUR,Semi-Annual,BR0135,040,TX-C006-0000255,2026-11-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-355710,Grace,Martin,Group Life,Surrendered,2014-08-28,2026-11-30,606.19,EUR,Semi-Annual,BR0057,013,TX-C006-0000256,2026-11-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-619574,Zara,Singh,Universal Life,Active,2025-04-18,2026-11-30,5232.32,EUR,Semi-Annual,BR0098,039,TX-C006-0000257,2026-10-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-546540,Liam,Dlamini,Credit Life,Active,2023-08-06,2026-11-30,6696.53,EUR,Quarterly,BR0018,013,TX-C006-0000258,2026-10-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-121241,Lucas,Khan,Endowment,In Force,2022-07-13,2026-11-30,5018.34,EUR,Semi-Annual,BR0022,021,TX-C006-0000259,2026-11-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-861931,Mia,Jones,Universal Life,Active,2010-01-29,2026-11-30,8307.94,EUR,Semi-Annual,BR0032,018,TX-C006-0000260,2026-10-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-511824,Grace,Brown,Group Life,Active,2020-04-14,2026-11-30,3868.73,EUR,Monthly,BR0012,038,TX-C006-0000261,2026-10-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-473890,Oliver,Mokoena,Universal Life,Active,2022-09-21,2026-11-30,344.57,EUR,Semi-Annual,BR0026,042,TX-C006-0000262,2026-11-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-722241,Liam,Adams,Endowment,Surrendered,2020-03-21,2026-11-30,4306.84,EUR,Monthly,BR0057,025,TX-C006-0000263,2026-10-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-656365,Isla,Brown,Credit Life,Active,2020-08-08,2026-11-30,3908.24,EUR,Monthly,BR0141,003,TX-C006-0000264,2026-10-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-547545,Aisha,Pillay,Credit Life,Active,2025-08-04,2026-11-30,787.52,EUR,Monthly,BR0120,044,TX-C006-0000265,2026-10-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-749373,Amara,Taylor,Group Life,Actve,2011-05-10,2026-11-30,527.35,EUR,Semi-Annual,BR0083,016,TX-C006-0000266,2026-10-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-555379,Grace,Pillay,Universal Life,Pending,2012-10-25,2026-11-30,5007.92,EUR,Quarterly,BR0023,012,TX-C006-0000267,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-960005,Amara,Dlamini,Term Life,Paid Up,2015-05-09,2026-11-30,7574.91,EUR,Monthly,BR0144,024,TX-C006-0000268,2026-10-10,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-798830,Aarav,Brown,Whole Life,Pending,2025-04-28,2026-11-30,5001.03,EUR,Annual,BR0112,030,TX-C006-0000269,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-484781,Priya,Dlamini,Whole Life,Paid Up,2021-07-26,2026-11-30,4660.87,EUR,Semi-Annual,BR0071,007,TX-C006-0000270,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-578581,Aarav,Singh,Credit Life,Pending,2013-09-01,2026-11-30,6725.67,EUR,Monthly,BR0106,017,TX-C006-0000271,2026-11-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-312109,Aisha,Wilson,Group Life,Active,2025-01-20,2026-11-30,5082.50,EUR,Semi-Annual,BR0072,014,TX-C006-0000272,2026-10-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-292455,Thandi,Brown,Whole Life,Pending,2024-03-28,2026-11-30,8236.79,EUR,Monthly,BR0075,008,TX-C006-0000273,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-135165,Aarav,Adams,Group Life,Active,2017-07-13,2026-11-30,5885.70,EUR,Semi-Annual,BR0118,039,TX-C006-0000274,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-894936,Isla,Jones,Endowment,Active,2022-03-31,2026-11-30,5069.75,EUR,Semi-Annual,BR0048,044,TX-C006-0000275,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-275617,Mia,Mokoena,Universal Life,Lapsed,2023-11-02,2026-11-30,859.76,EUR,Semi-Annual,BR0004,027,TX-C006-0000276,2026-11-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-958036,Zara,Taylor,Whole Life,Active,2021-10-01,2026-11-30,5656.61,EUR,Semi-Annual,BR0149,018,TX-C006-0000277,2026-11-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-955331,Noah,Smith,Credit Life,Actve,2021-11-19,2026-11-30,7897.35,EUR,Quarterly,BR0067,030,TX-C006-0000278,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-957976,Oliver,Adams,Endowment,Active,2010-09-01,2026-11-30,1963.85,EUR,Annual,BR0093,032,TX-C006-0000279,2026-11-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-775961,Oliver,Wilson,Term Life,Active,2025-01-22,2026-11-30,6735.95,EUR,Semi-Annual,BR0059,020,TX-C006-0000280,2026-10-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-191899,Ethan,Wilson,Term Life,Active,2011-11-29,2026-11-30,7447.27,EUR,Annual,BR0113,012,TX-C006-0000281,2026-10-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-203521,Oliver,Patel,Endowment,Active,2019-05-05,2026-11-30,5608.70,EUR,Semi-Annual,BR0142,018,TX-C006-0000282,2026-10-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-696157,Grace,Taylor,Term Life,Active,2010-03-13,2026-11-30,2329.21,EUR,Quarterly,BR0109,039,TX-C006-0000283,2026-10-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-815248 ,Isla,Brown,Universal Life,Active,2017-10-09,2026-11-30,4466.78,EUR,Monthly,BR0142,027,TX-C006-0000284,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-592612,Zara,Singh,Credit Life,Paid Up,2022-11-22,2026-11-30,361.80,EUR,Monthly,BR0124,036,TX-C006-0000285,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-117917,Mia,Taylor,Whole Life,Active,2015-04-22,2026-11-30,1527.77,EUR,Annual,BR0146,019,TX-C006-0000286,2026-11-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-784476,Oliver,,Endowment,Active,2013-05-25,2026-11-30,7596.21,EUR,Annual,BR0022,042,TX-C006-0000287,2026-10-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-845102,Ethan,Khan,Group Life,Active,2011-08-19,2026-11-30,5298.45,EUR,Semi-Annual,BR0056,035,TX-C006-0000288,2026-10-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-439723,Lucas,Smith,Credit Life,Active,2025-10-25,2026-11-30,4980.69,EUR,Quarterly,BR0132,001,TX-C006-0000289,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-298346,Priya,Taylor,Term Life,Active,2017-07-29,2026-11-30,4166.09,EUR,Semi-Annual,BR0093,028,TX-C006-0000290,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-300547,Ethan,Dlamini,Term Life,In Force,2023-02-06,2026-11-30,3926.88,EUR,Semi-Annual,BR0071,023,TX-C006-0000291,2026-10-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-492724,Aisha,Jones,Whole Life,Active,2012-09-12,2026-11-30,1712.16,EUR,Semi-Annual,BR0134,030,TX-C006-0000292,2026-11-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-271754,Noah,Martin,Whole Life,Active,2019-01-24,2026-11-30,3054.56,EUR,Semi-Annual,BR0134,029,TX-C006-0000293,2026-10-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-123915,Isla,Smith,Universal Life,Paid Up,2017-09-11,2026-11-30,1938.42,EUR,Annual,BR0133,034,TX-C006-0000294,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-770462,Grace,Dlamini,Credit Life,Active,2019-12-25,2026-11-30,5533.61,EUR,Semi-Annual,BR0102,028,TX-C006-0000295,2026-11-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-427937,Lucas,Jones,Term Life,In Force,2020-05-15,2026-11-30,6030.94,EUR,Monthly,BR0011,002,TX-C006-0000296,2026-10-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-251089,Priya,Chen,Credit Life,Active,31/13/2024,2026-11-30,3427.43,EUR,Quarterly,BR0023,017,TX-C006-0000297,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-365325,Aisha,Singh,Credit Life,Active,2025-04-27,2026-11-30,5403.72,EUR,Semi-Annual,BR0098,014,TX-C006-0000298,2026-10-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-111372,Priya,Pillay,Whole Life,Active,2024-06-24,2026-11-30,4424.28,EUR,Monthly,BR0100,001,TX-C006-0000299,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-820730,Ethan,Jones,Term Life,Pending,2012-03-18,2026-11-30,6491.26,EUR,Monthly,BR0146,040,TX-C006-0000300,2026-11-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-861523,Mia,Smith,Universal Life,Active,2025-09-01,2026-11-30,7435.50,EUR,Quarterly,BR0051,013,TX-C006-0000301,2026-11-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-310891,Isla,Wilson,Universal Life,Active,2022-10-11,2026-11-30,3808.21,EUR,Annual,BR0144,034,TX-C006-0000302,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-196569,Isla,Wilson,Credit Life,Pending,2017-02-28,2026-11-30,5802.59,EUR,Quarterly,BR0059,012,TX-C006-0000303,2026-11-30,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-858233,Mia,Martin,Whole Life,Active,2014-05-06,2026-11-30,7056.43,EUR,Annual,BR0132,037,TX-C006-0000304,2026-10-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-256795,Noah,Clark,Group Life,Active,2016-07-28,2026-11-30,2237.14,EUR,Monthly,BR0125,028,TX-C006-0000305,2026-10-31,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-306990,Mia,Pillay,Term Life,Paid Up,2025-01-30,2026-11-30,667.32,EUR,Annual,BR0021,034,TX-C006-0000306,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-977078,Zara,Taylor,Term Life,Active,2025-01-15,2026-11-30,5278.08,EUR,Semi-Annual,BR0149,024,TX-C006-0000307,2026-11-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-472713,Isla,Adams,Credit Life,Active,2011-12-12,2026-11-30,3481.51,EUR,Quarterly,BR0096,043,TX-C006-0000308,2026-11-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-564129,Ethan,Brown,Endowment,Paid Up,2015-10-02,2026-11-30,253.27,EUR,Semi-Annual,BR0093,008,TX-C006-0000309,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-420820,Liam,Jones,Group Life,In Force,2021-03-09,2026-11-30,7423.20,EUR,Semi-Annual,BR0078,028,TX-C006-0000310,2026-11-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-578493,Amara,Wilson,Whole Life,Surrendered,2019-10-04,2026-11-30,7805.05,EUR,Semi-Annual,BR0143,029,TX-C006-0000311,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-211488,Thandi,Singh,Endowment,Active,2016-07-06,2026-11-30,5596.10,EUR,Monthly,BR0124,020,TX-C006-0000312,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-548748,Oliver,Wilson,Credit Life,Active,2025-01-05,2026-11-30,1204.73,EUR,Semi-Annual,BR0102,017,TX-C006-0000313,2026-10-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-527889,Aarav,Singh,Endowment,In Force,2015-08-27,2026-11-30,506.81,EUR,Annual,BR0045,026,TX-C006-0000314,2026-11-05,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-614919,Thandi,Smith,Whole Life,Paid Up,2021-02-03,2026-11-30,7380.97,EUR,Semi-Annual,BR0075,040,TX-C006-0000315,2026-11-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-484090,Liam,Khan,Term Life,Active,2020-11-12,2026-11-30,513.42,EUR,Monthly,BR0051,020,TX-C006-0000316,2026-10-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-537774,Noah,Pillay,Universal Life,Paid Up,2023-06-17,2026-11-30,"1,437.23",EUR,Quarterly,BR0054,023,TX-C006-0000317,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-852019,Priya,Taylor,Endowment,Pending,2012-08-12,2026-11-30,5409.29,EUR,Monthly,BR0001,015,TX-C006-0000318,2026-11-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-849720,Daniel,Khan,Credit Life,Surrendered,2018-05-18,2026-11-30,1042.46,EUR,Monthly,BR0124,031,TX-C006-0000319,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-265644,Aarav,Pillay,Term Life,Lapsed,2014-11-22,2026-11-30,5445.85,EUR,Annual,BR0096,039,TX-C006-0000320,2026-10-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-110740,Oliver,Jones,Group Life,Active,2014-07-16,2026-11-30,6007.48,EUR,Monthly,BR0130,018,TX-C006-0000321,2026-10-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-781907,Arjun,Smith,Term Life,Paid Up,2023-12-04,2026-11-30,4582.76,EUR,Semi-Annual,BR0004,004,TX-C006-0000322,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-239235,Aarav,Singh,Term Life,Active,2021-12-24,2026-11-30,4685.45,EUR,Semi-Annual,BR0121,009,TX-C006-0000323,2026-11-30,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-874527,Aarav,Taylor,Endowment,Active,2019-07-31,2026-11-30,5624.91,EUR,Monthly,BR0110,036,TX-C006-0000324,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-172876,Noah,Patel,Universal Life,Active,2018-07-24,2026-11-30,1191.57,EUR,Monthly,BR0085,014,TX-C006-0000325,2026-10-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-272645,Priya,Adams,Credit Life,Active,2023-10-22,2026-11-30,253.47,EUR,Monthly,BR0133,025,TX-C006-0000326,2026-10-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-323026,Grace,Khan,Whole Life,Active,2014-03-01,2026-11-30,273.07,EUR,Quarterly,BR0033,023,TX-C006-0000327,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-515980,Grace,Smith,Whole Life,Active,2022-05-04,2026-11-30,2847.01,EUR,Quarterly,BR0147,020,TX-C006-0000328,2026-10-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-605990,Noah,Dlamini,Group Life,Active,2013-08-09,2026-11-30,5828.77,EUR,Monthly,BR0056,033,TX-C006-0000329,2026-11-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-965467,Lucas,Brown,Term Life,Pending,2020-12-21,2026-11-30,5124.17,EUR,Annual,BR0046,037,TX-C006-0000330,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-183598,Priya,Chen,Whole Life,Active,2015-02-02,2026-11-30,8197.35,EUR,Semi-Annual,BR0041,021,TX-C006-0000331,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-205078,Ethan,Pillay,Whole Life,Active,2010-12-15,2026-11-30,4657.54,EUR,Annual,BR0025,036,TX-C006-0000332,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-775087,Lucas,Pillay,Universal Life,Active,2012-10-10,2026-11-30,1823.82,EUR,Quarterly,BR0125,042,TX-C006-0000333,2026-11-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-205021,Mia,Mokoena,Group Life,Active,2010-08-31,2026-11-30,2119.43,EUR,Quarterly,BR0108,001,TX-C006-0000334,2026-11-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-119608,Isla,Adams,Whole Life,Pending,31/13/2024,2026-11-30,2071.09,EUR,Quarterly,BR0100,031,TX-C006-0000335,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-206059,Priya,Adams,Term Life,Active,2024-06-23,2026-11-30,7557.97,EUR,Annual,BR0099,005,TX-C006-0000336,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-179794,Lucas,Chen,Term Life,Active,2015-12-15,2026-11-30,3097.23,EUR,Monthly,BR0013,006,TX-C006-0000337,2026-11-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-506053,Oliver,Mokoena,Group Life,Active,2018-10-03,2026-11-30,5158.62,EUR,Semi-Annual,BR0119,014,TX-C006-0000338,2026-11-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-572743,Arjun,Brown,Whole Life,Paid Up,2021-09-06,2026-11-30,1271.62,EUR,Semi-Annual,BR0028,014,TX-C006-0000339,2026-10-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-202664,Arjun,Khan,Endowment,Active,2019-08-30,2026-11-30,1603.50,EUR,Annual,BR0131,035,TX-C006-0000340,2026-10-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-825320,Zara,Adams,Group Life,Active,2019-11-09,2026-11-30,6915.53,EUR,Annual,BR0037,042,TX-C006-0000341,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-631283,Noah,Clark,Term Life,Active,2012-08-08,2026-11-30,456.37,EUR,Monthly,BR0136,001,TX-C006-0000342,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-351087,Oliver,Pillay,Whole Life,In Force,2024-07-20,2026-11-30,803.04,EUR,Semi-Annual,BR0109,022,TX-C006-0000343,2026-10-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-262194,Aisha,Pillay,Term Life,Lapsed,2021-10-02,2026-11-30,4072.93,EUR,Quarterly,BR0042,013,TX-C006-0000344,2026-10-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-468353,Amara,Chen,Term Life,In Force,2021-04-24,2026-11-30,3027.46,EUR,Annual,BR0113,021,,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-666364,Mia,Adams,Whole Life,Active,2010-01-23,2026-11-30,7744.97,EUR,Annual,BR0109,033,TX-C006-0000346,2026-11-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-866013,Noah,Mokoena,Term Life,In Force,2017-11-05,2026-11-30,2479.99,EUR,Monthly,BR0044,023,TX-C006-0000347,2026-10-31,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-353750,Aarav,Martin,Universal Life,Active,2011-01-10,2026-11-30,6607.51,EUR,Monthly,BR0139,017,TX-C006-0000348,2026-11-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-270894,Aisha,Patel,Universal Life,Active,2020-11-23,2026-11-30,1923.46,EUR,Monthly,BR0018,038,TX-C006-0000349,2026-10-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-436427,Aarav,Clark,Universal Life,In Force,2012-02-01,2026-11-30,7995.95,EUR,Monthly,BR0022,008,TX-C006-0000350,2026-10-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-933806,Priya,Brown,Term Life,In Force,2018-08-16,2026-11-30,6509.27,EUR,Semi-Annual,BR0113,002,TX-C006-0000351,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-341867,Liam,Jones,Universal Life,Pending,2010-05-15,2026-11-30,1764.54,EUR,Quarterly,BR0096,005,TX-C006-0000352,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-611636,Ethan,Clark,Whole Life,Active,2017-06-05,2026-11-30,1547.15,EUR,Semi-Annual,BR0143,020,TX-C006-0000353,2026-11-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-795499,Daniel,Wilson,Universal Life,Lapsed,2010-10-07,2026-11-30,407.72,EUR,Semi-Annual,BR0032, 007,TX-C006-0000354,2026-10-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-318211,Thandi,Jones,Term Life,Lapsed,2012-03-12,2026-11-30,4339.42,EUR,Semi-Annual,BR0124,042,TX-C006-0000355,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-982468,Amara,Brown,Credit Life,Paid Up,2020-05-27,2026-11-30,1313.25,EUR,Annual,BR0019,009,TX-C006-0000356,2026-11-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-568724,Priya,Mokoena,Credit Life,Active,2012-06-22,2026-11-30,4432.32,EUR,Semi-Annual,BR0023,037,TX-C006-0000357,2026-10-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-641915,Priya,Smith,Universal Life,Active,2015-04-25,2026-11-30,2746.56,EUR,Annual,BR0141,030,TX-C006-0000358,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-887412,Liam,Chen,Credit Life,In Force,2011-05-20,2026-11-30,5460.74,EUR,Quarterly,BR0080,014,TX-C006-0000359,2026-11-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-429536,Mia,Jones,Term Life,Active,2019-06-15,2026-11-30,3021.92,EUR,Monthly,BR0083,041,TX-C006-0000360,2026-11-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-816637,Amara,Dlamini,Credit Life,Active,2024-03-01,2026-11-30,3913.97,EUR,Semi-Annual,BR0058,016,TX-C006-0000361,2026-10-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-459868,Priya,Jones,Credit Life,Active,2021-04-06,2026-11-30,4510.83,EUR,Annual,BR0087,038,TX-C006-0000362,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-957043,Oliver,Smith,Term Life,Active,2019-10-03,2026-11-30,5816.06,EUR,Annual,BR0081,002,TX-C006-0000363,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-746188,Arjun,Dlamini,Term Life,Active,2021-09-24,2026-11-30,4586.31,EUR,Monthly,BR0046,026,TX-C006-0000364,2026-10-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-334126,Thandi,Chen,Group Life,Lapsed,2019-11-14,2026-11-30,3796.65,EUR,Monthly,BR0063,040,TX-C006-0000365,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-910339,Arjun,Dlamini,Credit Life,Lapsed,2018-12-22,2026-11-30,7406.59,EUR,Quarterly,BR0069,012,TX-C006-0000366,2026-10-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-704287,Liam,Brown,Credit Life,Lapsed,2014-04-22,2026-11-30,4083.69,EUR,Quarterly,BR0066,032,TX-C006-0000367,2026-10-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-906359,Arjun,Patel,Term Life,Actve,2023-08-08,2026-11-30,1066.63,EUR,Quarterly,BR0029,028,TX-C006-0000368,2026-10-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-524740,Thandi,Singh,Universal Life,Pending,31/13/2024,2026-11-30,8191.37,EUR,Quarterly,BR0034,011,TX-C006-0000369,2026-11-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-551336,Zara,Patel,Universal Life,Pending,2015-07-05,2026-11-30,4688.55,EUR,Annual,BR0059,021,TX-C006-0000370,2026-10-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-311933,Arjun,Jones,Whole Life,In Force,2023-03-01,2026-11-30,8429.02,EUR,Annual,BR0149,014,TX-C006-0000371,2026-10-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-154956,Thandi,Dlamini,Universal Life,Active,2018-02-25,2026-11-30,6170.34,EUR,Semi-Annual,BR0007,037,TX-C006-0000372,2026-11-28,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-638956,Grace,Patel,Term Life,Paid Up,2020-10-14,2026-11-30,2007.17,EUR,Semi-Annual,BR0073,036,TX-C006-0000373,2026-11-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-874983,Lucas,Clark,Group Life,Active,2021-11-10,2026-11-30,5433.67,EUR,Monthly,BR0069,020,TX-C006-0000374,2026-10-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-785019,Daniel,Chen,Whole Life,Lapsed,05/11/2022,2026-11-30,1496.30,EUR,Semi-Annual,BR0129,027,TX-C006-0000375,2026-10-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-408652,Arjun,Jones,Term Life,Paid Up,2023-07-03,2026-11-30,7962.80,EUR,Quarterly,BR0016,017,TX-C006-0000376,2026-11-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-738207,Noah,Mokoena,Endowment,In Force,2024-12-13,2026-11-30,7961.03,EUR,Annual,BR0002, 042,TX-C006-0000377,2026-10-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-304062,Amara,Patel,Endowment,Pending,2022-05-01,2026-11-30,5300.91,EUR,Quarterly,BR0024,009,TX-C006-0000378,2026-10-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-614295,Grace,Brown,Whole Life,Active,2011-06-17,2026-11-30,8391.74,EUR,Semi-Annual,BR0102,004,TX-C006-0000379,2026-10-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-718787,Zara,Mokoena,Term Life,In Force,2025-05-11,2026-11-30,4060.04,EUR,Semi-Annual,BR0037,013,TX-C006-0000380,2026-11-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-997799,Lucas,Brown,Term Life,Active,2020-09-19,2026-11-30,4348.07,EUR,Annual,BR0027,023,TX-C006-0000381,2026-11-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-722933,Arjun,,Universal Life,Active,18/02/2024,2026-11-30,3066.67,EUR,Annual,BR0063,013,TX-C006-0000382,2026-10-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-438903,Priya,Dlamini,Universal Life,Paid Up,2010-07-13,2026-11-30,5816.34,EUR,Semi-Annual,BR0123,041,TX-C006-0000383,2026-11-30,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-812298,Aarav,Chen,Endowment,Pending,2017-11-17,2026-11-30,5136.84,EUR,Quarterly,BR0092,014,TX-C006-0000384,2026-11-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-957824,Aarav,Wilson,Term Life,Pending,2013-01-01,2026-11-30,5262.19,EUR,Monthly,BR0088,024,TX-C006-0000385,2026-11-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-324885,Liam,Khan,Term Life,Pending,2010-02-09,2026-11-30,5154.88,EUR,Semi-Annual,BR0019,012,TX-C006-0000386,2026-10-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-407483,Priya,Pillay,Endowment,Paid Up,2020-06-23,2026-11-30,4975.38,EUR,Monthly,BR0145,002,TX-C006-0000387,2026-10-02,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-483834,Ethan,Brown,Whole Life,Active,2024-12-05,2026-11-30,1989.24,EUR,Semi-Annual,BR0003,027,TX-C006-0000388,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-746389,Isla,Pillay,Whole Life,Active,2011-07-29,2026-11-30,4292.33,EUR,Annual,BR0107,022,TX-C006-0000389,2026-10-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-263420,Liam,Chen,Endowment,Lapsed,2018-06-16,2026-11-30,3978.30,EUR,Semi-Annual,BR0016,033,TX-C006-0000390,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-981054,Aisha,Brown,Endowment,Pending,2014-12-17,2026-11-30,7403.09,EUR,Monthly,BR0003,031,TX-C006-0000391,2026-11-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-198404,Aarav,Brown,Term Life,Pending,2010-01-11,2026-11-30,5598.04,EUR,Annual,BR0027,044,TX-C006-0000392,2026-11-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-834313,Mia,Clark,Endowment,Surrendered,2016-10-18,2026-11-30,8083.20,EUR,Quarterly,BR0128,018,TX-C006-0000393,2026-10-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-876170,Lucas,Clark,Whole Life,Paid Up,2016-04-20,2026-11-30,3047.22,EUR,Quarterly,BR0032,037,TX-C006-0000394,2026-11-08,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-985668,Isla,Naidoo,Group Life,Active,2014-12-01,2026-11-30,3956.46,EUR,Quarterly,BR0112,040,TX-C006-0000395,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-851748,Arjun,Brown,Credit Life,Pending,2020-03-10,2026-11-30,6952.46,EUR,Annual,BR0020,025,TX-C006-0000396,2026-11-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-967175,Aarav,Singh,Whole Life,In Force,2019-08-13,2026-11-30,8273.94,EUR,Annual,BR0048,018,TX-C006-0000397,2026-10-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-967064,Thandi,Mokoena,Group Life,Active,2012-03-29,2026-11-30,5241.49,EUR,Quarterly,BR0106,010,TX-C006-0000398,2026-10-31,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-470560,Daniel,Taylor,Whole Life,Active,2015-09-05,2026-11-30,5276.51,EUR,Quarterly,BR0105,043,TX-C006-0000399,2026-10-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-889191,Mia,Wilson,Term Life,Paid Up,2025-05-08,2026-11-30,520.69,EUR,Monthly,BR0097,005,TX-C006-0000400,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-173704,Isla,Khan,Whole Life,Paid Up,2011-02-26,2026-11-30,4204.48,EUR,Semi-Annual,BR0070,001,TX-C006-0000401,2026-10-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-891381,Noah,Wilson,Credit Life,Active,2023-02-24,2026-11-30,6749.80,EUR,Monthly,BR0140,001,TX-C006-0000402,2026-11-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-649007,Ethan,Dlamini,Group Life,Active,2013-07-19,2026-11-30,7964.72,EUR,Quarterly,BR0075,044,TX-C006-0000403,2026-10-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-446769,Noah,Pillay,Credit Life,Active,2021-01-17,2026-11-30,6022.02,EUR,Annual,BR0003,045,TX-C006-0000404,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-961043,Thandi,Patel,Endowment,Active,2022-01-30,2026-11-30,6672.07,EUR,Monthly,BR0136,008,TX-C006-0000405,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-869572,Aarav,Brown,Credit Life,Active,2021-11-25,2026-11-30,5983.44,EUR,Annual,BR0105,003,TX-C006-0000406,2026-10-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-184002,Priya,Khan,Credit Life,Lapsed,2018-07-05,2026-11-30,2780.26,EUR,Monthly,BR0011,012,TX-C006-0000407,2026-10-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-739667,Daniel,Khan,Universal Life,Paid Up,2012-06-12,2026-11-30,5094.13,EUR,Semi-Annual,BR0014,010,TX-C006-0000408,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-865291,Lucas,Adams,Whole Life,Active,2010-07-29,2026-11-30,3383.55,EUR,Monthly,BR0092,001,TX-C006-0000409,2026-10-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-905583,Arjun,Khan,Group Life,Active,2022-12-22,2026-11-30,,EUR,Monthly,BR0120,042,TX-C006-0000410,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-532665,Liam,Chen,Whole Life,Active,2018-07-22,2026-11-30,6230.79,EUR,Semi-Annual,BR0099,036,TX-C006-0000411,2026-11-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-119674,Daniel,Mokoena,Group Life,Active,2012-03-24,2026-11-30,5761.91,EUR,Quarterly,BR0038,036,TX-C006-0000412,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-966700,Thandi,Adams,Endowment,Active,2016-12-07,2026-11-30,4126.86,EUR,Semi-Annual,BR0033,039,TX-C006-0000413,2026-10-31,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-821461,Aisha,Smith,Credit Life,In Force,2014-04-13,2026-11-30,5682.02,EUR,Quarterly,BR0021,021,TX-C006-0000414,2026-11-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-865019,Aarav,Taylor,Endowment,Active,2014-01-26,2026-11-30,2173.74,EUR,Annual,BR0024,015,TX-C006-0000415,2026-11-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-391741,Isla,Chen,Credit Life,Active,2012-02-09,2026-11-30,7216.78,EUR,Semi-Annual,BR0116,028,TX-C006-0000416,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-823258,Priya,Clark,Term Life,Active,2022-07-19,2026-11-30,8079.91,EUR,Quarterly,BR0055,018,TX-C006-0000417,2026-11-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-698231,Daniel,Patel,Credit Life,Active,2014-05-23,2026-11-30,3330.20,EUR,Semi-Annual,BR0047,005,TX-C006-0000418,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-810161,Priya,Smith,Universal Life,Pending,2019-05-14,2026-11-30,5098.26,EUR,Annual,BR0148,013,TX-C006-0000419,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-708837,Thandi,Chen,Endowment,Lapsed,2017-10-22,2026-11-30,7515.37,EUR,Annual,BR0129,006,TX-C006-0000420,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-380266,Zara,Dlamini,Group Life,In Force,2019-12-20,2026-11-30,6965.00,EUR,Monthly,BR0073,024,TX-C006-0000421,2026-11-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-355848,Oliver,Dlamini,Endowment,Paid Up,2019-07-14,2026-11-30,655.66,EUR,Quarterly,BR0003,035,TX-C006-0000422,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-682856,Isla,Brown,Group Life,Active,2016-08-21,2026-11-30,408.27,EUR,Quarterly,BR0072,006,TX-C006-0000423,2026-10-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-699722,Arjun,Naidoo,Group Life,Active,2021-05-14,2026-11-30,1781.04,EUR,Annual,BR0001,013,TX-C006-0000424,2026-10-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-944144,Arjun,Clark,Term Life,Paid Up,2011-10-02,2026-11-30,7591.45,EUR,Monthly,BR0110,020,TX-C006-0000425,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-329523,Daniel,Mokoena,Universal Life,Active,2023-04-17,2026-11-30,5096.18,EUR,Monthly,BR0084,001,TX-C006-0000426,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-295275,Lucas,Jones,Whole Life,In Force,2025-12-25,2026-11-30,7325.30,EUR,Monthly,BR0127,030,TX-C006-0000427,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-866419,Noah,Clark,Endowment,Active,08/02/2015,2026-11-30,3792.17,EUR,Annual,BR0145,008,TX-C006-0000428,2026-10-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-139473,Thandi,Brown,Term Life,Active,2013-06-23,2026-11-30,5135.55,EUR,Semi-Annual,BR0111,042,TX-C006-0000429,2026-10-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-198268,Aarav,Pillay,Group Life,Lapsed,2014-05-28,2026-11-30,8098.52,EUR,Quarterly,BR0146,043,TX-C006-0000430,2026-10-29,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-766895,Arjun,,Credit Life,Active,2017-07-19,2026-11-30,2020.14,EUR,Quarterly,BR0048,025,TX-C006-0000431,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-146479,Noah,Clark,Group Life,Lapsed,2018-06-16,2026-11-30,3017.21,EUR,Quarterly,BR0050,009,TX-C006-0000432,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-782460,Noah,Brown,Credit Life,Active,2010-05-16,2026-11-30,3566.55,EUR,Monthly,BR0067,002,TX-C006-0000433,2026-11-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-423495,Aisha,Smith,Group Life,Active,22/07/2010,2026-11-30,3470.56,EUR,Annual,BR0008,004,TX-C006-0000434,2026-11-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-879896,Daniel,Patel,Whole Life,Paid Up,2023-03-23,2026-11-30,5887.92,EUR,Quarterly,BR0148,045,TX-C006-0000435,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-395309,Priya,Smith,Credit Life,Active,2014-12-27,2026-11-30,5022.98,EUR,Monthly,BR0023,011,TX-C006-0000436,2026-10-17,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-574330,Priya,Singh,Group Life,In Force,2024-04-27,2026-11-30,6203.38,EUR,Monthly,BR0117,040,TX-C006-0000437,2026-11-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-632294,Amara,,Endowment,Actve,2013-03-19,2026-11-30,5495.15,EUR,Semi-Annual,BR0034,035,TX-C006-0000438,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-955878,Grace,Khan,Whole Life,Active,2022-05-02,2026-11-30,625.74,EUR,Semi-Annual,BR0106,005,TX-C006-0000439,2026-11-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-239846,Thandi,Taylor,Endowment,Active,2012-05-14,2026-11-30,2373.83,EUR,Semi-Annual,BR0118, 011,TX-C006-0000440,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-113049,Mia,Patel,Universal Life,Active,2018-08-21,2026-11-30,3735.06,EUR,Annual,BR0100,004,TX-C006-0000441,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-186710,Noah,Taylor,Universal Life,Lapsed,2012-06-13,2026-11-30,4248.84,EUR,Monthly,BR0127,003,TX-C006-0000442,2026-10-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-709207,Aarav,Khan,Whole Life,Surrendered,2017-04-29,2026-11-30,3067.86,EUR,Monthly,BR0069,045,TX-C006-0000443,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-747891,Amara,Jones,Group Life,Active,2024-10-28,2026-11-30,6810.93,EUR,Annual,BR0116,019,TX-C006-0000444,2026-11-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-551497,Priya,Smith,Endowment,Paid Up,2015-11-06,2026-11-30,1577.93,EUR,Monthly,BR0112,035,TX-C006-0000445,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-863393,Aisha,Jones,Whole Life,Active,2018-02-22,2026-11-30,4151.07,EUR,Annual,BR0036,013,TX-C006-0000446,2026-10-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-617669,Ethan,Khan,Credit Life,Active,2025-01-02,2026-11-30,2106.32,EUR,Semi-Annual,BR0074,010,TX-C006-0000447,2026-11-10,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-339443,Isla,Singh,Universal Life,Active,2016-07-11,2026-11-30,2952.34,EUR,Monthly,BR0125,003,TX-C006-0000448,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-752706,Oliver,Pillay,Endowment,Active,2016-10-29,2026-11-30,8394.80,EUR,Quarterly,BR0091,023,TX-C006-0000449,2026-11-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-521633,Mia,Jones,Universal Life,Active,2023-06-03,2026-11-30,7527.00,EUR,Quarterly,BR0107,024,TX-C006-0000450,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-143316,Isla,Pillay,Credit Life,Active,2012-06-10,2026-11-30,5856.03,EUR,Semi-Annual,BR0014,011,TX-C006-0000451,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-777771,Zara,Martin,Credit Life,Paid Up,2010-04-10,2026-11-30,4997.85,EUR,Quarterly,BR0130,012,TX-C006-0000452,2026-11-26,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-712496,Noah,Brown,Group Life,In Force,2015-01-12,2026-11-30,8345.11,EUR,Monthly,BR0149,037,TX-C006-0000453,2026-10-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-398276,Oliver,Patel,Universal Life,Active,2012-07-31,2026-11-30,4878.12,EUR,Quarterly,BR0035, 020,TX-C006-0000454,2026-10-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-342462,Aarav,Mokoena,Endowment,Active,2022-03-09,2026-11-30,4988.85,EUR,Annual,BR0005,005,TX-C006-0000455,2026-11-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-380918 ,Mia,Mokoena,Term Life,Paid Up,2019-08-02,2026-11-30,3684.40,EUR,Annual,BR0051,029,TX-C006-0000456,2026-10-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-941345,Aisha,Khan,Whole Life,Surrendered,2014-04-08,2026-11-30,EUR 494.63,EUR,Monthly,BR0015,032,TX-C006-0000457,2026-11-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-862584,Ethan,Jones,Group Life,Pending,2012-05-09,2026-11-30,5222.70,EUR,Annual,BR0037,024,TX-C006-0000458,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-674058,Arjun,Wilson,Group Life,Active,2025-04-23,2026-11-30,2077.87,EUR,Annual,BR0094,012,TX-C006-0000459,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-279131,Isla,Dlamini,Endowment,Active,2025-08-07,2026-11-30,3312.15,EUR,Semi-Annual,BR0071,009,TX-C006-0000460,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-336996,Grace,Jones,Endowment,Active,2021-11-23,2026-11-30,3613.70,EUR,Semi-Annual,BR0073,044,TX-C006-0000461,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-789195,Ethan,Wilson,Credit Life,Active,2021-02-28,2026-11-30,,EUR,Annual,BR0094,014,TX-C006-0000462,2026-10-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-657236,Oliver,Wilson,Whole Life,Active,2020-02-12,2026-11-30,4518.31,EUR,Monthly,BR0017,002,TX-C006-0000463,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-602846,Daniel,Mokoena,Group Life,Active,2020-07-27,2026-11-30,3802.21,EUR,Quarterly,BR0032,042,TX-C006-0000464,2026-10-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-529107,Noah,Adams,Term Life,Active,2015-05-27,2026-11-30,1991.08,EUR,Semi-Annual,BR0049,028,TX-C006-0000465,2026-11-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-672610,Oliver,Naidoo,Term Life,Active,2010-11-06,2026-11-30,7512.95,EUR,Semi-Annual,BR0146, 024,TX-C006-0000466,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-333544,Lucas,Taylor,Group Life,Active,2012-06-03,2026-11-30,4355.50,EUR,Semi-Annual,BR0013,031,TX-C006-0000467,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-224538,Aarav,Smith,Endowment,Pending,2016-01-10,2026-11-30,1320.43,EUR,Monthly,BR0025,007,TX-C006-0000468,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-683098,Noah,Naidoo,Universal Life,Active,2012-07-11,2026-11-30,5060.54,EUR,Semi-Annual,BR0099,023,TX-C006-0000469,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-704778,Amara,Taylor,Endowment,Active,2024-07-22,2026-11-30,3078.68,EUR,Monthly,BR0046,044,TX-C006-0000470,2026-10-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-489640,Daniel,Taylor,Whole Life,Pending,2012-01-08,2026-11-30,1613.98,EUR,Semi-Annual,BR0146,041,TX-C006-0000471,2026-10-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-255682,Mia,Smith,Universal Life,Active,31/13/2024,2026-11-30,2468.86,EUR,Semi-Annual,BR0045,012,TX-C006-0000472,2026-10-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-728718,Ethan,Martin,Group Life,Active,2019-06-05,2026-11-30,5312.19,EUR,Annual,BR0019,045,TX-C006-0000473,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-670101,Aarav,Brown,Endowment,Active,2014-05-21,2026-11-30,8392.13,EUR,Annual,BR0138,006,TX-C006-0000474,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-169573,Aarav,Dlamini,Endowment,Active,2019-12-25,2026-11-30,2374.86,EUR,Semi-Annual,BR0123,008,TX-C006-0000475,2026-11-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-727822,Daniel,Taylor,Group Life,Paid Up,2011-07-02,2026-11-30,2076.79,EUR,Monthly,BR0043,038,TX-C006-0000476,2026-11-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-511463,Aarav,Clark,Universal Life,Active,2023-09-02,2026-11-30,2993.95,EUR,Semi-Annual,BR0114,040,TX-C006-0000477,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-869355,Zara,Singh,Whole Life,Actve,2020-08-20,2026-11-30,1966.38,EUR,Semi-Annual,BR0107,032,TX-C006-0000478,2026-10-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-831901,Mia,Clark,Credit Life,Active,2019-03-19,2026-11-30,2448.25,EUR,Quarterly,BR0124,021,TX-C006-0000479,2026-11-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-335318,Grace,Smith,Credit Life,Active,2016-06-26,2026-11-30,6394.30,EUR,Monthly,BR0124,015,TX-C006-0000480,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-957406,Thandi,Khan,Universal Life,In Force,2016-01-09,2026-11-30,3523.77,EUR,Quarterly,BR0070,035,TX-C006-0000481,2026-10-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-719776,Aarav,Pillay,Endowment,Active,2018-12-11,2026-11-30,4862.42,EUR,Annual,BR0062,026,TX-C006-0000482,2026-10-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-279848,Amara,Jones,Universal Life,Paid Up,2011-04-17,2026-11-30,2896.31,EUR,Quarterly,BR0112,028,TX-C006-0000483,2026-11-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-379666,Thandi,Khan,Endowment,Active,2025-09-01,2026-11-30,7208.08,EUR,Annual,BR0033,023,TX-C006-0000484,2026-11-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-452907,Noah,Martin,Group Life,Active,2016-11-25,2026-11-30,4399.58,EUR,Monthly,BR0019,022,TX-C006-0000485,2026-11-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-570587,Grace,Taylor,Universal Life,Paid Up,2021-09-11,2026-11-30,6150.51,EUR,Semi-Annual,BR0149,043,TX-C006-0000486,2026-11-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-438599,Noah,Brown,Endowment,Active,2014-02-19,2026-11-30,1078.63,EUR,Quarterly,BR0053,006,TX-C006-0000487,2026-10-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-431691,Daniel,Mokoena,Universal Life,Active,2025-04-27,2026-11-30,2662.11,EUR,Monthly,BR0134,022,TX-C006-0000488,2026-11-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-259620,Liam,Pillay,Group Life,Active,2024-06-19,2026-11-30,5520.68,EUR,Quarterly,BR0049,012,TX-C006-0000489,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-185074,Mia,Wilson,Universal Life,Pending,2023-03-16,2026-11-30,729.93,EUR,Semi-Annual,BR0101,013,TX-C006-0000490,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-273943,Daniel,Adams,Universal Life,Active,2025-09-16,2026-11-30,2266.08,EUR,Annual,BR0046,002,TX-C006-0000491,2026-10-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-661713,Mia,Patel,Term Life,Paid Up,2015-01-30,2026-11-30,6902.04,EUR,Monthly,BR0127,033,TX-C006-0000492,2026-10-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-654988,Liam,Taylor,Term Life,Active,2019-07-31,2026-11-30,8007.17,EUR,Quarterly,BR0056,031,TX-C006-0000493,2026-11-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-473426,Thandi,Adams,Universal Life,Active,2015-11-22,2026-11-30,1036.35,EUR,Monthly,BR0048,030,TX-C006-0000494,2026-10-08,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-751059,Ethan,Smith,Credit Life,Active,2018-04-15,2026-11-30,3854.79,EUR,Monthly,BR0103,004,TX-C006-0000495,2026-11-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-654005,Noah,Singh,Group Life,Active,2014-05-17,2026-11-30,5891.00,EUR,Semi-Annual,BR0041,036,TX-C006-0000496,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-951672,Priya,Clark,Group Life,Active,2011-07-17,2026-11-30,6273.34,EUR,Quarterly,BR0022,008,TX-C006-0000497,2026-11-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-727214,Ethan,Smith,Group Life,Active,2014-01-19,2026-11-30,5358.65,EUR,Annual,BR0084,008,TX-C006-0000498,2026-11-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-894340,Liam,Mokoena,Term Life,Active,2015-09-17,2026-11-30,2590.76,EUR,Semi-Annual,BR0108,033,TX-C006-0000499,2026-11-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-465275,Oliver,Patel,Endowment,Active,2019-01-30,2026-11-30,690.25,EUR,Semi-Annual,BR0147,043,TX-C006-0000500,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-496760,Thandi,Dlamini,Whole Life,Lapsed,2021-03-01,2026-11-30,3012.99,EUR,Quarterly,BR0138,017,TX-C006-0000501,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-605012,Oliver,Chen,Credit Life,Active,2010-01-31,2026-11-30,3479.74,EUR,Semi-Annual,BR0085,018,TX-C006-0000502,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-926034,Amara,Taylor,Credit Life,Active,2019-11-17,2026-11-30,"EUR 1,616.43",EUR,Annual,BR0061,038,TX-C006-0000503,2026-10-31,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-260071,Grace,Pillay,Endowment,Active,2022-02-12,2026-11-30,6258.23,EUR,Annual,BR0122,018,TX-C006-0000504,2026-10-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-626677,Zara,Pillay,Endowment,Active,2012-06-20,2026-11-30,1689.93,EUR,Quarterly,BR0090,031,TX-C006-0000505,2026-10-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-275865,Priya,Patel,Universal Life,Active,2024-08-04,2026-11-30,1263.92,EUR,Semi-Annual,BR0050,020,TX-C006-0000506,2026-11-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-460807,Oliver,Martin,Endowment,Lapsed,2011-02-18,2026-11-30,7413.30,EUR,Annual,BR0085,008,TX-C006-0000507,2026-10-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-230688,Grace,Brown,Whole Life,Active,2024-05-10,2026-11-30,798.70,EUR,Semi-Annual,BR0130,010,TX-C006-0000508,2026-11-29,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-678976,Aisha,Dlamini,Credit Life,Active,2012-10-03,2026-11-30,4491.46,EUR,Semi-Annual,BR0025,029,TX-C006-0000509,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-520799,Noah,Pillay,Endowment,In Force,2021-03-20,2026-11-30,2434.16,EUR,Annual,BR0061,002,TX-C006-0000510,2026-10-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-420884,Lucas,Dlamini,Credit Life,Active,2016-04-06,2026-11-30,4845.50,EUR,Quarterly,BR0149,024,TX-C006-0000511,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-767853,Lucas,Brown,Universal Life,Pending,2017-11-03,2026-11-30,1408.92,EUR,Monthly,BR0059,035,TX-C006-0000512,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-969925,Daniel,Wilson,Whole Life,Active,2022-05-20,2026-11-30,1225.80,EUR,Monthly,BR0108,015,TX-C006-0000513,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-672639,Amara,Patel,Endowment,Active,2016-02-07,2026-11-30,5931.74,EUR,Annual,BR0095,032,TX-C006-0000514,2026-11-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-964631,Noah,Martin,Group Life,Lapsed,2022-10-22,2026-11-30,7477.96,EUR,Monthly,BR0112,019,TX-C006-0000515,2026-10-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-293230,Lucas,Singh,Term Life,Active,2013-02-15,2026-11-30,7344.59,EUR,Monthly,BR0128,039,TX-C006-0000516,2026-10-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-820996,Liam,Jones,Group Life,Active,2021-08-15,2026-11-30,352.77,EUR,Annual,BR0140,011,TX-C006-0000517,2026-11-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-561054,Noah,Clark,Credit Life,Active,2015-01-27,2026-11-30,4009.71,EUR,Quarterly,BR0059,032,TX-C006-0000518,2026-10-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-179975,Zara,Naidoo,Group Life,In Force,2015-03-05,2026-11-30,"EUR 1,790.78",EUR,Quarterly,BR0078,021,TX-C006-0000519,2026-10-30,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-654232,Liam,Singh,Whole Life,Active,2015-06-02,2026-11-30,7636.69,EUR,Monthly,BR0025,004,TX-C006-0000520,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-772892,Daniel,Wilson,Group Life,Active,2024-09-13,2026-11-30,2017.27,EUR,Monthly,BR0083,037,TX-C006-0000521,2026-11-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-553758,Thandi,Clark,Whole Life,Active,2011-07-27,2026-11-30,4566.69,EUR,Quarterly,BR0036,039,TX-C006-0000522,2026-11-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-726060,Ethan,Smith,Credit Life,Lapsed,2025-09-16,2026-11-30,7301.22,EUR,Annual,BR0112,033,TX-C006-0000523,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-392933,Lucas,Jones,Endowment,Pending,2024-07-23,2026-11-30,3574.54,EUR,Annual,BR0009,045,TX-C006-0000524,2026-10-05,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-640916,Isla,Brown,Term Life,Active,2025-07-25,2026-11-30,8293.45,EUR,Annual,BR0018,044,TX-C006-0000525,2026-11-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-572756,Priya,Patel,Group Life,Active,2021-12-31,2026-11-30,279.31,EUR,Annual,BR0131,007,TX-C006-0000526,2026-11-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-326032,Amara,Singh,Universal Life,Active,2015-08-07,2026-11-30,5846.40,EUR,Semi-Annual,BR0051,041,TX-C006-0000527,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-914292,Daniel,Pillay,Whole Life,Active,2016-07-24,2026-11-30,2522.54,EUR,Annual,BR0118,005,TX-C006-0000528,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-127363,Zara,Singh,Group Life,Pending,2019-12-30,2026-11-30,1991.07,EUR,Quarterly,BR0139,007,TX-C006-0000529,2026-10-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-606922,Ethan,Smith,Group Life,Active,2014-07-01,2026-11-30,3816.59,EUR,Semi-Annual,BR0147,041,TX-C006-0000530,2026-10-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-637981,Arjun,Brown,Credit Life,Active,20/09/2020,2026-11-30,604.87,EUR,Annual,BR0087,015,TX-C006-0000531,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-214241,Aisha,Mokoena,Endowment,Active,2014-03-10,2026-11-30,2094.15,EUR,Semi-Annual,BR0026,013,TX-C006-0000532,2026-11-12,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-428905,Liam,Wilson,Credit Life,Lapsed,2014-11-09,2026-11-30,1130.67,EUR,Annual,BR0069,019,TX-C006-0000533,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-708190,Isla,Jones,Term Life,Surrendered,2023-07-30,2026-11-30,4069.87,EUR,Monthly,BR0131,031,TX-C006-0000534,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-231803,Lucas,Patel,Whole Life,Active,2025-02-03,2026-11-30,3421.37,EUR,Monthly,BR0048,029,TX-C006-0000535,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-907761,Oliver,Martin,Whole Life,In Force,2013-11-05,2026-11-30,6619.72,EUR,Annual,BR0074,014,TX-C006-0000536,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-839040,Thandi,Smith,Endowment,Active,2012-03-14,2026-11-30,1997.57,EUR,Quarterly,BR0083,014,TX-C006-0000537,2026-11-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-474034 ,Arjun,Mokoena,Endowment,Surrendered,2024-07-21,2026-11-30,2214.21,EUR,Semi-Annual,BR0117,033,TX-C006-0000538,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-917666,Aisha,Brown,Whole Life,Surrendered,2024-01-29,2026-11-30,8397.23,EUR,Semi-Annual,BR0029,041,TX-C006-0000539,2026-10-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-201009,Noah,Patel,Credit Life,Active,2018-12-06,2026-11-30,6871.14,EUR,Quarterly,BR0146,034,TX-C006-0000540,2026-10-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-210520,Aarav,Naidoo,Endowment,Lapsed,2011-08-04,2026-11-30,5450.58,EUR,Monthly,BR0146,012,TX-C006-0000541,2026-11-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-628655,Ethan,Patel,Universal Life,Active,2018-03-02,2026-11-30,6761.03,EUR,Quarterly,BR0087,030,TX-C006-0000542,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-636489,Aisha,Dlamini,Group Life,Active,2023-03-05,2026-11-30,3919.77,EUR,Quarterly,BR0083,012,TX-C006-0000543,2026-11-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-604882,Liam,Wilson,Endowment,Active,2015-04-08,2026-11-30,4976.58,EUR,Quarterly,BR0057,027,TX-C006-0000544,2026-10-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-100881,Isla,Taylor,Term Life,Lapsed,2012-09-10,2026-11-30,7392.41,EUR,Annual,BR0135,018,TX-C006-0000545,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-257549,Lucas,Singh,Whole Life,Active,2013-05-08,2026-11-30,4979.04,EUR,Semi-Annual,BR0015,034,TX-C006-0000546,2026-10-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-733203,Thandi,Patel,Universal Life,Active,2018-03-25,2026-11-30,6919.40,EUR,Annual,BR0068,033,TX-C006-0000547,2026-10-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-217909,Thandi,Dlamini,Universal Life,Pending,2022-10-08,2026-11-30,3190.40,EUR,Annual,BR0101,010,TX-C006-0000548,2026-11-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-902259,Isla,Brown,Universal Life,In Force,2011-08-09,2026-11-30,8178.58,EUR,Annual,BR0005,001,TX-C006-0000549,2026-10-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-259495,Zara,Mokoena,Universal Life,Active,2011-12-21,2026-11-30,7544.28,EUR,Quarterly,BR0038,035,TX-C006-0000550,2026-11-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-744503,Liam,Pillay,Whole Life,Active,2022-07-16,2026-11-30,3301.95,EUR,Monthly,BR0027,033,TX-C006-0000551,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-920462,Lucas,Pillay,Credit Life,Active,2016-08-27,2026-11-30,2802.15,EUR,Quarterly,BR0118,025,TX-C006-0000552,2026-10-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-982098,Oliver,Singh,Whole Life,Active,2015-09-23,2026-11-30,5385.88,EUR,Monthly,BR0140,033,TX-C006-0000553,2026-10-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-606694,Aarav,Jones,Term Life,Active,2019-03-17,2026-11-30,5629.92,EUR,Monthly,BR0052,043,TX-C006-0000554,2026-11-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-184115,Oliver,Patel,Credit Life,Active,2010-06-23,2026-11-30,2265.13,EUR,Quarterly,BR0142,010,TX-C006-0000555,2026-10-17,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-736712,Oliver,Jones,Group Life,Active,2022-01-18,2026-11-30,7862.77,EUR,Annual,BR0053,034,TX-C006-0000556,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-456898,Priya,Brown,Term Life,Active,2017-05-18,2026-11-30,2587.72,EUR,Monthly,BR0063,019,TX-C006-0000557,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-995013,Priya,Naidoo,Credit Life,Active,2024-07-06,2026-11-30,5039.93,EUR,Monthly,BR0023,037,TX-C006-0000558,2026-10-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-647390,Daniel,Chen,Endowment,Lapsed,2010-02-12,2026-11-30,401.22,EUR,Monthly,BR0037,018,TX-C006-0000559,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-679852,Arjun,Dlamini,Group Life,Paid Up,2022-09-30,2026-11-30,"EUR 7,225.24",EUR,Semi-Annual,BR0079,024,TX-C006-0000560,2026-11-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-703549,Thandi,Martin,Whole Life,Active,2013-04-21,2026-11-30,4048.96,EUR,Annual,BR0026,031,TX-C006-0000561,2026-11-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-739180,Aarav,Martin,Endowment,Lapsed,2012-05-06,2026-11-30,7420.64,EUR,Quarterly,BR0039,013,TX-C006-0000562,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-607639,Grace,Dlamini,Whole Life,Active,2010-01-02,2026-11-30,1548.66,EUR,Annual,BR0041, 011,TX-C006-0000563,2026-10-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-649382,Priya,Clark,Term Life,Paid Up,2014-06-17,2026-11-30,8251.55,EUR,Monthly,BR0042,031,TX-C006-0000564,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-919710,Thandi,Patel,Universal Life,Active,2025-12-07,2026-11-30,4822.47,EUR,Quarterly,BR0020,040,TX-C006-0000565,2026-10-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-258746,Aisha,Naidoo,Term Life,Active,2019-06-04,2026-11-30,6909.22,EUR,Annual,BR0138,037,TX-C006-0000566,2026-10-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-936417,Oliver,Brown,Group Life,Lapsed,2021-01-22,2026-11-30,1312.34,EUR,Quarterly,BR0001,011,TX-C006-0000567,2026-11-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-156121,Aarav,Chen,Group Life,Active,2022-06-08,2026-11-30,6526.68,EUR,Semi-Annual,BR0133,035,TX-C006-0000568,2026-10-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-109925,Noah,Mokoena,Term Life,Pending,2023-10-17,2026-11-30,4565.67,EUR,Semi-Annual,BR0003,045,TX-C006-0000569,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-215490,Zara,Brown,Credit Life,Active,2016-03-24,2026-11-30,2659.22,EUR,Quarterly,BR0110,030,TX-C006-0000570,2026-10-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-526749,Ethan,Chen,Whole Life,In Force,2024-03-01,2026-11-30,"2,032.80",EUR,Annual,BR0011,034,TX-C006-0000571,2026-11-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-781393,Priya,Taylor,Credit Life,Active,2010-02-13,2026-11-30,839.27,EUR,Annual,BR0142,001,TX-C006-0000572,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-655550,Amara,Wilson,Endowment,Lapsed,2011-02-10,2026-11-30,5878.92,EUR,Annual,BR0065,045,TX-C006-0000573,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-977993,Liam,Singh,Endowment,Active,2011-06-03,2026-11-30,8132.67,EUR,Monthly,BR0035,021,TX-C006-0000574,2026-10-29,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-465247,Ethan,Naidoo,Term Life,Active,2020-03-19,2026-11-30,6487.32,EUR,Annual,BR0064,014,TX-C006-0000575,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-595042,Thandi,Brown,Universal Life,Pending,2024-03-25,2026-11-30,1463.74,EUR,Semi-Annual,BR0094,042,TX-C006-0000576,2026-11-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-286142,Priya,Khan,Whole Life,Active,2017-05-01,2026-11-30,8007.16,EUR,Annual,BR0075,001,TX-C006-0000577,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-362225,Isla,Taylor,Group Life,Surrendered,2020-06-16,2026-11-30,5472.26,EUR,Semi-Annual,BR0140,003,TX-C006-0000578,2026-11-28,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-166627,Aisha,Pillay,Credit Life,Active,2018-01-20,2026-11-30,3910.65,EUR,Monthly,BR0083,015,TX-C006-0000579,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-432148,Oliver,Clark,Group Life,Active,2021-02-05,2026-11-30,7167.67,EUR,Annual,BR0050,032,TX-C006-0000580,2026-10-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-841498,Aisha,Smith,Endowment,Paid Up,2023-05-29,2026-11-30,4578.50,EUR,Annual,BR0011,030,TX-C006-0000581,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-535276,Ethan,Wilson,Term Life,Active,2013-02-06,2026-11-30,1652.43,EUR,Monthly,BR0028,032,TX-C006-0000582,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-702845,Lucas,Naidoo,Group Life,Active,2014-05-06,2026-11-30,5082.49,EUR,Monthly,BR0029,033,TX-C006-0000583,2026-10-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-821697,Aisha,Naidoo,Term Life,Active,2025-03-16,2026-11-30,7870.30,EUR,Annual,BR0147,043,TX-C006-0000584,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-709185,Oliver,Martin,Credit Life,Active,2012-02-10,2026-11-30,4583.43,EUR,Monthly,BR0018,012,TX-C006-0000585,2026-10-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-851620 ,Liam,Clark,Endowment,Pending,2019-12-03,2026-11-30,1517.37,EUR,Quarterly,BR0055,007,TX-C006-0000586,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-356796,Lucas,Patel,Term Life,Pending,2024-10-11,2026-11-30,2742.03,EUR,Semi-Annual,BR0070,004,TX-C006-0000587,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-694615,Mia,Mokoena,Credit Life,Paid Up,2018-09-05,2026-11-30,6525.40,EUR,Annual,BR0068,002,TX-C006-0000588,2026-11-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-447155,Daniel,Brown,Credit Life,Lapsed,2013-04-28,2026-11-30,2443.11,EUR,Monthly,BR0091,009,TX-C006-0000589,2026-11-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-925239,Zara,Jones,Credit Life,Active,2019-03-21,2026-11-30,5728.76,EUR,Semi-Annual,BR0072,027,TX-C006-0000590,2026-11-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-711606,Ethan,Singh,Term Life,Surrendered,2024-08-14,2026-11-30,5450.72,EUR,Annual,BR0138,029,TX-C006-0000591,2026-10-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-373077,Ethan,Khan,Term Life,Active,2022-02-02,2026-11-30,2700.60,EUR,Annual,BR0064,002,TX-C006-0000592,2026-11-11,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-833384,Grace,Naidoo,Universal Life,Active,2011-10-09,2026-11-30,3927.82,EUR,Semi-Annual,BR0106,018,TX-C006-0000593,2026-10-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-417176,Ethan,Martin,Whole Life,Lapsed,2019-04-24,2026-11-30,4753.86,EUR,Semi-Annual,BR0115,032,TX-C006-0000594,2026-11-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-678779,Arjun,Brown,Universal Life,Active,2011-02-23,2026-11-30,5747.37,EUR,Semi-Annual,BR0132,006,TX-C006-0000595,2026-11-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-626903,Arjun,Brown,Group Life,Paid Up,2015-07-20,2026-11-30,8357.87,EUR,Monthly,BR0061,022,TX-C006-0000596,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-118214,Lucas,Taylor,Term Life,Lapsed,2013-09-06,2026-11-30,1575.97,EUR,Semi-Annual,BR0148,015,TX-C006-0000597,2026-11-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-362027,Grace,Singh,Term Life,Active,2022-01-17,2026-11-30,1171.08,EUR,Monthly,BR0044,021,TX-C006-0000598,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-805546,Mia,Wilson,Endowment,Active,2012-10-16,2026-11-30,4410.69,EUR,Semi-Annual,BR0020,026,TX-C006-0000599,2026-11-28,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-701395,Liam,Pillay,Whole Life,Active,2019-06-16,2026-11-30,5762.66,EUR,Annual,BR0031,028,TX-C006-0000600,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-973706,Thandi,Naidoo,Group Life,Pending,2023-07-23,2026-11-30,4169.26,EUR,Semi-Annual,BR0102,030,TX-C006-0000601,2026-10-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-569678,Aarav,Wilson,Whole Life,Active,2020-09-14,2026-11-30,5603.88,EUR,Semi-Annual,BR0123,011,TX-C006-0000602,2026-10-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-100074,Aisha,Pillay,Term Life,In Force,2025-04-21,2026-11-30,2954.44,EUR,Monthly,BR0034,013,TX-C006-0000603,2026-10-07,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-794766,Mia,Dlamini,Term Life,Active,2015-02-20,2026-11-30,1103.38,EUR,Quarterly,BR0119,030,TX-C006-0000604,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-509766,Priya,Brown,Group Life,Active,2016-10-15,2026-11-30,6172.68,EUR,Annual,BR0107,043,TX-C006-0000605,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-552627,Aarav,Patel,Whole Life,Active,2013-04-14,2026-11-30,4780.52,EUR,Semi-Annual,BR0079,019,TX-C006-0000606,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-465971,Lucas,Smith,Whole Life,Active,2013-10-02,2026-11-30,3100.61,EUR,Annual,BR0096,038,TX-C006-0000607,2026-11-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-721390,Lucas,Wilson,Credit Life,Active,2010-12-23,2026-11-30,2786.10,EUR,Semi-Annual,BR0105,036,TX-C006-0000608,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-585458,Mia,Naidoo,Group Life,Active,2025-11-13,2026-11-30,8007.29,EUR,Quarterly,BR0038,029,TX-C006-0000609,2026-10-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-589004,Aisha,Jones,Group Life,Surrendered,2022-03-07,2026-11-30,1675.21,EUR,Quarterly,BR0120,028,TX-C006-0000610,2026-11-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-680831,Grace,Patel,Universal Life,Active,2021-08-29,2026-11-30,2948.93,EUR,Quarterly,BR0050,042,TX-C006-0000611,2026-11-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-595320,Oliver,Jones,Whole Life,Active,2018-03-11,2026-11-30,,EUR,Annual,BR0129,004,TX-C006-0000612,2026-11-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-680525,Arjun,Jones,Term Life,Active,2025-12-01,2026-11-30,4257.95,EUR,Quarterly,BR0067,016,TX-C006-0000613,2026-10-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-942274,Thandi,Martin,Universal Life,Active,2021-04-08,2026-11-30,5435.84,EUR,Annual,BR0083,017,TX-C006-0000614,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-339333,Arjun,Jones,Whole Life,Active,2011-04-30,2026-11-30,5722.75,EUR,Annual,BR0122,038,TX-C006-0000615,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-587594,Arjun,Clark,Whole Life,Lapsed,2022-04-17,2026-11-30,6605.42,EUR,Semi-Annual,BR0144,030,TX-C006-0000616,2026-11-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-177508,Daniel,Jones,Group Life,Active,2012-01-10,2026-11-30,5541.30,EUR,Annual,BR0143,034,TX-C006-0000617,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-266376,Grace,Patel,Group Life,Paid Up,2013-11-13,2026-11-30,7813.82,EUR,Monthly,BR0107,005,TX-C006-0000618,2026-10-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-223521,Mia,Jones,Universal Life,Active,2013-11-05,2026-11-30,3573.41,EUR,Quarterly,BR0042,039,TX-C006-0000619,2026-10-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-563464,Amara,Khan,Whole Life,Active,2010-11-19,2026-11-30,978.11,EUR,Semi-Annual,BR0148,037,TX-C006-0000620,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-727430,Priya,Singh,Universal Life,Actve,2015-08-30,2026-11-30,3780.53,EUR,Quarterly,BR0006,012,TX-C006-0000621,2026-10-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-732677,Grace,Adams,Endowment,Active,2023-09-22,2026-11-30,4259.65,EUR,Annual,BR0108,038,TX-C006-0000622,2026-10-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-628892,Priya,Brown,Whole Life,Active,2012-10-11,2026-11-30,7703.38,EUR,Monthly,BR0037,010,TX-C006-0000623,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-779067,Aarav,Taylor,Universal Life,Active,2020-02-20,2026-11-30,774.58,EUR,Semi-Annual,BR0062,028,TX-C006-0000624,2026-11-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-616388,Aarav,Martin,Universal Life,Active,2022-04-25,2026-11-30,7538.61,EUR,Annual,BR0133,017,TX-C006-0000625,2026-11-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-640140,Ethan,Clark,Credit Life,Active,2010-03-30,2026-11-30,7966.79,EUR,Monthly,BR0100,023,TX-C006-0000626,2026-10-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-543171,Noah,Patel,Endowment,Active,2019-04-25,2026-11-30,286.77,EUR,Quarterly,BR0057,003,TX-C006-0000627,2026-10-10,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-325233,Amara,Naidoo,Group Life,Active,2013-09-04,2026-11-30,7418.23,EUR,Semi-Annual,BR0144,035,TX-C006-0000628,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-799706,Aarav,Chen,Credit Life,Paid Up,2025-03-28,2026-11-30,6863.41,EUR,Semi-Annual,BR0110,031,TX-C006-0000629,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-700451,Thandi,Jones,Endowment,Active,2012-02-08,2026-11-30,6255.73,EUR,Monthly,BR0067,027,TX-C006-0000630,2026-11-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-972655,Oliver,Naidoo,Term Life,Active,2022-04-27,2026-11-30,3714.82,EUR,Quarterly,BR0063,020,TX-C006-0000631,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-817249,Mia,Khan,Term Life,Active,2019-01-01,2026-11-30,1317.46,EUR,Semi-Annual,BR0008,001,TX-C006-0000632,2026-10-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-920767,Oliver,Naidoo,Universal Life,Active,2013-07-31,2026-11-30,2107.87,EUR,Semi-Annual,BR0147,031,TX-C006-0000633,2026-11-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-364359,Aisha,Singh,Whole Life,Active,2020-03-26,2026-11-30,4157.68,EUR,Quarterly,BR0029,044,TX-C006-0000634,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-300142,Oliver,Smith,Whole Life,Active,2010-03-22,2026-11-30,2648.78,EUR,Monthly,BR0149,034,TX-C006-0000635,2026-11-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-309811,Aisha,Mokoena,Term Life,Active,2022-09-10,2026-11-30,4294.74,EUR,Annual,BR0022,030,TX-C006-0000636,2026-11-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-818641,Priya,Dlamini,Term Life,Active,2025-03-23,2026-11-30,3550.05,EUR,Semi-Annual,BR0140,023,TX-C006-0000637,2026-11-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-641826,Mia,Dlamini,Whole Life,Lapsed,2018-08-04,2026-11-30,8297.60,EUR,Semi-Annual,BR0044,044,TX-C006-0000638,2026-10-17,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-367892,Priya,Mokoena,Credit Life,Active,2021-07-09,2026-11-30,5018.95,EUR,Monthly,BR0086,042,TX-C006-0000639,2026-11-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-133828,Isla,Patel,Credit Life,Active,2013-08-31,2026-11-30,6527.22,EUR,Monthly,BR0099,039,TX-C006-0000640,2026-10-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-335583,Thandi,Clark,Universal Life,Paid Up,2010-11-10,2026-11-30,,EUR,Monthly,BR0034,024,TX-C006-0000641,2026-10-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-146689,Zara,Mokoena,Group Life,Active,2012-02-22,2026-11-30,6549.28,EUR,Monthly,BR0133,045,TX-C006-0000642,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-831564,Priya,Wilson,Credit Life,Active,2022-07-13,2026-11-30,,EUR,Quarterly,BR0143,002,TX-C006-0000643,2026-10-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-702044,Amara,Patel,Group Life,Active,2024-02-01,2026-11-30,3570.39,EUR,Semi-Annual,BR0068,001,TX-C006-0000644,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-178637,Lucas,Jones,Whole Life,Paid Up,2012-08-02,2026-11-30,4180.90,EUR,Quarterly,BR0117,033,TX-C006-0000645,2026-11-25,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-636962,Oliver,Smith,Endowment,Active,2013-12-16,2026-11-30,2565.99,EUR,Monthly,BR0115,043,TX-C006-0000646,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-474011,Ethan,Dlamini,Term Life,Active,2021-07-04,2026-11-30,4125.42,EUR,Annual,BR0048,034,TX-C006-0000647,2026-11-16,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-581990,Oliver,Khan,Universal Life,Active,2022-05-14,2026-11-30,1081.43,EUR,Quarterly,BR0001,029,TX-C006-0000648,2026-10-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-815308,Isla,Khan,Endowment,Active,2010-07-19,2026-11-30,4505.67,EUR,Semi-Annual,BR0027,015,TX-C006-0000649,2026-10-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-968838,Arjun,Martin,Endowment,Active,2019-08-19,2026-11-30,3985.54,EUR,Quarterly,BR0060,003,TX-C006-0000650,2026-10-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-948218,Aarav,Martin,Universal Life,Pending,2012-04-20,2026-11-30,5879.46,EUR,Quarterly,BR0004,012,TX-C006-0000651,2026-11-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-355808,Noah,Clark,Term Life,Active,2018-07-10,2026-11-30,5962.92,EUR,Semi-Annual,BR0042,031,TX-C006-0000652,2026-11-06,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-473795,Arjun,Patel,Credit Life,Active,2020-08-24,2026-11-30,1799.40,EUR,Semi-Annual,BR0135, 029,TX-C006-0000653,2026-11-02,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-143022,Zara,Dlamini,Endowment,Active,2018-07-03,2026-11-30,4622.65,EUR,Semi-Annual,BR0037,010,TX-C006-0000654,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-535329,Daniel,Martin,Credit Life,Lapsed,2019-06-18,2026-11-30,3002.40,EUR,Semi-Annual,BR0126,044,TX-C006-0000655,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-363903,Arjun,Brown,Universal Life,Paid Up,2014-09-23,2026-11-30,2981.00,EUR,Annual,BR0045,019,TX-C006-0000656,2026-10-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-485208,Oliver,Mokoena,Whole Life,Paid Up,2015-05-24,2026-11-30,3453.25,EUR,Annual,BR0001,007,TX-C006-0000657,2026-10-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-240209,Noah,Pillay,Group Life,Lapsed,2014-03-25,2026-11-30,3914.70,EUR,Annual,BR0053,045,TX-C006-0000658,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-234682,Zara,Singh,Whole Life,Active,2023-02-18,2026-11-30,7387.31,EUR,Annual,BR0119,026,TX-C006-0000659,2026-11-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-156216,Priya,Adams,Whole Life,Active,2025-01-02,2026-11-30,2179.70,EUR,Quarterly,BR0118,016,TX-C006-0000660,2026-10-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-531294,Amara,Khan,Term Life,Pending,2011-10-09,2026-11-30,5752.29,EUR,Semi-Annual,BR0005,002,TX-C006-0000661,2026-11-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-450483,Zara,Adams,Whole Life,Lapsed,2012-11-17,2026-11-30,5567.19,EUR,Quarterly,BR0097,031,TX-C006-0000662,2026-10-10,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-657612,Ethan,Chen,Whole Life,Active,2010-08-04,2026-11-30,7729.00,EUR,Annual,BR0026,032,TX-C006-0000663,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-354543,Aisha,Pillay,Whole Life,Lapsed,2010-01-03,2026-11-30,3146.35,EUR,Annual,BR0012,014,TX-C006-0000664,2026-10-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-784739,Isla,Khan,Credit Life,Surrendered,2010-07-11,2026-11-30,5162.18,EUR,Quarterly,BR0128,030,TX-C006-0000665,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-381672,Mia,Khan,Whole Life,Active,2016-07-25,2026-11-30,5496.82,EUR,Semi-Annual,BR0078,033,TX-C006-0000666,2026-11-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-854388,Liam,Pillay,Endowment,Active,2021-03-23,2026-11-30,3093.04,EUR,Annual,BR0026,023,TX-C006-0000667,2026-11-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-874957,Grace,Smith,Endowment,Active,2015-02-01,2026-11-30,2338.53,EUR,Semi-Annual,BR0149,035,TX-C006-0000668,2026-10-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-239952,Liam,Mokoena,Universal Life,Active,2023-09-30,2026-11-30,7665.74,EUR,Quarterly,BR0130,039,TX-C006-0000669,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-396770,Oliver,,Whole Life,Paid Up,2016-12-10,2026-11-30,5611.98,EUR,Monthly,BR0066,035,TX-C006-0000670,2026-11-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-799756,Mia,Mokoena,Endowment,Active,2014-01-16,2026-11-30,5323.79,EUR,Semi-Annual,BR0112,031,TX-C006-0000671,2026-10-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-683101,Ethan,Patel,Credit Life,Surrendered,2021-05-28,2026-11-30,3690.92,EUR,Annual,BR0077,028,TX-C006-0000672,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-313381,Noah,Mokoena,Credit Life,Active,2019-01-11,2026-11-30,4325.22,EUR,Quarterly,BR0086,044,TX-C006-0000673,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-465491,Oliver,Mokoena,Group Life,Surrendered,2022-07-18,2026-11-30,5066.85,EUR,Annual,BR0085,043,TX-C006-0000674,2026-10-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-231602,Thandi,Brown,Whole Life,Active,2018-12-04,2026-11-30,1256.60,EUR,Monthly,BR0028,043,TX-C006-0000675,2026-10-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-182652,Lucas,Jones,Group Life,Active,2021-11-27,2026-11-30,5689.90,EUR,Semi-Annual,BR0068,032,TX-C006-0000676,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-586764,Zara,Dlamini,Whole Life,Active,2025-11-10,2026-11-30,6462.53,EUR,Monthly,BR0002,013,TX-C006-0000677,2026-11-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-314130,Priya,Chen,Universal Life,Active,2020-03-12,2026-11-30,595.60,EUR,Quarterly,BR0109,032,TX-C006-0000678,2026-11-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-413209,Noah,Mokoena,Endowment,Paid Up,2018-03-05,2026-11-30,8355.84,EUR,Quarterly,BR0026,022,TX-C006-0000679,2026-10-05,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-282090,Mia,Naidoo,Endowment,Surrendered,2017-12-23,2026-11-30,840.95,EUR,Quarterly,BR0042,035,TX-C006-0000680,2026-10-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-827014,Lucas,Brown,Group Life,Active,2017-02-19,2026-11-30,4294.63,EUR,Quarterly,BR0136,001,TX-C006-0000681,2026-11-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-377650,Zara,Dlamini,Term Life,Lapsed,2016-04-27,2026-11-30,1850.86,EUR,Semi-Annual,BR0047,016,TX-C006-0000682,2026-10-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-680674,Oliver,Singh,Credit Life,Paid Up,2022-03-03,2026-11-30,1872.12,EUR,Quarterly,BR0131,007,TX-C006-0000683,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-779133,Daniel,Martin,Group Life,Lapsed,2021-03-01,2026-11-30,7396.28,EUR,Annual,BR0124,026,TX-C006-0000684,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-860965,Daniel,Patel,Universal Life,Active,2012-09-10,2026-11-30,1646.46,EUR,Quarterly,BR0039,040,TX-C006-0000685,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-989245,Lucas,Clark,Group Life,Active,2025-09-17,2026-11-30,7244.23,EUR,Annual,BR0023,011,TX-C006-0000686,2026-10-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-496097,Amara,Smith,Credit Life,Active,2020-05-26,2026-11-30,5050.58,EUR,Semi-Annual,BR0015,024,TX-C006-0000687,2026-10-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-413359,Noah,Mokoena,Universal Life,Active,2011-04-10,2026-11-30,5155.44,EUR,Monthly,BR0099,021,TX-C006-0000688,2026-11-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-106750,Grace,Clark,Term Life,Lapsed,2025-04-07,2026-11-30,1129.74,EUR,Semi-Annual,BR0026,032,TX-C006-0000689,2026-11-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-176552,Noah,Taylor,Whole Life,Paid Up,14/02/2018,2026-11-30,3720.09,EUR,Quarterly,BR0132,041,TX-C006-0000690,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-494522,Ethan,Mokoena,Credit Life,Actve,2020-01-05,2026-11-30,8380.07,EUR,Semi-Annual,BR0147,011,TX-C006-0000691,2026-11-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-542719,Lucas,Dlamini,Term Life,Active,2020-07-31,2026-11-30,1670.31,EUR,Quarterly,BR0135,031,TX-C006-0000692,2026-11-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-903045,Noah,Pillay,Group Life,Paid Up,2020-12-23,2026-11-30,3025.31,EUR,Monthly,BR0125,044,TX-C006-0000693,2026-11-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-856780,Zara,Martin,Universal Life,Pending,2014-03-14,2026-11-30,4846.76,EUR,Quarterly,BR0127,036,TX-C006-0000694,2026-11-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-978395,Thandi,Naidoo,Endowment,In Force,2010-05-09,2026-11-30,3733.16,EUR,Monthly,BR0114,006,TX-C006-0000695,2026-11-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-659733,Isla,Wilson,Group Life,In Force,2016-06-02,2026-11-30,1084.54,EUR,Annual,BR0122,028,TX-C006-0000696,2026-10-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-229648,Amara,Brown,Term Life,In Force,2023-01-18,2026-11-30,5777.21,EUR,Monthly,BR0094,044,TX-C006-0000697,2026-10-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-923513 ,Mia,Jones,Term Life,Active,2010-05-14,2026-11-30,1614.68,EUR,Quarterly,BR0123,031,TX-C006-0000698,2026-10-31,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-481148,Lucas,Pillay,Term Life,Active,2015-05-10,2026-11-30,"EUR 2,267.45",EUR,Annual,BR0045,033,TX-C006-0000699,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-822230,Isla,Singh,Endowment,Surrendered,2018-04-13,2026-11-30,8265.41,EUR,Annual,BR0041,008,TX-C006-0000700,2026-11-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-915430,Amara,Dlamini,Group Life,In Force,2012-03-04,2026-11-30,5258.22,EUR,Quarterly,BR0150,006,TX-C006-0000701,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-983356,Isla,Dlamini,Universal Life,Active,2021-12-31,2026-11-30,484.99,EUR,Monthly,BR0015,013,TX-C006-0000702,2026-11-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-987270,Aisha,Smith,Whole Life,Pending,2011-03-30,2026-11-30,5588.51,EUR,Annual,BR0041,027,TX-C006-0000703,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-687973,Aarav,Patel,Endowment,Active,2018-10-17,2026-11-30,1301.68,EUR,Semi-Annual,BR0046,017,TX-C006-0000704,2026-10-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-512648,Isla,Patel,Whole Life,Active,2017-04-12,2026-11-30,8064.48,EUR,Semi-Annual,BR0013,019,TX-C006-0000705,2026-11-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-345831,Oliver,Brown,Credit Life,Active,2021-08-04,2026-11-30,2291.55,EUR,Semi-Annual,BR0086,012,TX-C006-0000706,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-683581,Amara,Smith,Credit Life,Active,2012-10-30,2026-11-30,728.44,EUR,Annual,BR0056, 003,TX-C006-0000707,2026-10-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-686714,Mia,Chen,Universal Life,Surrendered,2020-12-10,2026-11-30,7634.67,EUR,Monthly,BR0142, 009,TX-C006-0000708,2026-11-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-357375,Daniel,Dlamini,Endowment,Surrendered,2013-10-15,2026-11-30,5309.22,EUR,Quarterly,BR0024,016,TX-C006-0000709,2026-11-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-580658,Aarav,Dlamini,Endowment,Active,2019-07-14,2026-11-30,7568.94,EUR,Annual,BR0147,013,TX-C006-0000710,2026-10-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-328915,Priya,Mokoena,Group Life,In Force,2021-10-28,2026-11-30,5535.34,EUR,Monthly,BR0110,040,TX-C006-0000711,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-544459,Noah,Taylor,Universal Life,In Force,2012-06-13,2026-11-30,4896.51,EUR,Annual,BR0047,030,TX-C006-0000712,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-551998,Lucas,Chen,Credit Life,Active,2024-11-15,2026-11-30,"EUR 7,684.76",EUR,Quarterly,BR0057,018,TX-C006-0000713,2026-10-27,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-488394,Priya,Wilson,Endowment,Active,2012-09-10,2026-11-30,5832.99,EUR,Quarterly,BR0113,022,TX-C006-0000714,2026-10-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-416039,Mia,Chen,Group Life,Active,2016-11-02,2026-11-30,5266.00,EUR,Quarterly,BR0079,041,TX-C006-0000715,2026-11-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-920910,Grace,Clark,Whole Life,Paid Up,2014-10-28,2026-11-30,1918.97,EUR,Annual,BR0132,038,TX-C006-0000716,2026-10-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-406399,Amara,Taylor,Universal Life,Paid Up,2022-06-30,2026-11-30,2168.37,EUR,Quarterly,BR0120,031,TX-C006-0000717,2026-10-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-378487,Daniel,Singh,Group Life,Active,2023-07-17,2026-11-30,3807.40,EUR,Monthly,BR0129,020,TX-C006-0000718,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-386520,Thandi,Naidoo,Universal Life,In Force,2021-03-02,2026-11-30,6117.79,EUR,Annual,BR0042,015,TX-C006-0000719,2026-11-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-763334,Aisha,Chen,Credit Life,Active,2012-02-13,2026-11-30,2012.52,EUR,Semi-Annual,BR0060,032,TX-C006-0000720,2026-10-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-531705,Priya,Taylor,Endowment,Actve,2023-11-09,2026-11-30,4190.66,EUR,Quarterly,BR0052,001,TX-C006-0000721,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-398270,Thandi,Jones,Term Life,Active,2011-05-29,2026-11-30,7969.32,EUR,Semi-Annual,BR0087,030,TX-C006-0000722,2026-11-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-721772,Thandi,Jones,Endowment,In Force,2024-08-16,2026-11-30,4704.11,EUR,Monthly,BR0099,003,TX-C006-0000723,2026-11-27,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-974535,Isla,Jones,Endowment,Active,2010-04-05,2026-11-30,8443.57,EUR,Monthly,BR0087,015,TX-C006-0000724,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-289514,Amara,Smith,Credit Life,Active,2020-12-05,2026-11-30,,EUR,Semi-Annual,BR0035,022,TX-C006-0000725,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-379293,Noah,Dlamini,Endowment,Paid Up,2016-10-28,2026-11-30,2810.79,EUR,Semi-Annual,BR0012,045,TX-C006-0000726,2026-10-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-171718,Mia,Clark,Whole Life,Active,2014-08-20,2026-11-30,6363.28,EUR,Semi-Annual,BR0126,040,TX-C006-0000727,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-771410,Isla,Dlamini,Group Life,Pending,2020-09-06,2026-11-30,3559.66,EUR,Monthly,BR0050,015,TX-C006-0000728,2026-11-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-360725,Aisha,Taylor,Credit Life,Paid Up,2012-11-02,2026-11-30,722.35,EUR,Quarterly,BR0051,036,TX-C006-0000729,2026-10-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-811737,Oliver,Chen,Universal Life,Lapsed,02/01/2021,2026-11-30,3520.38,EUR,Quarterly,BR0010,041,TX-C006-0000730,2026-10-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-204576,Mia,Chen,Credit Life,Active,2011-03-10,2026-11-30,2560.82,EUR,Semi-Annual,BR0052,007,TX-C006-0000731,2026-11-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-275143,Amara,Jones,Endowment,Paid Up,2023-09-12,2026-11-30,5689.30,EUR,Monthly,BR0138,008,TX-C006-0000732,2026-10-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-683209,Daniel,Khan,Whole Life,Active,2022-11-22,2026-11-30,734.10,EUR,Monthly,BR0083,001,TX-C006-0000733,2026-10-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-694667,Mia,Patel,Group Life,In Force,2020-04-18,2026-11-30,6160.46,EUR,Semi-Annual,BR0130,044,TX-C006-0000734,2026-10-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-755659,Zara,Khan,Credit Life,Lapsed,25/06/2011,2026-11-30,2396.00,EUR,Quarterly,BR0027,007,TX-C006-0000735,2026-11-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-177063,Noah,Wilson,Whole Life,In Force,2013-11-08,2026-11-30,7318.78,EUR,Annual,BR0027,032,TX-C006-0000736,2026-11-04,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-754368,Thandi,Brown,Universal Life,Active,2025-07-20,2026-11-30,,EUR,Annual,BR0034,038,TX-C006-0000737,2026-10-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-185319,Aarav,Martin,Credit Life,Active,2012-09-04,2026-11-30,7777.79,EUR,Semi-Annual,BR0123,045,TX-C006-0000738,2026-11-03,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-447862,Zara,Jones,Universal Life,Surrendered,2024-04-13,2026-11-30,8222.32,EUR,Annual,BR0035,040,TX-C006-0000739,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-800706,Mia,Patel,Term Life,In Force,2024-04-17,2026-11-30,2197.95,EUR,Quarterly,BR0121,035,TX-C006-0000740,2026-10-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-157466,Oliver,Chen,Endowment,Active,2025-06-28,2026-11-30,4495.38,EUR,Quarterly,BR0049,026,TX-C006-0000741,2026-10-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-432064,Lucas,Taylor,Endowment,Active,2020-02-14,2026-11-30,7186.00,EUR,Semi-Annual,BR0115,041,TX-C006-0000742,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-860751,Priya,Naidoo,Term Life,Active,2022-08-03,2026-11-30,3543.53,EUR,Monthly,BR0138,027,TX-C006-0000743,2026-10-28,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-845841,Grace,Adams,Whole Life,Surrendered,2021-07-31,2026-11-30,2584.74,EUR,Annual,BR0053,038,TX-C006-0000744,2026-11-20,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-241664,Grace,,Term Life,Active,2021-11-20,2026-11-30,5830.28,EUR,Monthly,BR0090,003,TX-C006-0000745,2026-11-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-351250,Thandi,Singh,Endowment,Active,2020-05-06,2026-11-30,8116.68,EUR,Semi-Annual,BR0062,022,TX-C006-0000746,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-944656,Ethan,Brown,Endowment,Lapsed,2021-07-16,2026-11-30,7886.17,EUR,Semi-Annual,BR0010,042,TX-C006-0000747,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-568218,Oliver,Patel,Credit Life,Pending,2015-09-20,2026-11-30,3788.56,EUR,Annual,BR0119,022,TX-C006-0000748,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-960418,Mia,Chen,Credit Life,Active,2023-11-25,2026-11-30,712.30,EUR,Quarterly,BR0134,003,TX-C006-0000749,2026-11-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-946181,Thandi,Patel,Credit Life,Lapsed,2021-05-15,2026-11-30,4768.15,EUR,Monthly,BR0029,005,TX-C006-0000750,2026-11-02,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-251823,Arjun,Adams,Credit Life,Active,2020-08-24,2026-11-30,1145.84,EUR,Semi-Annual,BR0035,009,TX-C006-0000751,2026-11-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-886769,Zara,Jones,Universal Life,Active,2017-12-13,2026-11-30,3032.09,EUR,Quarterly,BR0141,010,TX-C006-0000752,2026-11-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-503866,Amara,Brown,Universal Life,Paid Up,2015-01-27,2026-11-30,1280.97,EUR,Quarterly,BR0107,043,TX-C006-0000753,2026-11-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-202775,Mia,Wilson,Whole Life,Surrendered,2016-05-17,2026-11-30,4374.80,EUR,Annual,BR0125,031,TX-C006-0000754,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-793566,Priya,Clark,Whole Life,Active,2010-08-16,2026-11-30,5142.67,EUR,Semi-Annual,BR0143,020,TX-C006-0000755,2026-11-17,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-483283,Thandi,Taylor,Group Life,Active,2021-11-07,2026-11-30,6009.52,EUR,Monthly,BR0026,024,TX-C006-0000756,2026-11-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-647938,Zara,Smith,Universal Life,Pending,2025-04-29,2026-11-30,5506.41,EUR,Monthly,BR0035,033,TX-C006-0000757,2026-11-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-510389,Aisha,Clark,Term Life,Active,2015-12-26,2026-11-30,5831.36,EUR,Quarterly,BR0010,032,TX-C006-0000758,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-413785,Amara,Patel,Endowment,Active,2018-06-05,2026-11-30,7211.48,EUR,Semi-Annual,BR0125,010,TX-C006-0000759,2026-10-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-783265,Aarav,Brown,Group Life,Active,2015-12-13,2026-11-30,1161.77,EUR,Annual,BR0095,043,TX-C006-0000760,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-261810,Daniel,Dlamini,Endowment,Lapsed,2025-11-02,2026-11-30,3875.89,EUR,Monthly,BR0068,012,TX-C006-0000761,2026-10-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-828388,Aisha,Naidoo,Endowment,In Force,2010-04-05,2026-11-30,3622.56,EUR,Annual,BR0112,017,TX-C006-0000762,2026-11-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-377450,Priya,Taylor,Credit Life,Paid Up,2021-06-26,2026-11-30,1016.65,EUR,Semi-Annual,BR0094,026,TX-C006-0000763,2026-11-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-509362,Lucas,Singh,Credit Life,Active,2019-07-18,2026-11-30,333.58,EUR,Monthly,BR0140,034,TX-C006-0000764,2026-11-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-408528,Isla,Naidoo,Whole Life,Active,2019-01-09,2026-11-30,970.30,EUR,Semi-Annual,BR0092,044,TX-C006-0000765,2026-10-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-766864,Ethan,Smith,Term Life,Active,2013-02-09,2026-11-30,2282.44,EUR,Monthly,BR0108,035,TX-C006-0000766,2026-10-17,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-860381,Noah,Smith,Endowment,Paid Up,2015-09-24,2026-11-30,3304.45,EUR,Monthly,BR0111,036,TX-C006-0000767,2026-11-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-214400,Zara,Taylor,Group Life,Active,2012-06-05,2026-11-30,6567.75,EUR,Semi-Annual,BR0114, 001,TX-C006-0000768,2026-11-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-922740,Priya,Adams,Universal Life,Active,2018-02-21,2026-11-30,1603.61,EUR,Annual,BR0033,012,TX-C006-0000769,2026-11-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-816893,Noah,Mokoena,Group Life,Active,2010-10-27,2026-11-30,4055.82,EUR,Quarterly,BR0107,021,TX-C006-0000770,2026-11-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-978989,Aisha,Singh,Term Life,Active,2025-06-14,2026-11-30,2043.46,EUR,Monthly,BR0149,019,TX-C006-0000771,2026-11-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-313549,Aarav,Pillay,Term Life,Active,2020-03-23,2026-11-30,1057.17,EUR,Semi-Annual,BR0060,030,TX-C006-0000772,2026-10-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-602654,Grace,Wilson,Endowment,Active,2010-07-05,2026-11-30,3109.16,EUR,Annual,BR0130,022,TX-C006-0000773,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-616366,Amara,Patel,Term Life,Active,2012-10-31,2026-11-30,7314.87,EUR,Quarterly,BR0112,026,TX-C006-0000774,2026-11-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-949974,Ethan,Brown,Universal Life,Active,2011-03-09,2026-11-30,2548.91,EUR,Monthly,BR0065,010,TX-C006-0000775,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-259118,Daniel,Khan,Credit Life,Paid Up,2020-08-08,2026-11-30,6415.33,EUR,Annual,BR0122,007,TX-C006-0000776,2026-11-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-934079,Thandi,Clark,Endowment,Active,2020-10-18,2026-11-30,4341.23,EUR,Quarterly,BR0021,027,TX-C006-0000777,2026-10-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-777685,Isla,Dlamini,Credit Life,Active,2011-02-21,2026-11-30,6555.00,EUR,Quarterly,BR0097,041,TX-C006-0000778,2026-11-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-735729,Daniel,Khan,Whole Life,Active,2010-11-23,2026-11-30,3933.86,EUR,Quarterly,BR0075,023,TX-C006-0000779,2026-10-24,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-963800,Lucas,Chen,Term Life,Active,2020-01-28,2026-11-30,2422.33,EUR,Annual,BR0018,045,TX-C006-0000780,2026-10-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-376871,Amara,Taylor,Universal Life,Surrendered,2018-05-02,2026-11-30,7794.49,EUR,Annual,BR0117,024,TX-C006-0000781,2026-10-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-239204,Aisha,Khan,Endowment,Lapsed,2018-11-29,2026-11-30,2546.89,EUR,Quarterly,BR0146,025,TX-C006-0000782,2026-10-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-282942,Priya,Wilson,Whole Life,Pending,2024-12-07,2026-11-30,3616.58,EUR,Quarterly,BR0025,006,TX-C006-0000783,2026-11-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-930808,Daniel,Patel,Term Life,Lapsed,2011-05-12,2026-11-30,3360.08,EUR,Semi-Annual,BR0147,021,TX-C006-0000784,2026-11-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-820594,Thandi,Pillay,Group Life,In Force,31/13/2024,2026-11-30,7102.00,EUR,Quarterly,BR0092,034,TX-C006-0000785,2026-11-03,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-143901,Liam,Clark,Whole Life,Active,2019-12-11,2026-11-30,6192.75,EUR,Annual,BR0104,024,TX-C006-0000786,2026-11-20,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-531551,Grace,Wilson,Whole Life,Active,2017-04-25,2026-11-30,8174.52,EUR,Annual,BR0072,002,TX-C006-0000787,2026-11-01,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-820659,Daniel,Singh,Universal Life,Lapsed,2016-05-26,2026-11-30,1939.54,EUR,Semi-Annual,BR0143,019,TX-C006-0000788,2026-11-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-299713,Daniel,Pillay,Universal Life,Lapsed,2022-08-09,2026-11-30,7745.47,EUR,Annual,BR0144,029,TX-C006-0000789,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-902510,Amara,Singh,Whole Life,Paid Up,2013-10-07,2026-11-30,7535.77,EUR,Monthly,BR0128,020,TX-C006-0000790,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-928308,Aarav,Chen,Credit Life,Active,2017-03-22,2026-11-30,8091.22,EUR,Monthly,BR0100,012,TX-C006-0000791,2026-10-01,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-289671,Aarav,Chen,Term Life,Surrendered,2012-10-07,2026-11-30,1605.40,EUR,Annual,BR0058,039,TX-C006-0000792,2026-11-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-401965,Aisha,Dlamini,Universal Life,Lapsed,2024-10-25,2026-11-30,927.45,EUR,Annual,BR0058,005,TX-C006-0000793,2026-11-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-534297,Ethan,Jones,Universal Life,In Force,2024-10-18,2026-11-30,7440.73,EUR,Semi-Annual,BR0009,021,TX-C006-0000794,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-365707,Priya,Patel,Term Life,In Force,2022-02-12,2026-11-30,830.73,EUR,Annual,BR0127,017,TX-C006-0000795,2026-10-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-782202,Aisha,Singh,Term Life,Active,2013-06-05,2026-11-30,4999.85,EUR,Quarterly,BR0051,015,TX-C006-0000796,2026-11-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-291186,Arjun,Khan,Term Life,Active,2014-09-11,2026-11-30,1765.78,EUR,Monthly,BR0130,044,TX-C006-0000797,2026-10-01,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-987348,Arjun,Singh,Group Life,Surrendered,2020-10-29,2026-11-30,5290.21,EUR,Annual,BR0071,041,TX-C006-0000798,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-861251,Liam,Jones,Endowment,Active,2010-03-21,2026-11-30,7652.06,EUR,Semi-Annual,BR0073,009,TX-C006-0000799,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-615516,Daniel,Wilson,Endowment,Active,2018-04-08,2026-11-30,1553.05,EUR,Annual,BR0127,040,TX-C006-0000800,2026-10-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-746939,Aisha,Wilson,Endowment,Lapsed,2021-11-18,2026-11-30,6258.05,EUR,Annual,BR0047,015,TX-C006-0000801,2026-10-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-764732,Amara,Wilson,Universal Life,Active,2020-06-30,2026-11-30,7841.54,EUR,Quarterly,BR0125,028,TX-C006-0000802,2026-10-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-620321,Priya,Mokoena,Term Life,Lapsed,2019-12-03,2026-11-30,2863.09,EUR,Quarterly,BR0077,005,TX-C006-0000803,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-987971,Daniel,Khan,Credit Life,In Force,2018-01-09,2026-11-30,3822.53,EUR,Quarterly,BR0079,013,TX-C006-0000804,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-876411,Lucas,Pillay,Endowment,Surrendered,2011-05-10,2026-11-30,2872.96,EUR,Semi-Annual,BR0021,037,TX-C006-0000805,2026-11-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-865070,Aarav,Clark,Term Life,Lapsed,2016-04-11,2026-11-30,2469.83,EUR,Semi-Annual,BR0120,030,TX-C006-0000806,2026-10-08,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-632205,Lucas,Clark,Term Life,In Force,2018-07-29,2026-11-30,4922.66,EUR,Monthly,BR0127,009,TX-C006-0000807,2026-11-27,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-206760,Grace,Patel,Credit Life,Paid Up,2021-08-07,2026-11-30,1414.36,EUR,Annual,BR0032,014,TX-C006-0000808,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-939664,Isla,Chen,Endowment,Active,2012-05-06,2026-11-30,3949.60,EUR,Annual,BR0137,045,TX-C006-0000809,2026-10-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-328634,Noah,Khan,Universal Life,Active,2025-07-28,2026-11-30,379.96,EUR,Semi-Annual,BR0060,043,TX-C006-0000810,2026-10-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-178497,Oliver,Wilson,Credit Life,Active,2025-10-12,2026-11-30,6331.68,EUR,Quarterly,BR0065,020,TX-C006-0000811,2026-11-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-991560,Zara,Wilson,Group Life,Active,2025-10-15,2026-11-30,6122.30,EUR,Annual,BR0130,033,TX-C006-0000812,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-736969,Priya,Jones,Endowment,Active,2024-03-10,2026-11-30,7707.39,EUR,Monthly,BR0135,022,TX-C006-0000813,2026-11-26,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-634159,Oliver,Adams,Term Life,Lapsed,2014-10-23,2026-11-30,7106.17,EUR,Quarterly,BR0056,006,TX-C006-0000814,2026-11-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-269719,Mia,Brown,Universal Life,Paid Up,2010-10-09,2026-11-30,948.45,EUR,Semi-Annual,BR0147,008,TX-C006-0000815,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-356909,Priya,Singh,Whole Life,Active,2019-01-14,2026-11-30,803.23,EUR,Semi-Annual,BR0131,032,TX-C006-0000816,2026-10-18,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-410061,Daniel,Smith,Term Life,Active,2013-05-30,2026-11-30,4046.22,EUR,Monthly,BR0132,040,TX-C006-0000817,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-872017,Lucas,Khan,Universal Life,Paid Up,2010-12-22,2026-11-30,7986.32,EUR,Annual,BR0087,037,TX-C006-0000818,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-308706,Aarav,Wilson,Universal Life,Lapsed,2018-01-22,2026-11-30,2826.85,EUR,Annual,BR0150,029,TX-C006-0000819,2026-10-01,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-836734,Mia,Smith,Universal Life,Paid Up,2016-09-21,2026-11-30,6603.77,EUR,Monthly,BR0003,017,TX-C006-0000820,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-497886,Amara,Chen,Universal Life,Active,2021-08-09,2026-11-30,1280.93,EUR,Quarterly,BR0048,013,TX-C006-0000821,2026-10-05,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-218781,Mia,Dlamini,Credit Life,Active,2017-01-05,2026-11-30,1707.42,EUR,Quarterly,BR0114,024,TX-C006-0000822,2026-10-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-611410,Arjun,Adams,Universal Life,Lapsed,2017-05-29,2026-11-30,4700.49,EUR,Monthly,BR0047,023,TX-C006-0000823,2026-10-08,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-407018,Ethan,Adams,Credit Life,In Force,2012-10-17,2026-11-30,2567.63,EUR,Quarterly,BR0053,003,TX-C006-0000824,2026-10-10,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-690439,Aisha,Singh,Group Life,Paid Up,2012-10-28,2026-11-30,275.33,EUR,Annual,BR0121,019,TX-C006-0000825,2026-11-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-884592,Amara,Taylor,Credit Life,Pending,2025-06-22,2026-11-30,3424.36,EUR,Monthly,BR0136,039,TX-C006-0000826,2026-11-26,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-754060,Ethan,Khan,Whole Life,Surrendered,2024-04-25,2026-11-30,2413.33,EUR,Annual,BR0140,029,TX-C006-0000827,2026-10-07,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-203250,Oliver,Adams,Credit Life,Pending,2020-01-01,2026-11-30,770.70,EUR,Monthly,BR0016,011,TX-C006-0000828,2026-11-05,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-639478,Priya,Chen,Credit Life,In Force,2020-04-28,2026-11-30,1230.33,EUR,Monthly,BR0071,001,TX-C006-0000829,2026-11-17,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-691542,Zara,Wilson,Whole Life,Lapsed,2021-04-24,2026-11-30,3093.57,EUR,Quarterly,BR0138,015,TX-C006-0000830,2026-11-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-450520,Ethan,Martin,Group Life,Lapsed,2017-06-18,2026-11-30,2396.54,EUR,Annual,BR0148,027,TX-C006-0000831,2026-11-18,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-705923,Isla,Dlamini,Group Life,Active,2015-01-24,2026-11-30,1912.07,EUR,Quarterly,BR0081,022,TX-C006-0000832,2026-10-02,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-823478,Noah,Adams,Universal Life,Active,2023-01-24,2026-11-30,4760.15,EUR,Semi-Annual,BR0023,019,TX-C006-0000833,2026-10-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-426987,Lucas,Chen,Whole Life,Active,2025-07-08,2026-11-30,5402.04,EUR,Semi-Annual,BR0088,031,TX-C006-0000834,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-262367,Aarav,Khan,Credit Life,Active,2023-12-04,2026-11-30,1914.54,EUR,Monthly,BR0068,001,TX-C006-0000835,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-244356,Arjun,Naidoo,Term Life,Lapsed,2011-10-05,2026-11-30,1061.50,EUR,Quarterly,BR0067,039,TX-C006-0000836,2026-11-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance, C006-109734 ,Mia,Dlamini,Universal Life,Lapsed,2013-05-09,2026-11-30,561.92,EUR,Monthly,BR0061,008,TX-C006-0000837,2026-10-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-838716,Liam,Brown,Term Life,Active,2025-02-21,2026-11-30,4189.55,EUR,Annual,BR0130,039,TX-C006-0000838,2026-10-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-305597,Noah,Patel,Endowment,Lapsed,2016-05-20,2026-11-30,"5,058.88",EUR,Semi-Annual,BR0028,027,TX-C006-0000839,2026-11-11,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-640050,Arjun,,Term Life,Active,2021-05-08,2026-11-30,3841.31,EUR,Monthly,BR0014,037,TX-C006-0000840,2026-10-14,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-961176,Aarav,Smith,Credit Life,Lapsed,2020-05-07,2026-11-30,5965.70,EUR,Semi-Annual,BR0091,016,TX-C006-0000841,2026-10-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-588473,Amara,Chen,Endowment,Active,2020-06-25,2026-11-30,,EUR,Semi-Annual,BR0083,001,TX-C006-0000842,2026-10-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-853872,Arjun,Brown,Endowment,Lapsed,2014-05-20,2026-11-30,,EUR,Quarterly,BR0148,001,TX-C006-0000843,2026-11-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-560350,Daniel,Khan,Endowment,Paid Up,2022-12-07,2026-11-30,7020.94,EUR,Monthly,BR0050,027,TX-C006-0000844,2026-10-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-861891,Aarav,Singh,Group Life,Active,2012-07-09,2026-11-30,6495.85,EUR,Monthly,BR0036,006,TX-C006-0000845,2026-11-02,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-407477,Grace,Brown,Endowment,Active,2010-10-14,2026-11-30,1415.47,EUR,Semi-Annual,BR0127,039,TX-C006-0000846,2026-11-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-797364,Noah,Taylor,Group Life,Active,2011-12-20,2026-11-30,4837.75,EUR,Quarterly,BR0033,014,TX-C006-0000847,2026-11-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-543036,Aarav,Adams,Endowment,Surrendered,02/06/2023,2026-11-30,4684.36,EUR,Quarterly,BR0092,008,TX-C006-0000848,2026-11-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-903023,Thandi,Patel,Whole Life,Lapsed,2014-08-11,2026-11-30,5061.51,EUR,Quarterly,BR0132,025,TX-C006-0000849,2026-11-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-609344,Arjun,Martin,Group Life,Paid Up,2018-09-11,2026-11-30,7934.58,EUR,Annual,BR0045,043,TX-C006-0000850,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-824595,Aarav,Wilson,Whole Life,Active,2012-10-27,2026-11-30,3344.85,EUR,Monthly,BR0061,023,TX-C006-0000851,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-870142,Priya,Singh,Universal Life,Active,2012-09-19,2026-11-30,6598.08,EUR,Semi-Annual,BR0038,037,TX-C006-0000852,2026-10-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-474976,Noah,Adams,Endowment,Active,2011-09-23,2026-11-30,7585.16,EUR,Annual,BR0115,006,TX-C006-0000853,2026-11-11,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-983822,Mia,Wilson,Term Life,Active,2012-10-08,2026-11-30,758.84,EUR,Monthly,BR0125,006,TX-C006-0000854,2026-11-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-409850,Mia,Chen,Credit Life,Lapsed,2024-11-20,2026-11-30,869.67,EUR,Monthly,BR0122,019,TX-C006-0000855,2026-10-27,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-669332,Oliver,Patel,Universal Life,Lapsed,2016-12-13,2026-11-30,2186.33,EUR,Monthly,BR0040,009,TX-C006-0000856,2026-10-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-423868,Oliver,Pillay,Universal Life,In Force,2012-06-12,2026-11-30,5506.45,EUR,Monthly,BR0039,011,TX-C006-0000857,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-182290,Amara,Khan,Whole Life,Lapsed,2013-09-07,2026-11-30,3862.70,EUR,Semi-Annual,BR0067,034,TX-C006-0000858,2026-10-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-126376,Thandi,Clark,Endowment,In Force,2023-05-25,2026-11-30,2726.12,EUR,Annual,BR0116,003,TX-C006-0000859,2026-10-31,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-401496,Ethan,Wilson,Universal Life,Active,2023-08-29,2026-11-30,5294.88,EUR,Annual,BR0108,019,TX-C006-0000860,2026-10-19,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-402351,Isla,Wilson,Universal Life,Pending,06/05/2024,2026-11-30,2210.36,EUR,Semi-Annual,BR0100,016,TX-C006-0000861,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-685007,Amara,Brown,Credit Life,Paid Up,2011-01-21,2026-11-30,1480.66,EUR,Semi-Annual,BR0005,009,TX-C006-0000862,2026-10-04,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-904849,Aisha,Taylor,Endowment,In Force,2012-07-22,2026-11-30,7440.84,EUR,Annual,BR0011,044,TX-C006-0000863,2026-10-29,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-719127,Grace,Naidoo,Group Life,Paid Up,2025-12-01,2026-11-30,8330.91,EUR,Annual,BR0068,010,TX-C006-0000864,2026-10-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-676573,Lucas,Patel,Term Life,Active,2010-04-22,2026-11-30,4176.19,EUR,Monthly,BR0078,018,TX-C006-0000865,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-177184,Mia,Jones,Group Life,Active,2010-04-29,2026-11-30,1201.50,EUR,Quarterly,BR0134,020,TX-C006-0000866,2026-10-11,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-147424,Aarav,Patel,Whole Life,Active,2012-08-24,2026-11-30,8061.80,EUR,Semi-Annual,BR0044,030,TX-C006-0000867,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-195305,Aarav,Singh,Group Life,Active,2016-08-03,2026-11-30,1144.64,EUR,Annual,BR0018,032,TX-C006-0000868,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-622072,Mia,Singh,Term Life,Active,2021-11-13,2026-11-30,326.26,EUR,Semi-Annual,BR0023,011,TX-C006-0000869,2026-11-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-639040,Ethan,Wilson,Whole Life,Active,2020-01-25,2026-11-30,6447.79,EUR,Semi-Annual,BR0037,038,TX-C006-0000870,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-762990,Daniel,Wilson,Group Life,Lapsed,2013-01-11,2026-11-30,4094.79,EUR,Semi-Annual,BR0150,029,TX-C006-0000871,2026-11-14,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-279851,Amara,Smith,Group Life,In Force,2018-01-20,2026-11-30,7382.85,EUR,Quarterly,BR0028,019,TX-C006-0000872,2026-11-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-819740,Lucas,Singh,Group Life,Active,2010-11-09,2026-11-30,3913.11,EUR,Annual,BR0138,039,TX-C006-0000873,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-877206,Zara,Wilson,Term Life,Lapsed,2025-05-11,2026-11-30,4979.85,EUR,Semi-Annual,BR0146,003,TX-C006-0000874,2026-11-08,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-832197,Daniel,Taylor,Universal Life,Active,2020-08-02,2026-11-30,1765.97,EUR,Annual,BR0054,043,,2026-10-11,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-672339,Ethan,Taylor,Credit Life,Active,2023-11-17,2026-11-30,6389.34,EUR,Monthly,BR0001,035,TX-C006-0000876,2026-11-24,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-740419,Isla,Clark,Universal Life,Active,2011-05-15,2026-11-30,7269.63,EUR,Monthly,BR0097,033,TX-C006-0000877,2026-10-29,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-565308,Daniel,Mokoena,Whole Life,Paid Up,2021-07-30,2026-11-30,747.54,EUR,Semi-Annual,BR0024,017,TX-C006-0000878,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-868234,Lucas,Patel,Endowment,Pending,2025-08-22,2026-11-30,5315.15,EUR,Monthly,BR0101,017,TX-C006-0000879,2026-10-26,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-536139,Liam,Pillay,Whole Life,Lapsed,2015-09-04,2026-11-30,992.23,EUR,Semi-Annual,BR0072,045,TX-C006-0000880,2026-10-02,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-840691,Thandi,Wilson,Whole Life,Active,2021-07-04,2026-11-30,4807.68,EUR,Annual,BR0096,031,TX-C006-0000881,2026-10-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-418618,Arjun,Singh,Endowment,Active,2013-10-13,2026-11-30,2805.44,EUR,Annual,BR0137,023,TX-C006-0000882,2026-10-12,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-158714,Aisha,Smith,Credit Life,Pending,2025-05-18,2026-11-30,7297.69,EUR,Monthly,BR0046,033,TX-C006-0000883,2026-11-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-429452,Lucas,Clark,Endowment,Paid Up,2024-10-13,2026-11-30,4432.45,EUR,Quarterly,BR0120,031,TX-C006-0000884,2026-10-16,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-204477,Aarav,Wilson,Universal Life,Lapsed,2017-01-27,2026-11-30,7373.87,EUR,Annual,BR0099,037,TX-C006-0000885,2026-10-16,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-439048,Grace,Jones,Whole Life,Pending,2019-04-03,2026-11-30,5988.87,EUR,Quarterly,BR0046,004,TX-C006-0000886,2026-10-08,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-372670,Mia,Clark,Group Life,Active,2017-06-02,2026-11-30,784.10,EUR,Quarterly,BR0141,024,TX-C006-0000887,2026-10-25,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-588320,Lucas,Naidoo,Whole Life,Pending,2023-10-12,2026-11-30,5548.46,EUR,Annual,BR0139,014,TX-C006-0000888,2026-10-02,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-171756,Isla,Martin,Term Life,Active,2015-04-21,2026-11-30,5628.97,EUR,Annual,BR0066,026,TX-C006-0000889,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-513023,Mia,Mokoena,Group Life,Pending,2012-05-07,2026-11-30,2469.57,EUR,Semi-Annual,BR0083,031,TX-C006-0000890,2026-10-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-106647,Lucas,Jones,Group Life,Active,2025-09-09,2026-11-30,3953.96,EUR,Semi-Annual,BR0143,020,TX-C006-0000891,2026-11-27,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-679960,Oliver,Martin,Universal Life,Active,2017-02-15,2026-11-30,3642.90,EUR,Quarterly,BR0094,007,TX-C006-0000892,2026-11-03,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-580995,Lucas,Adams,Universal Life,Lapsed,2023-10-19,2026-11-30,5742.97,EUR,Annual,BR0073,002,TX-C006-0000893,2026-10-30,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-511365,Daniel,Singh,Term Life,Active,2024-10-09,2026-11-30,4745.82,EUR,Monthly,BR0150,026,TX-C006-0000894,2026-10-14,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-976417,Oliver,Mokoena,Term Life,Active,2019-11-06,2026-11-30,3596.45,EUR,Semi-Annual,BR0094,030,TX-C006-0000895,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-963107,Thandi,Adams,Endowment,In Force,2018-02-21,2026-11-30,7180.78,EUR,Annual,BR0126,006,TX-C006-0000896,2026-10-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-848676,Mia,Mokoena,Whole Life,Active,2023-09-09,2026-11-30,3162.57,EUR,Quarterly,BR0114,010,TX-C006-0000897,2026-11-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-734046,Thandi,Taylor,Group Life,Active,2017-01-10,2026-11-30,1313.95,EUR,Annual,BR0099,036,TX-C006-0000898,2026-10-04,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-130817,Noah,Khan,Term Life,Active,2010-12-15,2026-11-30,6913.42,EUR,Monthly,BR0057,020,TX-C006-0000899,2026-11-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-520144,Priya,Pillay,Endowment,Active,2024-12-15,2026-11-30,3738.21,EUR,Monthly,BR0139,004,TX-C006-0000900,2026-11-30,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-838367,Daniel,Jones,Whole Life,Active,2016-11-15,2026-11-30,309.82,EUR,Semi-Annual,BR0097,019,TX-C006-0000901,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-968082,Zara,Dlamini,Universal Life,Active,2012-09-20,2026-11-30,1335.28,EUR,Semi-Annual,BR0079,029,TX-C006-0000902,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-337081,Thandi,Taylor,Term Life,Active,2013-04-29,2026-11-30,2233.47,EUR,Quarterly,BR0059,041,TX-C006-0000903,2026-11-23,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-800536,Priya,Taylor,Group Life,Active,2020-12-31,2026-11-30,1197.75,EUR,Semi-Annual,BR0114,033,TX-C006-0000904,2026-11-07,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-451967,Amara,Taylor,Endowment,Active,2016-04-09,2026-11-30,4573.55,EUR,Quarterly,BR0072,024,TX-C006-0000905,2026-11-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-316950,Ethan,Jones,Term Life,Active,2023-04-18,2026-11-30,5762.56,EUR,Monthly,BR0024,041,TX-C006-0000906,2026-11-27,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-460936,Aisha,Martin,Group Life,Pending,2020-11-23,2026-11-30,4057.40,EUR,Monthly,BR0031,024,TX-C006-0000907,2026-11-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-288872,Aarav,Brown,Endowment,Active,2020-10-07,2026-11-30,4822.34,EUR,Annual,BR0110,041,TX-C006-0000908,2026-10-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-382559,Liam,Dlamini,Universal Life,Pending,2018-01-02,2026-11-30,3636.64,EUR,Annual,BR0039,001,TX-C006-0000909,2026-11-04,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-458712,Daniel,Singh,Group Life,Active,2016-04-07,2026-11-30,2019.58,EUR,Annual,BR0029,001,TX-C006-0000910,2026-10-31,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-593327,Daniel,Wilson,Group Life,In Force,2011-01-04,2026-11-30,3903.33,EUR,Quarterly,BR0138,003,TX-C006-0000911,2026-11-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-994592,Amara,Jones,Group Life,In Force,2019-04-01,2026-11-30,8078.95,EUR,Quarterly,BR0115,033,TX-C006-0000912,2026-10-11,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-796549,Aisha,Wilson,Endowment,In Force,2018-07-26,2026-11-30,1535.19,EUR,Annual,BR0052,016,TX-C006-0000913,2026-10-04,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-399152,Ethan,Dlamini,Endowment,Lapsed,31/13/2024,2026-11-30,1738.64,EUR,Monthly,BR0115,033,TX-C006-0000914,2026-10-09,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-473923,Aarav,Patel,Group Life,In Force,2010-11-23,2026-11-30,4717.22,EUR,Monthly,BR0012,039,TX-C006-0000915,2026-11-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-791906,Amara,Smith,Endowment,Active,2023-05-28,2026-11-30,6412.42,EUR,Quarterly,BR0132,011,TX-C006-0000916,2026-10-13,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-764040,Noah,Khan,Credit Life,In Force,2020-03-26,2026-11-30,2211.76,EUR,Quarterly,BR0076,027,TX-C006-0000917,2026-10-09,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-452874,Noah,Clark,Group Life,In Force,2021-06-04,2026-11-30,1358.13,EUR,Monthly,BR0027,040,TX-C006-0000918,2026-10-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-875115,Aisha,Naidoo,Whole Life,Pending,2014-03-03,2026-11-30,2872.12,EUR,Monthly,BR0138,002,TX-C006-0000919,2026-11-22,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-470973,Aarav,Pillay,Universal Life,Active,2016-05-01,2026-11-30,3295.90,EUR,Quarterly,BR0137,029,TX-C006-0000920,2026-11-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-138148,Grace,Clark,Universal Life,In Force,2015-04-25,2026-11-30,7349.88,EUR,Monthly,BR0121,015,TX-C006-0000921,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-262907,Amara,Patel,Term Life,Active,2022-07-21,2026-11-30,7206.68,EUR,Monthly,BR0086,014,TX-C006-0000922,2026-10-09,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-998762,Grace,Wilson,Universal Life,Active,2023-03-07,2026-11-30,6765.57,EUR,Semi-Annual,BR0038,021,TX-C006-0000923,2026-11-29,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-309692,Daniel,Pillay,Group Life,Active,2018-07-25,2026-11-30,8417.93,EUR,Annual,BR0087,030,TX-C006-0000924,2026-11-22,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-424703,Mia,Chen,Credit Life,Surrendered,2015-10-30,2026-11-30,1763.16,EUR,Quarterly,BR0109,015,TX-C006-0000925,2026-11-23,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-975710,Isla,Clark,Endowment,Active,2023-05-21,2026-11-30,1581.41,EUR,Quarterly,BR0070,015,TX-C006-0000926,2026-10-31,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-904244,Zara,Chen,Endowment,Active,2020-08-13,2026-11-30,638.37,EUR,Annual,BR0029,010,TX-C006-0000927,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-184009,Daniel,Taylor,Term Life,Active,2024-06-05,2026-11-30,7179.39,EUR,Semi-Annual,BR0016,042,TX-C006-0000928,2026-11-09,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-371981,Oliver,Jones,Group Life,Active,2018-06-07,2026-11-30,7919.55,EUR,Semi-Annual,BR0054,025,TX-C006-0000929,2026-10-16,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-799972,Liam,Brown,Term Life,Paid Up,2010-09-04,2026-11-30,3390.66,EUR,Semi-Annual,BR0038,030,TX-C006-0000930,2026-10-06,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-211955,Arjun,Patel,Group Life,Active,2012-03-04,2026-11-30,6107.82,EUR,Quarterly,BR0073,033,TX-C006-0000931,2026-11-28,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-260797,Thandi,Mokoena,Endowment,Lapsed,2018-12-15,2026-11-30,5715.93,EUR,Monthly,BR0101,010,TX-C006-0000932,2026-10-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-673282,Grace,Jones,Group Life,Lapsed,2011-12-22,2026-11-30,913.18,EUR,Quarterly,BR0032,003,TX-C006-0000933,2026-11-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-810539,Aarav,Brown,Group Life,Lapsed,2011-01-01,2026-11-30,3042.24,EUR,Semi-Annual,BR0009,030,TX-C006-0000934,2026-10-28,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-817241,Amara,Khan,Whole Life,Paid Up,2021-11-28,2026-11-30,5556.71,EUR,Quarterly,BR0014, 039,TX-C006-0000935,2026-11-29,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-509345,Mia,Adams,Universal Life,In Force,2016-05-22,2026-11-30,3969.31,EUR,Semi-Annual,BR0034,003,TX-C006-0000936,2026-11-10,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-134945,Amara,Martin,Term Life,Active,2012-04-13,2026-11-30,6980.66,EUR,Monthly,BR0143,042,TX-C006-0000937,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-850750,Amara,Smith,Term Life,Paid Up,2015-12-09,2026-11-30,6955.86,EUR,Quarterly,BR0134,004,TX-C006-0000938,2026-11-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-496033,Lucas,Brown,Endowment,Active,2023-02-19,2026-11-30,2947.16,EUR,Annual,BR0146,033,TX-C006-0000939,2026-11-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-124078,Noah,Patel,Group Life,Active,2024-01-19,2026-11-30,1483.64,EUR,Annual,BR0123,028,TX-C006-0000940,2026-10-18,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-882364,Grace,Chen,Whole Life,In Force,2015-02-06,2026-11-30,3034.60,EUR,Semi-Annual,BR0027,030,TX-C006-0000941,2026-11-19,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-213114,Aisha,Smith,Endowment,In Force,2024-02-20,2026-11-30,332.48,EUR,Semi-Annual,BR0065,003,TX-C006-0000942,2026-10-04,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-252279,Thandi,Singh,Whole Life,Paid Up,2011-12-09,2026-11-30,6347.82,EUR,Monthly,BR0137,030,TX-C006-0000943,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-813807,Ethan,Pillay,Term Life,Active,2013-01-11,2026-11-30,5154.34,EUR,Quarterly,BR0149,021,TX-C006-0000944,2026-10-17,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-375555,Grace,Mokoena,Term Life,Active,01/03/2012,2026-11-30,,EUR,Annual,BR0131,007,TX-C006-0000945,2026-10-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-143019,Priya,Patel,Term Life,In Force,2015-12-06,2026-11-30,5945.71,EUR,Quarterly,BR0104,043,TX-C006-0000946,2026-11-21,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-221072,Oliver,Jones,Credit Life,Active,2019-11-04,2026-11-30,8152.66,EUR,Semi-Annual,BR0122,014,TX-C006-0000947,2026-11-15,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-855271,Arjun,Smith,Group Life,Active,2019-09-21,2026-11-30,2755.32,EUR,Monthly,BR0056, 035,TX-C006-0000948,2026-10-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-368338,Thandi,Adams,Universal Life,Active,2024-04-25,2026-11-30,7954.92,EUR,Quarterly,BR0136,033,TX-C006-0000949,2026-10-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-334579,Noah,Wilson,Term Life,Active,2010-10-02,2026-11-30,5140.83,EUR,Monthly,BR0018,023,TX-C006-0000950,2026-11-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-720137,Thandi,Naidoo,Term Life,Active,2020-06-08,2026-11-30,3925.72,EUR,Semi-Annual,BR0144,020,TX-C006-0000951,2026-11-23,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-278893,Liam,Adams,Credit Life,Paid Up,2014-06-05,2026-11-30,485.34,EUR,Annual,BR0131,009,TX-C006-0000952,2026-10-06,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-121117,Priya,Adams,Term Life,Active,2013-06-01,2026-11-30,495.54,EUR,Semi-Annual,BR0076,027,TX-C006-0000953,2026-11-11,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-643459,Isla,Adams,Whole Life,Active,2010-04-17,2026-11-30,5542.54,EUR,Quarterly,BR0025,045,TX-C006-0000954,2026-11-15,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-847258,Aarav,Wilson,Whole Life,Active,2016-11-11,2026-11-30,8249.52,EUR,Annual,BR0067,010,TX-C006-0000955,2026-10-26,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-337657,Grace,Martin,Endowment,Paid Up,2016-01-31,2026-11-30,4895.76,EUR,Annual,BR0030,019,TX-C006-0000956,2026-11-25,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-721731,Mia,Adams,Whole Life,Paid Up,2016-12-31,2026-11-30,3382.83,EUR,Monthly,BR0036,014,TX-C006-0000957,2026-11-30,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-823820,Liam,Adams,Term Life,Paid Up,2011-01-05,2026-11-30,"EUR 8,181.53",EUR,Quarterly,BR0039,034,TX-C006-0000958,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-891454,Ethan,Taylor,Whole Life,Lapsed,2012-06-17,2026-11-30,5073.49,EUR,Monthly,BR0096,028,TX-C006-0000959,2026-10-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-521441,Aarav,Khan,Term Life,Pending,2013-04-29,2026-11-30,7631.88,EUR,Quarterly,BR0117,004,TX-C006-0000960,2026-10-05,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-920535,Aisha,Mokoena,Whole Life,Paid Up,2019-03-07,2026-11-30,7162.42,EUR,Monthly,BR0018,011,TX-C006-0000961,2026-10-08,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-114192,Lucas,Clark,Term Life,Active,2014-06-20,2026-11-30,5814.19,EUR,Annual,BR0082,015,TX-C006-0000962,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-410439,Zara,Patel,Term Life,Lapsed,2015-08-11,2026-11-30,5871.94,EUR,Monthly,BR0127,027,TX-C006-0000963,2026-10-25,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-909852,Mia,Khan,Term Life,Surrendered,2012-09-14,2026-11-30,3026.25,EUR,Quarterly,BR0042,004,TX-C006-0000964,2026-10-24,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-374618,Grace,Pillay,Term Life,Active,2025-03-28,2026-11-30,3764.66,EUR,Quarterly,BR0034,011,TX-C006-0000965,2026-10-20,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-980767,Aarav,Mokoena,Whole Life,Pending,2015-06-26,2026-11-30,685.93,EUR,Quarterly,BR0137,033,TX-C006-0000966,2026-11-28,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-235348,Zara,Naidoo,Whole Life,Active,2010-12-13,2026-11-30,6090.92,EUR,Monthly,BR0116,016,TX-C006-0000967,2026-10-15,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-850934,Isla,Brown,Whole Life,Active,2015-05-28,2026-11-30,3335.28,EUR,Monthly,BR0007,023,TX-C006-0000968,2026-11-07,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-274664,Lucas,Dlamini,Group Life,Active,31/13/2024,2026-11-30,1388.35,EUR,Quarterly,BR0145,031,TX-C006-0000969,2026-10-10,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-337922,Priya,Naidoo,Group Life,Active,2022-06-03,2026-11-30,2630.14,EUR,Quarterly,BR0106,025,TX-C006-0000970,2026-10-11,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-325356,Daniel,Taylor,Endowment,Active,2018-10-28,2026-11-30,8414.79,EUR,Quarterly,BR0106,013,TX-C006-0000971,2026-10-13,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-328066,Isla,Pillay,Endowment,Active,2022-02-12,2026-11-30,6918.52,EUR,Monthly,BR0004,033,TX-C006-0000972,2026-10-06,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-707411,Grace,Martin,Credit Life,Active,2022-03-20,2026-11-30,3526.20,EUR,Quarterly,BR0004,041,TX-C006-0000973,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-566688,Isla,Singh,Term Life,Active,2010-04-26,2026-11-30,3544.31,EUR,Quarterly,BR0021,038,TX-C006-0000974,2026-11-04,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-901803,Liam,Naidoo,Universal Life,Active,2010-04-16,2026-11-30,701.46,EUR,Monthly,BR0080,036,TX-C006-0000975,2026-11-21,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-866049,Grace,Martin,Whole Life,Active,2018-05-10,2026-11-30,6038.71,EUR,Monthly,BR0005,032,TX-C006-0000976,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-675792,Amara,Naidoo,Endowment,Surrendered,2015-04-26,2026-11-30,6104.74,EUR,Annual,BR0061,040,TX-C006-0000977,2026-11-21,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-461104,Noah,Adams,Credit Life,Lapsed,2022-04-21,2026-11-30,1606.20,EUR,Annual,BR0084,013,TX-C006-0000978,2026-10-12,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-334029,Grace,Khan,Group Life,Active,2014-03-12,2026-11-30,5512.33,EUR,Annual,BR0016,045,TX-C006-0000979,2026-11-29,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-388619,Arjun,Taylor,Whole Life,Surrendered,2025-11-06,2026-11-30,3562.25,EUR,Annual,BR0104,039,TX-C006-0000980,2026-10-19,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-923617,Ethan,Dlamini,Endowment,Actve,2014-02-13,2026-11-30,423.96,EUR,Semi-Annual,BR0003,033,TX-C006-0000981,2026-11-19,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-940143,Aarav,Mokoena,Universal Life,Active,2023-01-07,2026-11-30,2366.40,EUR,Semi-Annual,BR0072,012,TX-C006-0000982,2026-10-05,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-957791,Arjun,Martin,Credit Life,Active,2016-01-04,2026-11-30,5044.29,EUR,Quarterly,BR0103,043,TX-C006-0000983,2026-11-21,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-326337,Grace,Adams,Credit Life,Paid Up,2019-09-20,2026-11-30,4311.85,EUR,Annual,BR0091,013,TX-C006-0000984,2026-10-15,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-241113,Priya,Chen,Credit Life,Lapsed,2025-02-03,2026-11-30,1015.51,EUR,Annual,BR0043,041,TX-C006-0000985,2026-11-24,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-317285,Thandi,Brown,Term Life,In Force,2010-06-26,2026-11-30,7705.06,EUR,Monthly,BR0029,040,TX-C006-0000986,2026-10-13,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-128541,Aarav,Naidoo,Term Life,Active,2013-11-30,2026-11-30,2380.79,EUR,Annual,BR0149,004,TX-C006-0000987,2026-10-29,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-416491,Amara,Chen,Term Life,In Force,2014-12-03,2026-11-30,6069.95,EUR,Monthly,BR0116,037,TX-C006-0000988,2026-10-18,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-543762,Amara,Dlamini,Whole Life,Active,2017-10-23,2026-11-30,843.61,EUR,Monthly,BR0137,019,TX-C006-0000989,2026-11-03,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-695129,Thandi,Khan,Term Life,Active,2017-12-28,2026-11-30,4538.38,EUR,Monthly,BR0117,001,TX-C006-0000990,2026-10-17,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-494521,Isla,Pillay,Universal Life,Surrendered,2017-10-21,2026-11-30,1288.28,EUR,Semi-Annual,BR0074,021,TX-C006-0000991,2026-11-13,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-635568,Lucas,Martin,Endowment,Lapsed,2020-03-29,2026-11-30,7719.74,EUR,Monthly,BR0036,028,TX-C006-0000992,2026-11-11,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-716137,Thandi,Wilson,Group Life,In Force,2018-07-04,2026-11-30,1072.67,EUR,Annual,BR0033,034,TX-C006-0000993,2026-10-22,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-871644,Grace,Wilson,Term Life,In Force,2015-05-21,2026-11-30,2667.02,EUR,Quarterly,BR0051,027,TX-C006-0000994,2026-11-27,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-430332,Isla,Pillay,Endowment,Active,2013-01-23,2026-11-30,5072.74,EUR,Monthly,BR0013,030,TX-C006-0000995,2026-11-23,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-595116,Lucas,Adams,Universal Life,Active,2011-10-17,2026-11-30,3312.36,EUR,Quarterly,BR0111,013,TX-C006-0000996,2026-11-22,PolicyAdmin,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-442350,Oliver,Naidoo,Term Life,Active,2018-06-15,2026-11-30,5799.78,EUR,Semi-Annual,BR0082,023,TX-C006-0000997,2026-10-20,LegacyLife,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-361958,Zara,Taylor,Group Life,Active,2012-07-08,2026-11-30,256.88,EUR,Annual,BR0113,031,TX-C006-0000998,2026-11-14,ClientExtract,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-725039,Noah,Taylor,Endowment,Paid Up,2016-03-19,2026-11-30,2751.10,EUR,Annual,BR0080,011,TX-C006-0000999,2026-11-12,BrokerPortal,C006_InForcePolicies_2026-11
+C006,FirstHarbour Assurance,C006-678575,Liam,Taylor,Group Life,Active,2010-12-14,2026-11-30,4375.57,EUR,Annual,BR0017,004,TX-C006-0001000,2026-10-12,LegacyLife,C006_InForcePolicies_2026-11

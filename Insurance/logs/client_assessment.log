@@ -1,0 +1,97 @@
+2026-12-23 01:52:00,119 | INFO | Munich Re file assessment pipeline started
+2026-12-23 01:52:00,119 | INFO | Project folder: /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance
+2026-12-23 01:52:00,119 | INFO | Input folder: /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/data
+2026-12-23 01:52:00,119 | INFO | Input files discovered: 40
+2026-12-23 01:52:00,119 | INFO | =================================================================
+2026-12-23 01:52:00,119 | INFO | Running stage: inventory
+2026-12-23 01:52:00,120 | INFO | Stage 1: file inventory started
+2026-12-23 01:52:00,130 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/file_inventory.csv (40 rows)
+2026-12-23 01:52:00,130 | INFO | Stage 1 completed: 40 files inventoried
+2026-12-23 01:52:00,131 | INFO | =================================================================
+2026-12-23 01:52:00,131 | INFO | Running stage: profile
+2026-12-23 01:52:00,131 | INFO | Stage 2: CSV profiling started
+2026-12-23 01:52:00,618 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/csv_profile.csv (10 rows)
+2026-12-23 01:52:00,620 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/csv_column_profile.csv (189 rows)
+2026-12-23 01:52:00,620 | INFO | =================================================================
+2026-12-23 01:52:00,620 | INFO | Running stage: excel-inspect
+2026-12-23 01:52:00,620 | INFO | Stage 3: Excel inspection started
+2026-12-23 01:52:02,604 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/excel_structure_profile.csv (10 rows)
+2026-12-23 01:52:02,604 | INFO | =================================================================
+2026-12-23 01:52:02,605 | INFO | Running stage: extract
+2026-12-23 01:52:02,605 | INFO | Stage 4: CSV extraction started
+2026-12-23 01:52:02,635 | INFO | CSV extracted: C001_AsterLife_PolicyRegister_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,661 | INFO | CSV extracted: C002_BluePeakAssurance_PremiumReceipts_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,691 | INFO | CSV extracted: C003_CedarMutual_ClaimsRegister_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,718 | INFO | CSV extracted: C004_DeltaShieldLife_PolicyMovements_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,747 | INFO | CSV extracted: C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,772 | INFO | CSV extracted: C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,797 | INFO | CSV extracted: C007_GraniteLife_PremiumArrears_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,824 | INFO | CSV extracted: C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,848 | INFO | CSV extracted: C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv (1000 rows)
+2026-12-23 01:52:02,874 | INFO | CSV extracted: C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv (1000 rows)
+2026-12-23 01:52:03,019 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/csv_extracted.csv (10000 rows)
+2026-12-23 01:52:03,021 | INFO | Stage 5: Excel extraction started
+2026-12-23 01:52:03,401 | INFO | Excel extracted: C001_AsterLife_PolicyRegister_2026-11.xlsx / Data Export (1000 rows; header row 6)
+2026-12-23 01:52:03,799 | INFO | Excel extracted: C002_BluePeakAssurance_PremiumReceipts_2026-11.xlsx / Sheet1 (1000 rows; header row 11)
+2026-12-23 01:52:04,246 | INFO | Excel extracted: C003_CedarMutual_ClaimsRegister_2026-11.xlsx / Data Export (1000 rows; header row 7)
+2026-12-23 01:52:04,610 | INFO | Excel extracted: C004_DeltaShieldLife_PolicyMovements_2026-11.xlsx / Data Export (1000 rows; header row 9)
+2026-12-23 01:52:05,017 | INFO | Excel extracted: C005_EvergreenLifePartners_MonthlyAccount_2026-11.xlsx / Sheet1 (1000 rows; header row 5)
+2026-12-23 01:52:05,454 | INFO | Excel extracted: C006_FirstHarbourAssurance_InForcePolicies_2026-11.xlsx / Nov 2026 (1000 rows; header row 10)
+2026-12-23 01:52:05,874 | INFO | Excel extracted: C007_GraniteLife_PremiumArrears_2026-11.xlsx / Sheet1 (1000 rows; header row 9)
+2026-12-23 01:52:06,310 | INFO | Excel extracted: C008_HorizonBenefitGroup_ClaimsPayments_2026-11.xlsx / Monthly Data (1000 rows; header row 11)
+2026-12-23 01:52:06,756 | INFO | Excel extracted: C009_IvoryOakInsurance_BrokerPortfolio_2026-11.xlsx / Policies (1000 rows; header row 11)
+2026-12-23 01:52:07,111 | INFO | Excel extracted: C010_JuniperLife&Pensions_PolicyExceptions_2026-11.xlsx / Sheet1 (1000 rows; header row 6)
+2026-12-23 01:52:07,251 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/excel_extracted.csv (10000 rows)
+2026-12-23 01:52:07,253 | INFO | Stage 6: TXT extraction started
+2026-12-23 01:52:07,364 | INFO | TXT identified: C001_AsterLife_PolicyRegister_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,472 | INFO | TXT identified: C002_BluePeakAssurance_PremiumReceipts_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,576 | INFO | TXT identified: C003_CedarMutual_ClaimsRegister_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,676 | INFO | TXT identified: C004_DeltaShieldLife_PolicyMovements_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,766 | INFO | TXT identified: C005_EvergreenLifePartners_MonthlyAccount_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,853 | INFO | TXT identified: C006_FirstHarbourAssurance_InForcePolicies_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:07,939 | INFO | TXT identified: C007_GraniteLife_PremiumArrears_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:08,021 | INFO | TXT identified: C008_HorizonBenefitGroup_ClaimsPayments_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:08,100 | INFO | TXT identified: C009_IvoryOakInsurance_BrokerPortfolio_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:08,176 | INFO | TXT identified: C010_JuniperLife&Pensions_PolicyExceptions_2026-11.txt (1000 record blocks)
+2026-12-23 01:52:08,273 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/txt_extracted.csv (10000 rows)
+2026-12-23 01:52:08,277 | INFO | Stage 7: PDF extraction started
+2026-12-23 01:52:13,203 | INFO | PDF extracted: C001_AsterLife_PolicyRegister_2026-11.pdf (1000 rows)
+2026-12-23 01:52:18,058 | INFO | PDF extracted: C002_BluePeakAssurance_PremiumReceipts_2026-11.pdf (1000 rows)
+2026-12-23 01:52:22,800 | INFO | PDF extracted: C003_CedarMutual_ClaimsRegister_2026-11.pdf (1000 rows)
+2026-12-23 01:52:27,309 | INFO | PDF extracted: C004_DeltaShieldLife_PolicyMovements_2026-11.pdf (1000 rows)
+2026-12-23 01:52:32,270 | INFO | PDF extracted: C005_EvergreenLifePartners_MonthlyAccount_2026-11.pdf (1000 rows)
+2026-12-23 01:52:37,328 | INFO | PDF extracted: C006_FirstHarbourAssurance_InForcePolicies_2026-11.pdf (1000 rows)
+2026-12-23 01:52:42,334 | INFO | PDF extracted: C007_GraniteLife_PremiumArrears_2026-11.pdf (1000 rows)
+2026-12-23 01:52:46,956 | INFO | PDF extracted: C008_HorizonBenefitGroup_ClaimsPayments_2026-11.pdf (1000 rows)
+2026-12-23 01:52:51,360 | INFO | PDF extracted: C009_IvoryOakInsurance_BrokerPortfolio_2026-11.pdf (1000 rows)
+2026-12-23 01:52:56,172 | INFO | PDF extracted: C010_JuniperLife&Pensions_PolicyExceptions_2026-11.pdf (1000 rows)
+2026-12-23 01:52:56,257 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/pdf_extracted.csv (10000 rows)
+2026-12-23 01:52:56,274 | INFO | =================================================================
+2026-12-23 01:52:56,275 | INFO | Running stage: consolidate
+2026-12-23 01:52:56,275 | INFO | Stage 8: consolidation started
+2026-12-23 01:52:56,331 | INFO | Loaded csv_extracted.csv: 10000 rows
+2026-12-23 01:52:56,390 | INFO | Loaded excel_extracted.csv: 10000 rows
+2026-12-23 01:52:56,447 | INFO | Loaded txt_extracted.csv: 10000 rows
+2026-12-23 01:52:56,500 | INFO | Loaded pdf_extracted.csv: 10000 rows
+2026-12-23 01:52:56,712 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/consolidated_client_data.csv (40000 rows)
+2026-12-23 01:52:56,712 | INFO | Consolidated total: 40000 rows
+2026-12-23 01:52:56,723 | INFO | =================================================================
+2026-12-23 01:52:56,723 | INFO | Running stage: quality
+2026-12-23 01:52:56,723 | INFO | Stage 9: quality checks started
+2026-12-23 01:53:07,836 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/exception_report.csv (30768 rows)
+2026-12-23 01:53:07,840 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/quality_summary_by_file.csv (40 rows)
+2026-12-23 01:53:07,840 | INFO | Quality checks: 40000 records, 30768 exceptions
+2026-12-23 01:53:07,851 | INFO | =================================================================
+2026-12-23 01:53:07,851 | INFO | Running stage: reconcile
+2026-12-23 01:53:07,852 | INFO | Stage 10: reconciliation started
+2026-12-23 01:53:07,997 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/reconciliation_report.csv (40 rows)
+2026-12-23 01:53:07,998 | INFO | =================================================================
+2026-12-23 01:53:07,998 | INFO | Running stage: layout
+2026-12-23 01:53:07,998 | INFO | Stage 11: layout variation review started
+2026-12-23 01:53:08,017 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/layout_variation_review.csv (20 rows)
+2026-12-23 01:53:08,017 | INFO | =================================================================
+2026-12-23 01:53:08,017 | INFO | Running stage: failures
+2026-12-23 01:53:08,017 | INFO | Stage 12: file failure assessment started
+2026-12-23 01:53:09,839 | INFO | Saved /home/madhu/Anvisoft_backup/python_projects/raw_data/Insurance/output/file_failure_assessment.csv (40 rows)
+2026-12-23 01:53:09,839 | INFO | =================================================================
+2026-12-23 01:53:09,839 | INFO | Pipeline completed. Review output/ and logs/.

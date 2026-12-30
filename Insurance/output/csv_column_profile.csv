@@ -1,0 +1,190 @@
+﻿FileName,ColumnName,NonNullCount,NullCount,BlankStringCount,DistinctValues,SampleValues
+C001_AsterLife_PolicyRegister_2026-11.csv,ClientCode,1000,0,0,1,C001 | C001 | C001
+C001_AsterLife_PolicyRegister_2026-11.csv,ClientName,1000,0,0,1,Aster Life | Aster Life | Aster Life
+C001_AsterLife_PolicyRegister_2026-11.csv,PolicyNumber,1000,0,0,1000,C001-404083 | C001-363761 | C001-339673
+C001_AsterLife_PolicyRegister_2026-11.csv,InsuredFirstName,1000,0,0,16,Noah | Aarav | Grace
+C001_AsterLife_PolicyRegister_2026-11.csv,InsuredLastName,994,6,6,16,Brown | Patel | Naidoo
+C001_AsterLife_PolicyRegister_2026-11.csv,ProductType,1000,0,0,6,Term Life | Whole Life | Credit Life
+C001_AsterLife_PolicyRegister_2026-11.csv,PolicyStatus,1000,0,0,7,Active | In Force | Surrendered
+C001_AsterLife_PolicyRegister_2026-11.csv,InceptionDate,1000,0,0,911,2018-09-05 | 2021-03-05 | 2019-09-02
+C001_AsterLife_PolicyRegister_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C001_AsterLife_PolicyRegister_2026-11.csv,PremiumAmount,988,12,12,988,4841.60 | 825.06 | 8408.01
+C001_AsterLife_PolicyRegister_2026-11.csv,Currency,1000,0,0,1,ZAR | ZAR | ZAR
+C001_AsterLife_PolicyRegister_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Semi-Annual | Quarterly
+C001_AsterLife_PolicyRegister_2026-11.csv,BrokerCode,1000,0,0,150,BR0079 | BR0095 | BR0027
+C001_AsterLife_PolicyRegister_2026-11.csv,BranchCode,1000,0,0,61,012 | 021 | 011
+C001_AsterLife_PolicyRegister_2026-11.csv,TransactionReference,999,1,1,999,TX-C001-0000001 | TX-C001-0000002 | TX-C001-0000003
+C001_AsterLife_PolicyRegister_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-17 | 2026-10-29 | 2026-10-11
+C001_AsterLife_PolicyRegister_2026-11.csv,SourceSystem,1000,0,0,4,LegacyLife | LegacyLife | LegacyLife
+C001_AsterLife_PolicyRegister_2026-11.csv,SourceFile,1000,0,0,1,C001_PolicyRegister_2026-11 | C001_PolicyRegister_2026-11 | C001_PolicyRegister_2026-11
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,ClientCode,1000,0,0,1,C002 | C002 | C002
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,ClientName,1000,0,0,1,BluePeak Assurance | BluePeak Assurance | BluePeak Assurance
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,PolicyNumber,1000,0,0,1000,C002-107662 | C002-846396 | C002-729532
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,InsuredFirstName,1000,0,0,16,Liam | Noah | Liam
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,InsuredLastName,979,21,21,16,Clark | Taylor | Taylor
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,ProductType,1000,0,0,6,Term Life | Whole Life | Endowment
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,PolicyStatus,1000,0,0,7,Active | Active | In Force
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,InceptionDate,1000,0,0,928,2014-12-17 | 2022-03-08 | 2021-04-06
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,PremiumAmount,990,10,10,990,3712.65 | 7092.91 | 2323.24
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,Currency,1000,0,0,1,GBP | GBP | GBP
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,PaymentFrequency,1000,0,0,4,Annual | Semi-Annual | Semi-Annual
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,BrokerCode,1000,0,0,149,BR0089 | BR0106 | BR0108
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,BranchCode,1000,0,0,66,020 | 031 | 042
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,TransactionReference,994,6,6,994,TX-C002-0000001 | TX-C002-0000002 | TX-C002-0000003
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,TransactionDate,1000,0,0,61,2026-11-26 | 2026-11-22 | 2026-11-13
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,SourceSystem,1000,0,0,4,PolicyAdmin | PolicyAdmin | BrokerPortal
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,PaymentMethod,1000,0,0,4,Card | Bank Transfer | Card
+C002_BluePeakAssurance_PremiumReceipts_2026-11.csv,SourceFile,1000,0,0,1,C002_PremiumReceipts_2026-11 | C002_PremiumReceipts_2026-11 | C002_PremiumReceipts_2026-11
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ClientCode,1000,0,0,1,C003 | C003 | C003
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ClientName,1000,0,0,1,Cedar Mutual | Cedar Mutual | Cedar Mutual
+C003_CedarMutual_ClaimsRegister_2026-11.csv,PolicyNumber,1000,0,0,1000,C003-475820 | C003-780306 | C003-488699
+C003_CedarMutual_ClaimsRegister_2026-11.csv,InsuredFirstName,1000,0,0,16,Mia | Daniel | Arjun
+C003_CedarMutual_ClaimsRegister_2026-11.csv,InsuredLastName,989,11,11,16,Smith | Naidoo | Jones
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ProductType,1000,0,0,6,Endowment | Whole Life | Universal Life
+C003_CedarMutual_ClaimsRegister_2026-11.csv,PolicyStatus,1000,0,0,7,Active | Active | Lapsed
+C003_CedarMutual_ClaimsRegister_2026-11.csv,InceptionDate,1000,0,0,912,2022-06-04 | 2010-09-02 | 2025-08-18
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C003_CedarMutual_ClaimsRegister_2026-11.csv,PremiumAmount,984,16,16,982,4869.86 | 2443.89 | 683.23
+C003_CedarMutual_ClaimsRegister_2026-11.csv,Currency,1000,0,0,1,INR | INR | INR
+C003_CedarMutual_ClaimsRegister_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Quarterly | Quarterly
+C003_CedarMutual_ClaimsRegister_2026-11.csv,BrokerCode,1000,0,0,149,BR0003 | BR0053 | BR0040
+C003_CedarMutual_ClaimsRegister_2026-11.csv,BranchCode,1000,0,0,63,029 | 015 | 027
+C003_CedarMutual_ClaimsRegister_2026-11.csv,TransactionReference,995,5,5,995,TX-C003-0000001 | TX-C003-0000003 | TX-C003-0000004
+C003_CedarMutual_ClaimsRegister_2026-11.csv,TransactionDate,1000,0,0,61,2026-11-27 | 2026-10-06 | 2026-11-13
+C003_CedarMutual_ClaimsRegister_2026-11.csv,SourceSystem,1000,0,0,4,LegacyLife | LegacyLife | PolicyAdmin
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ClaimReference,273,727,727,273,CLM-C003-000006 | CLM-C003-000007 | CLM-C003-000009
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ClaimAmount,274,726,726,274,132353.91 | 160839.37 | 231111.48
+C003_CedarMutual_ClaimsRegister_2026-11.csv,ClaimStatus,278,722,722,5,Under Review | Declined | Approved
+C003_CedarMutual_ClaimsRegister_2026-11.csv,SourceFile,1000,0,0,1,C003_ClaimsRegister_2026-11 | C003_ClaimsRegister_2026-11 | C003_ClaimsRegister_2026-11
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,ClientCode,1000,0,0,1,C004 | C004 | C004
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,ClientName,1000,0,0,1,Delta Shield Life | Delta Shield Life | Delta Shield Life
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,PolicyNumber,1000,0,0,1000,C004-296996 | C004-990675 | C004-278881
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,InsuredFirstName,1000,0,0,16,Aarav | Aisha | Liam
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,InsuredLastName,993,7,7,16,Smith | Taylor | Adams
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,ProductType,1000,0,0,6,Universal Life | Endowment | Term Life
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,PolicyStatus,1000,0,0,7,Active | Active | Actve
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,InceptionDate,1000,0,0,915,2012-12-26 | 2013-04-20 | 2013-09-20
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,PremiumAmount,985,15,15,985,7971.16 | 319.48 | 1718.61
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,Currency,1000,0,0,1,AUD | AUD | AUD
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,PaymentFrequency,1000,0,0,4,Annual | Semi-Annual | Monthly
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,BrokerCode,1000,0,0,150,BR0108 | BR0105 | BR0089
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,BranchCode,1000,0,0,62,014 | 039 | 026
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,TransactionReference,995,5,5,995,TX-C004-0000001 | TX-C004-0000002 | TX-C004-0000003
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-08 | 2026-11-30 | 2026-11-22
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,SourceSystem,1000,0,0,4,PolicyAdmin | LegacyLife | BrokerPortal
+C004_DeltaShieldLife_PolicyMovements_2026-11.csv,SourceFile,1000,0,0,1,C004_PolicyMovements_2026-11 | C004_PolicyMovements_2026-11 | C004_PolicyMovements_2026-11
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,ClientCode,1000,0,0,1,C005 | C005 | C005
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,ClientName,1000,0,0,1,Evergreen Life Partners | Evergreen Life Partners | Evergreen Life Partners
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,PolicyNumber,1000,0,0,1000,C005-696730 | C005-516508 | C005-758010
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,InsuredFirstName,1000,0,0,16,Arjun | Mia | Oliver
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,InsuredLastName,990,10,10,16,Taylor | Martin | Brown
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,ProductType,1000,0,0,6,Universal Life | Credit Life | Group Life
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,PolicyStatus,1000,0,0,7,Pending | Active | Active
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,InceptionDate,1000,0,0,914,2011-03-06 | 2011-05-08 | 2024-02-17
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,PremiumAmount,991,9,9,991,"4,945.89 | 4517.79 | 1107.44"
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,Currency,1000,0,0,1,CAD | CAD | CAD
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Annual | Annual
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,BrokerCode,1000,0,0,150,BR0032 | BR0109 | BR0135
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,BranchCode,1000,0,0,59,015 | 035 | 030
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,TransactionReference,996,4,4,996,TX-C005-0000001 | TX-C005-0000002 | TX-C005-0000003
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-30 | 2026-11-13 | 2026-10-30
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,SourceSystem,1000,0,0,4,BrokerPortal | PolicyAdmin | LegacyLife
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,PaymentMethod,1000,0,0,4,Card | Payroll | Card
+C005_EvergreenLifePartners_MonthlyAccount_2026-11.csv,SourceFile,1000,0,0,1,C005_MonthlyAccount_2026-11 | C005_MonthlyAccount_2026-11 | C005_MonthlyAccount_2026-11
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,ClientCode,1000,0,0,1,C006 | C006 | C006
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,ClientName,1000,0,0,1,FirstHarbour Assurance | FirstHarbour Assurance | FirstHarbour Assurance
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,PolicyNumber,1000,0,0,1000,C006-451684 | C006-208219 | C006-987431
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,InsuredFirstName,1000,0,0,16,Aarav | Thandi | Mia
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,InsuredLastName,993,7,7,16,Patel | Wilson | Wilson
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,ProductType,1000,0,0,6,Term Life | Group Life | Whole Life
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,PolicyStatus,1000,0,0,7,Paid Up | Pending | Pending
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,InceptionDate,1000,0,0,905,2022-11-30 | 2016-06-23 | 2023-02-16
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,PremiumAmount,984,16,16,983,"932.64 | EUR 5,633.69 | 7988.83"
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,Currency,1000,0,0,1,EUR | EUR | EUR
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Annual | Quarterly
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,BrokerCode,1000,0,0,149,BR0058 | BR0075 | BR0071
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,BranchCode,1000,0,0,60,010 | 021 | 002
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,TransactionReference,996,4,4,996,TX-C006-0000001 | TX-C006-0000002 | TX-C006-0000003
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-16 | 2026-10-02 | 2026-11-05
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,SourceSystem,1000,0,0,4,BrokerPortal | LegacyLife | ClientExtract
+C006_FirstHarbourAssurance_InForcePolicies_2026-11.csv,SourceFile,1000,0,0,1,C006_InForcePolicies_2026-11 | C006_InForcePolicies_2026-11 | C006_InForcePolicies_2026-11
+C007_GraniteLife_PremiumArrears_2026-11.csv,ClientCode,1000,0,0,1,C007 | C007 | C007
+C007_GraniteLife_PremiumArrears_2026-11.csv,ClientName,1000,0,0,1,Granite Life | Granite Life | Granite Life
+C007_GraniteLife_PremiumArrears_2026-11.csv,PolicyNumber,1000,0,0,1000,C007-806436 | C007-868862 | C007-322315
+C007_GraniteLife_PremiumArrears_2026-11.csv,InsuredFirstName,1000,0,0,16,Oliver | Amara | Grace
+C007_GraniteLife_PremiumArrears_2026-11.csv,InsuredLastName,987,13,13,16,Taylor | Chen | Patel
+C007_GraniteLife_PremiumArrears_2026-11.csv,ProductType,1000,0,0,6,Term Life | Endowment | Endowment
+C007_GraniteLife_PremiumArrears_2026-11.csv,PolicyStatus,1000,0,0,7,Active | In Force | Active
+C007_GraniteLife_PremiumArrears_2026-11.csv,InceptionDate,1000,0,0,925,2016-11-02 | 2011-03-22 | 2020-09-16
+C007_GraniteLife_PremiumArrears_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C007_GraniteLife_PremiumArrears_2026-11.csv,PremiumAmount,991,9,9,989,2857.39 | 1362.09 | 6907.85
+C007_GraniteLife_PremiumArrears_2026-11.csv,Currency,1000,0,0,1,NZD | NZD | NZD
+C007_GraniteLife_PremiumArrears_2026-11.csv,PaymentFrequency,1000,0,0,4,Monthly | Annual | Semi-Annual
+C007_GraniteLife_PremiumArrears_2026-11.csv,BrokerCode,1000,0,0,150,BR0042 | BR0067 | BR0079
+C007_GraniteLife_PremiumArrears_2026-11.csv,BranchCode,1000,0,0,61,038 | 045 | 038
+C007_GraniteLife_PremiumArrears_2026-11.csv,TransactionReference,997,3,3,997,TX-C007-0000001 | TX-C007-0000002 | TX-C007-0000003
+C007_GraniteLife_PremiumArrears_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-04 | 2026-10-06 | 2026-10-18
+C007_GraniteLife_PremiumArrears_2026-11.csv,SourceSystem,1000,0,0,4,ClientExtract | PolicyAdmin | PolicyAdmin
+C007_GraniteLife_PremiumArrears_2026-11.csv,PaymentMethod,1000,0,0,4,Debit Order | Debit Order | Debit Order
+C007_GraniteLife_PremiumArrears_2026-11.csv,SourceFile,1000,0,0,1,C007_PremiumArrears_2026-11 | C007_PremiumArrears_2026-11 | C007_PremiumArrears_2026-11
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ClientCode,1000,0,0,1,C008 | C008 | C008
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ClientName,1000,0,0,1,Horizon Benefit Group | Horizon Benefit Group | Horizon Benefit Group
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,PolicyNumber,1000,0,0,1000,C008-803267 | C008-968451 | C008-656641
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,InsuredFirstName,1000,0,0,16,Arjun | Oliver | Amara
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,InsuredLastName,991,9,9,16,Patel | Mokoena | Clark
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ProductType,1000,0,0,6,Term Life | Group Life | Endowment
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,PolicyStatus,1000,0,0,7,Active | Active | Lapsed
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,InceptionDate,1000,0,0,923,2021-09-20 | 2015-06-10 | 2018-12-31
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,PremiumAmount,988,12,12,986,2941.34 | 6349.01 | 7288.41
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,Currency,1000,0,0,1,SGD | SGD | SGD
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Quarterly | Monthly
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,BrokerCode,1000,0,0,150,BR0149 | BR0056 | BR0134
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,BranchCode,1000,0,0,64,008 | 007 | 027
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,TransactionReference,996,4,4,996,TX-C008-0000001 | TX-C008-0000002 | TX-C008-0000003
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,TransactionDate,1000,0,0,61,2026-10-02 | 2026-11-05 | 2026-10-25
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,SourceSystem,1000,0,0,4,PolicyAdmin | BrokerPortal | LegacyLife
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ClaimReference,261,739,739,261,CLM-C008-000003 | CLM-C008-000004 | CLM-C008-000005
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ClaimAmount,261,739,739,261,60696.63 | 43927.42 | 126549.74
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,ClaimStatus,269,731,731,5,Registered | Paid | Approved
+C008_HorizonBenefitGroup_ClaimsPayments_2026-11.csv,SourceFile,1000,0,0,1,C008_ClaimsPayments_2026-11 | C008_ClaimsPayments_2026-11 | C008_ClaimsPayments_2026-11
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,ClientCode,1000,0,0,1,C009 | C009 | C009
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,ClientName,1000,0,0,1,IvoryOak Insurance | IvoryOak Insurance | IvoryOak Insurance
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,PolicyNumber,1000,0,0,1000,C009-409555 | C009-883717 | C009-942673
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,InsuredFirstName,1000,0,0,16,Zara | Mia | Arjun
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,InsuredLastName,993,7,7,16,Patel | Adams | Singh
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,ProductType,1000,0,0,6,Whole Life | Whole Life | Credit Life
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,PolicyStatus,1000,0,0,7,In Force | Actve | Active
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,InceptionDate,1000,0,0,924,2017-05-20 | 2023-11-10 | 2020-02-17
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,PremiumAmount,984,16,16,984,5682.27 | 2047.97 | 5902.04
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,Currency,1000,0,0,1,USD | USD | USD
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,PaymentFrequency,1000,0,0,4,Quarterly | Semi-Annual | Semi-Annual
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,BrokerCode,1000,0,0,150,BR0121 | BR0008 | BR0114
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,BranchCode,1000,0,0,64,024 | 033 | 036
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,TransactionReference,995,5,5,995,TX-C009-0000001 | TX-C009-0000002 | TX-C009-0000003
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,TransactionDate,1000,0,0,61,2026-11-02 | 2026-11-13 | 2026-11-15
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,SourceSystem,1000,0,0,4,LegacyLife | ClientExtract | BrokerPortal
+C009_IvoryOakInsurance_BrokerPortfolio_2026-11.csv,SourceFile,1000,0,0,1,C009_BrokerPortfolio_2026-11 | C009_BrokerPortfolio_2026-11 | C009_BrokerPortfolio_2026-11
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,ClientCode,1000,0,0,1,C010 | C010 | C010
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,ClientName,1000,0,0,1,Juniper Life & Pensions | Juniper Life & Pensions | Juniper Life & Pensions
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,PolicyNumber,1000,0,0,1000,C010-276803 | C010-459345 | C010-451571
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,InsuredFirstName,1000,0,0,16,Priya | Arjun | Aarav
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,InsuredLastName,997,3,3,16,Adams | Pillay | Khan
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,ProductType,1000,0,0,6,Group Life | Universal Life | Endowment
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,PolicyStatus,1000,0,0,7,Active | Active | In Force
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,InceptionDate,1000,0,0,908,2020-05-12 | 2014-05-02 | 2022-06-06
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,ReportDate,1000,0,0,1,2026-11-30 | 2026-11-30 | 2026-11-30
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,PremiumAmount,992,8,8,991,1353.72 | 6754.95 | 2250.28
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,Currency,1000,0,0,1,ZAR | ZAR | ZAR
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,PaymentFrequency,1000,0,0,4,Semi-Annual | Monthly | Quarterly
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,BrokerCode,1000,0,0,150,BR0100 | BR0088 | BR0084
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,BranchCode,1000,0,0,65,009 | 025 | 024
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,TransactionReference,999,1,1,999,TX-C010-0000001 | TX-C010-0000002 | TX-C010-0000003
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,TransactionDate,1000,0,0,61,2026-11-01 | 2026-10-21 | 2026-10-04
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,SourceSystem,1000,0,0,4,PolicyAdmin | ClientExtract | PolicyAdmin
+C010_JuniperLife&Pensions_PolicyExceptions_2026-11.csv,SourceFile,1000,0,0,1,C010_PolicyExceptions_2026-11 | C010_PolicyExceptions_2026-11 | C010_PolicyExceptions_2026-11

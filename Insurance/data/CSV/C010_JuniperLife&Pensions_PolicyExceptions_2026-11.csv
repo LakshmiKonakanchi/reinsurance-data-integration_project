@@ -1,0 +1,1001 @@
+﻿ClientCode,ClientName,PolicyNumber,InsuredFirstName,InsuredLastName,ProductType,PolicyStatus,InceptionDate,ReportDate,PremiumAmount,Currency,PaymentFrequency,BrokerCode,BranchCode,TransactionReference,TransactionDate,SourceSystem,SourceFile
+C010,Juniper Life & Pensions,C010-276803,Priya,Adams,Group Life,Active,2020-05-12,2026-11-30,1353.72,ZAR,Semi-Annual,BR0100,009,TX-C010-0000001,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-459345,Arjun,Pillay,Universal Life,Active,2014-05-02,2026-11-30,6754.95,ZAR,Monthly,BR0088,025,TX-C010-0000002,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-451571,Aarav,Khan,Endowment,In Force,2022-06-06,2026-11-30,2250.28,ZAR,Quarterly,BR0084,024,TX-C010-0000003,2026-10-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-730879,Aarav,Jones,Whole Life,Active,2014-06-28,2026-11-30,7929.98,ZAR,Monthly,BR0115,009,TX-C010-0000004,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-192229,Amara,Naidoo,Group Life,In Force,31/13/2024,2026-11-30,4770.78,ZAR,Semi-Annual,BR0136,042,TX-C010-0000005,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-245185,Isla,,Whole Life,Active,2012-12-27,2026-11-30,"3,910.92",ZAR,Annual,BR0022,038,TX-C010-0000006,2026-11-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-536362,Aisha,Singh,Universal Life,Active,2012-06-18,2026-11-30,5154.08,ZAR,Semi-Annual,BR0133,030,TX-C010-0000007,2026-10-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-720480,Grace,Singh,Whole Life,Active,2010-08-22,2026-11-30,3107.72,ZAR,Semi-Annual,BR0119,001,TX-C010-0000008,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-794649,Lucas,Khan,Universal Life,Active,2010-10-22,2026-11-30,5080.66,ZAR,Semi-Annual,BR0102,035,TX-C010-0000009,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-591707,Mia,Jones,Term Life,Active,2021-11-29,2026-11-30,1828.96,ZAR,Semi-Annual,BR0086,031,TX-C010-0000010,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-270194,Thandi,Jones,Endowment,Active,2014-04-16,2026-11-30,6942.19,ZAR,Semi-Annual,BR0010,021,TX-C010-0000011,2026-11-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-294554,Noah,Martin,Endowment,Active,2018-07-06,2026-11-30,6185.46,ZAR,Semi-Annual,BR0135,019,TX-C010-0000012,2026-10-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-598558,Amara,Brown,Whole Life,Surrendered,2021-11-02,2026-11-30,7674.27,ZAR,Monthly,BR0084,004,TX-C010-0000013,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-446178,Zara,Pillay,Term Life,Active,2017-12-21,2026-11-30,583.83,ZAR,Quarterly,BR0018,035,TX-C010-0000014,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-539749,Aisha,Smith,Group Life,Active,2014-06-26,2026-11-30,3280.10,ZAR,Annual,BR0011,022,TX-C010-0000015,2026-11-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-762704,Aisha,Singh,Term Life,Lapsed,2023-12-23,2026-11-30,2844.90,ZAR,Annual,BR0032,026,TX-C010-0000016,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-807334,Amara,Adams,Group Life,In Force,2021-07-23,2026-11-30,2024.30,ZAR,Quarterly,BR0116,014,TX-C010-0000017,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-183812,Ethan,Smith,Credit Life,In Force,2016-01-26,2026-11-30,3875.20,ZAR,Annual,BR0083,003,TX-C010-0000018,2026-11-19,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-878912,Grace,Patel,Group Life,Paid Up,2010-09-10,2026-11-30,5397.97,ZAR,Annual,BR0012,017,TX-C010-0000019,2026-10-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-645257,Amara,Khan,Whole Life,Active,2023-01-10,2026-11-30,6169.83,ZAR,Semi-Annual,BR0062,042,TX-C010-0000020,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-522279,Mia,Jones,Credit Life,Active,2011-10-21,2026-11-30,8270.07,ZAR,Quarterly,BR0101,025,TX-C010-0000021,2026-11-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-887270,Aarav,Martin,Group Life,Active,2018-11-23,2026-11-30,3662.29,ZAR,Quarterly,BR0070,016,TX-C010-0000022,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-412712,Isla,Taylor,Group Life,Lapsed,2023-05-03,2026-11-30,3650.45,ZAR,Annual,BR0113,025,TX-C010-0000023,2026-11-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-417166,Isla,Wilson,Term Life,Pending,2023-06-02,2026-11-30,1105.28,ZAR,Monthly,BR0061,009,TX-C010-0000024,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-493316,Lucas,Patel,Group Life,Surrendered,2015-06-20,2026-11-30,2348.93,ZAR,Annual,BR0104,002,TX-C010-0000025,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-780118,Liam,Smith,Universal Life,Lapsed,2017-09-11,2026-11-30,7200.45,ZAR,Monthly,BR0090,028,TX-C010-0000026,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-291521,Zara,Wilson,Credit Life,Surrendered,2018-01-18,2026-11-30,8363.16,ZAR,Quarterly,BR0096,038,TX-C010-0000027,2026-10-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-241597,Aarav,Smith,Universal Life,Active,2023-11-29,2026-11-30,2466.37,ZAR,Quarterly,BR0105,021,TX-C010-0000028,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-627464,Priya,Smith,Endowment,Active,2021-08-10,2026-11-30,2283.89,ZAR,Quarterly,BR0071,002,TX-C010-0000029,2026-11-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-865219,Thandi,Dlamini,Term Life,Paid Up,2019-09-22,2026-11-30,5946.23,ZAR,Annual,BR0138,003,TX-C010-0000030,2026-10-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-643667,Zara,Mokoena,Group Life,Active,2021-04-04,2026-11-30,2526.76,ZAR,Semi-Annual,BR0104,040,TX-C010-0000031,2026-11-22,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-282823,Aisha,Taylor,Endowment,Active,2020-10-26,2026-11-30,6801.51,ZAR,Quarterly,BR0045,043,TX-C010-0000032,2026-10-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-525769,Liam,Martin,Whole Life,Lapsed,2017-11-04,2026-11-30,7074.26,ZAR,Semi-Annual,BR0126,035,TX-C010-0000033,2026-11-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-394701,Lucas,Taylor,Endowment,Active,2020-09-05,2026-11-30,533.12,ZAR,Monthly,BR0066,045,TX-C010-0000034,2026-10-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-219983,Grace,Clark,Term Life,In Force,2012-03-07,2026-11-30,"ZAR 3,430.64",ZAR,Annual,BR0054,032,TX-C010-0000035,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-102414,Aarav,Naidoo,Term Life,Lapsed,2015-06-02,2026-11-30,3972.79,ZAR,Semi-Annual,BR0104,009,TX-C010-0000036,2026-10-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-221618,Mia,Naidoo,Endowment,Active,2014-12-10,2026-11-30,4559.22,ZAR,Annual,BR0010,020,TX-C010-0000037,2026-10-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-151210,Daniel,Naidoo,Term Life,Active,2023-07-22,2026-11-30,430.39,ZAR,Annual,BR0025,011,TX-C010-0000038,2026-10-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-509519,Mia,Patel,Whole Life,Active,2018-07-21,2026-11-30,7261.84,ZAR,Semi-Annual,BR0101,042,TX-C010-0000039,2026-10-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-734070,Thandi,Jones,Credit Life,Active,2024-02-05,2026-11-30,4808.56,ZAR,Annual,BR0047,012,TX-C010-0000040,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-695053,Lucas,Adams,Credit Life,Active,2024-10-17,2026-11-30,4763.51,ZAR,Annual,BR0031,018,TX-C010-0000041,2026-11-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-213548,Oliver,Wilson,Endowment,Active,2023-03-09,2026-11-30,4200.00,ZAR,Semi-Annual,BR0052,011,TX-C010-0000042,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-285624,Amara,Khan,Term Life,Active,2024-11-24,2026-11-30,1889.68,ZAR,Semi-Annual,BR0063,023,TX-C010-0000043,2026-11-03,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-149029,Zara,Wilson,Universal Life,Active,2014-11-22,2026-11-30,1733.96,ZAR,Monthly,BR0070,011,TX-C010-0000044,2026-11-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-939460,Oliver,Pillay,Term Life,Pending,2013-11-19,2026-11-30,7598.00,ZAR,Semi-Annual,BR0149,016,TX-C010-0000045,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-115362,Liam,Martin,Group Life,Active,2018-09-17,2026-11-30,6764.75,ZAR,Monthly,BR0135,016,TX-C010-0000046,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-194598,Aisha,Dlamini,Group Life,Pending,2019-12-25,2026-11-30,8036.11,ZAR,Annual,BR0137,004,TX-C010-0000047,2026-11-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-585116,Arjun,Smith,Group Life,Active,2020-09-10,2026-11-30,902.37,ZAR,Annual,BR0113,025,TX-C010-0000048,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-891944,Thandi,Adams,Group Life,Active,2014-08-31,2026-11-30,3258.52,ZAR,Quarterly,BR0055,034,TX-C010-0000049,2026-11-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-351371,Mia,Martin,Credit Life,Active,2021-05-24,2026-11-30,4456.73,ZAR,Monthly,BR0101,017,TX-C010-0000050,2026-11-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-453253,Zara,Dlamini,Credit Life,Active,2010-06-14,2026-11-30,8014.11,ZAR,Quarterly,BR0042,004,TX-C010-0000051,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-981597,Isla,Wilson,Endowment,Lapsed,2010-10-08,2026-11-30,4702.28,ZAR,Annual,BR0078,031,TX-C010-0000052,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-683396,Daniel,Dlamini,Group Life,Surrendered,2025-09-01,2026-11-30,1657.11,ZAR,Semi-Annual,BR0138,041,TX-C010-0000053,2026-10-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-169153,Priya,Jones,Term Life,Lapsed,2025-11-06,2026-11-30,7482.15,ZAR,Semi-Annual,BR0126,028,TX-C010-0000054,2026-11-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-196442,Zara,Pillay,Group Life,In Force,2025-12-20,2026-11-30,799.38,ZAR,Monthly,BR0104,045,TX-C010-0000055,2026-10-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-628776,Noah,Khan,Term Life,Active,2020-12-19,2026-11-30,5880.66,ZAR,Annual,BR0083,034,TX-C010-0000056,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-937543,Amara,Mokoena,Endowment,Pending,2021-02-11,2026-11-30,3205.08,ZAR,Quarterly,BR0024,009,TX-C010-0000057,2026-10-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-254806,Thandi,Taylor,Universal Life,Active,2017-10-26,2026-11-30,6962.07,ZAR,Semi-Annual,BR0128,002,TX-C010-0000058,2026-10-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-811632,Mia,Chen,Term Life,Active,2010-03-21,2026-11-30,331.96,ZAR,Quarterly,BR0112,035,TX-C010-0000059,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-390134,Arjun,Wilson,Endowment,Paid Up,2017-08-17,2026-11-30,7021.50,ZAR,Semi-Annual,BR0056,039,TX-C010-0000060,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-522633,Thandi,Pillay,Group Life,In Force,2018-10-16,2026-11-30,8173.65,ZAR,Monthly,BR0012,040,TX-C010-0000061,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-203386,Aisha,Jones,Endowment,In Force,2017-03-12,2026-11-30,5697.71,ZAR,Semi-Annual,BR0107,010,TX-C010-0000062,2026-10-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-399483,Aisha,Wilson,Whole Life,Surrendered,2017-03-04,2026-11-30,6178.21,ZAR,Annual,BR0059,023,TX-C010-0000063,2026-10-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-672380,Lucas,Pillay,Endowment,Active,2017-11-27,2026-11-30,258.61,ZAR,Semi-Annual,BR0083,017,TX-C010-0000064,2026-11-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-742410,Aarav,Brown,Term Life,Paid Up,2014-01-27,2026-11-30,1317.42,ZAR,Quarterly,BR0121,040,TX-C010-0000065,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-156434,Lucas,Singh,Universal Life,Active,2017-06-16,2026-11-30,1006.37,ZAR,Annual,BR0069,011,TX-C010-0000066,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-608710,Liam,Smith,Universal Life,Active,2023-03-29,2026-11-30,1113.19,ZAR,Semi-Annual,BR0041,035,TX-C010-0000067,2026-11-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-813345,Lucas,Wilson,Endowment,Active,2019-03-13,2026-11-30,2276.64,ZAR,Monthly,BR0120,039,TX-C010-0000068,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-342206,Ethan,Adams,Endowment,Paid Up,2017-06-30,2026-11-30,4531.77,ZAR,Semi-Annual,BR0076, 003,TX-C010-0000069,2026-10-31,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-470971,Priya,Smith,Whole Life,Active,2025-10-30,2026-11-30,6820.68,ZAR,Monthly,BR0044,001,TX-C010-0000070,2026-10-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-902077,Oliver,Pillay,Whole Life,Active,2020-11-13,2026-11-30,2559.36,ZAR,Annual,BR0121,037,TX-C010-0000071,2026-11-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-992317,Lucas,Khan,Group Life,In Force,2024-11-07,2026-11-30,1404.24,ZAR,Monthly,BR0052,030,TX-C010-0000072,2026-11-16,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-993063,Zara,Naidoo,Whole Life,In Force,2015-11-14,2026-11-30,7348.38,ZAR,Monthly,BR0069,041,TX-C010-0000073,2026-10-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-583593,Aarav,Clark,Group Life,Active,2011-04-29,2026-11-30,2730.80,ZAR,Monthly,BR0148,039,TX-C010-0000074,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-821463,Grace,Adams,Credit Life,Paid Up,2019-03-27,2026-11-30,2927.45,ZAR,Annual,BR0007,001,TX-C010-0000075,2026-10-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-706523,Thandi,Chen,Group Life,In Force,2011-03-12,2026-11-30,1054.97,ZAR,Annual,BR0001,036,TX-C010-0000076,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-391947,Amara,Wilson,Credit Life,Paid Up,2018-01-26,2026-11-30,8169.94,ZAR,Semi-Annual,BR0137,008,TX-C010-0000077,2026-10-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-631115,Oliver,Chen,Group Life,In Force,2020-03-04,2026-11-30,3408.00,ZAR,Annual,BR0067,037,TX-C010-0000078,2026-10-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-760669,Aarav,Martin,Credit Life,Active,2025-12-08,2026-11-30,5838.75,ZAR,Monthly,BR0040,036,TX-C010-0000079,2026-10-30,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-537958,Noah,Mokoena,Endowment,Active,2025-10-03,2026-11-30,2831.54,ZAR,Monthly,BR0091,008,TX-C010-0000080,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-790402,Aarav,Wilson,Credit Life,Lapsed,2016-06-03,2026-11-30,1297.98,ZAR,Semi-Annual,BR0134,006,TX-C010-0000081,2026-10-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-886103,Daniel,Smith,Whole Life,Active,2011-12-11,2026-11-30,,ZAR,Monthly,BR0137,030,TX-C010-0000082,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-281489,Thandi,Jones,Endowment,Paid Up,2019-08-10,2026-11-30,4016.62,ZAR,Annual,BR0052,010,TX-C010-0000083,2026-11-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-184381,Aisha,Taylor,Endowment,Active,2018-04-26,2026-11-30,1155.39,ZAR,Semi-Annual,BR0130,013,TX-C010-0000084,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-238678,Arjun,Khan,Endowment,Paid Up,2025-12-17,2026-11-30,6261.25,ZAR,Annual,BR0035,018,TX-C010-0000085,2026-11-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-620142,Oliver,Adams,Whole Life,Surrendered,2011-09-02,2026-11-30,3496.17,ZAR,Quarterly,BR0051,026,TX-C010-0000086,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-294370,Arjun,Chen,Group Life,Active,2020-02-05,2026-11-30,1634.93,ZAR,Annual,BR0142,032,TX-C010-0000087,2026-11-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-558890,Liam,Patel,Universal Life,Pending,2021-01-15,2026-11-30,5156.04,ZAR,Monthly,BR0005,026,TX-C010-0000088,2026-11-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-299398,Noah,Mokoena,Universal Life,Active,2022-05-06,2026-11-30,6910.95,ZAR,Quarterly,BR0095,027,TX-C010-0000089,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-474407,Isla,Singh,Endowment,Active,2021-05-07,2026-11-30,2895.64,ZAR,Quarterly,BR0098,006,TX-C010-0000090,2026-11-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-465045,Priya,Clark,Whole Life,Active,2015-02-21,2026-11-30,4832.34,ZAR,Annual,BR0011,044,TX-C010-0000091,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-442353,Grace,Singh,Endowment,Lapsed,2014-01-12,2026-11-30,1306.25,ZAR,Quarterly,BR0080,030,TX-C010-0000092,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-810038,Daniel,Mokoena,Group Life,In Force,2024-09-13,2026-11-30,670.43,ZAR,Annual,BR0026,013,,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-355769,Mia,Chen,Endowment,Lapsed,2015-02-17,2026-11-30,8407.44,ZAR,Quarterly,BR0144,008,TX-C010-0000094,2026-11-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-375828,Thandi,Mokoena,Group Life,Active,2015-07-31,2026-11-30,4048.03,ZAR,Monthly,BR0044,003,TX-C010-0000095,2026-11-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-329373,Liam,Clark,Group Life,Active,2020-08-18,2026-11-30,5494.88,ZAR,Annual,BR0073,040,TX-C010-0000096,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-172812,Liam,Dlamini,Universal Life,Active,2017-10-09,2026-11-30,"2,413.10",ZAR,Annual,BR0018,008,TX-C010-0000097,2026-10-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-358751,Lucas,Chen,Universal Life,Pending,2010-09-05,2026-11-30,6226.19,ZAR,Monthly,BR0001,010,TX-C010-0000098,2026-11-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-870346,Arjun,Patel,Whole Life,Active,2024-07-12,2026-11-30,4250.91,ZAR,Annual,BR0040,036,TX-C010-0000099,2026-11-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-801083,Thandi,Dlamini,Endowment,Active,2013-04-06,2026-11-30,2855.99,ZAR,Annual,BR0006,015,TX-C010-0000100,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-471553,Zara,Patel,Endowment,In Force,2020-12-29,2026-11-30,1525.78,ZAR,Semi-Annual,BR0031,001,TX-C010-0000101,2026-11-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-527872,Zara,Patel,Term Life,Active,2013-02-14,2026-11-30,3322.25,ZAR,Monthly,BR0139,002,TX-C010-0000102,2026-10-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-922398,Zara,Naidoo,Whole Life,Active,2017-04-07,2026-11-30,736.28,ZAR,Annual,BR0016,007,TX-C010-0000103,2026-10-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-706011,Isla,Singh,Endowment,Active,2013-03-24,2026-11-30,2828.99,ZAR,Annual,BR0011,002,TX-C010-0000104,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-324746,Oliver,Adams,Group Life,Active,2022-06-15,2026-11-30,7108.59,ZAR,Annual,BR0093,034,TX-C010-0000105,2026-11-15,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-224248,Mia,Wilson,Credit Life,Active,2020-08-03,2026-11-30,6142.34,ZAR,Annual,BR0025,031,TX-C010-0000106,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-823436,Daniel,Brown,Universal Life,Surrendered,2014-07-31,2026-11-30,4389.09,ZAR,Semi-Annual,BR0146,042,TX-C010-0000107,2026-10-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-453513,Aisha,Smith,Term Life,Active,2025-01-15,2026-11-30,3679.31,ZAR,Semi-Annual,BR0133,022,TX-C010-0000108,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-104686,Priya,Smith,Endowment,Active,2015-06-21,2026-11-30,5370.80,ZAR,Annual,BR0062,014,TX-C010-0000109,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-871308,Lucas,Dlamini,Credit Life,Active,2012-06-30,2026-11-30,2279.99,ZAR,Annual,BR0060,010,TX-C010-0000110,2026-10-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-297910,Lucas,Khan,Endowment,Active,2011-08-03,2026-11-30,1862.51,ZAR,Monthly,BR0099,020,TX-C010-0000111,2026-11-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-410524,Ethan,Jones,Credit Life,Paid Up,2022-01-25,2026-11-30,4623.23,ZAR,Monthly,BR0009,006,TX-C010-0000112,2026-10-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-952811,Mia,Clark,Term Life,Pending,2011-07-19,2026-11-30,2858.13,ZAR,Monthly,BR0036,032,TX-C010-0000113,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-604155,Ethan,Singh,Term Life,Active,2013-04-12,2026-11-30,3343.83,ZAR,Monthly,BR0136,014,TX-C010-0000114,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-841415,Thandi,Mokoena,Universal Life,Active,2011-03-28,2026-11-30,685.38,ZAR,Annual,BR0067,030,TX-C010-0000115,2026-11-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-849934,Arjun,Patel,Credit Life,Active,2018-11-11,2026-11-30,5418.47,ZAR,Semi-Annual,BR0132,015,TX-C010-0000116,2026-10-17,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-743959,Mia,Clark,Credit Life,Pending,07/06/2012,2026-11-30,6480.48,ZAR,Annual,BR0086,014,TX-C010-0000117,2026-11-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-422565,Amara,Brown,Term Life,Surrendered,2014-03-04,2026-11-30,7977.09,ZAR,Quarterly,BR0041,013,TX-C010-0000118,2026-11-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-149594 ,Zara,Singh,Group Life,Active,2014-11-03,2026-11-30,7224.64,ZAR,Annual,BR0001,007,TX-C010-0000119,2026-11-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-945760,Aarav,Chen,Term Life,Paid Up,2022-07-27,2026-11-30,1977.45,ZAR,Monthly,BR0018,005,TX-C010-0000120,2026-10-19,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-497414,Mia,Dlamini,Whole Life,Paid Up,2013-05-28,2026-11-30,2921.45,ZAR,Monthly,BR0107,033,TX-C010-0000121,2026-11-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-124512,Grace,Mokoena,Universal Life,Active,2025-04-26,2026-11-30,2015.89,ZAR,Quarterly,BR0057,013,TX-C010-0000122,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-131216,Noah,Mokoena,Credit Life,Surrendered,2021-08-22,2026-11-30,7595.69,ZAR,Annual,BR0089,022,TX-C010-0000123,2026-11-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-922018,Mia,Patel,Endowment,Active,2018-11-03,2026-11-30,481.22,ZAR,Annual,BR0048,011,TX-C010-0000124,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-658553,Noah,Brown,Credit Life,Active,2023-05-27,2026-11-30,4264.78,ZAR,Annual,BR0049,041,TX-C010-0000125,2026-10-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-964541,Mia,Taylor,Credit Life,Active,2011-01-19,2026-11-30,2891.49,ZAR,Semi-Annual,BR0052,012,TX-C010-0000126,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-756247,Daniel,Naidoo,Whole Life,Lapsed,2016-06-04,2026-11-30,7638.70,ZAR,Annual,BR0136,029,TX-C010-0000127,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-623196,Daniel,Pillay,Group Life,In Force,2018-08-22,2026-11-30,2695.01,ZAR,Quarterly,BR0049,016,TX-C010-0000128,2026-11-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-548248,Aarav,Taylor,Universal Life,Active,2011-07-05,2026-11-30,7137.42,ZAR,Annual,BR0004,034,TX-C010-0000129,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-654856,Noah,Khan,Whole Life,Active,2014-12-04,2026-11-30,4751.56,ZAR,Semi-Annual,BR0053,043,TX-C010-0000130,2026-11-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-696712,Noah,Khan,Term Life,Paid Up,2012-03-04,2026-11-30,4806.98,ZAR,Semi-Annual,BR0131,002,TX-C010-0000131,2026-11-24,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-840837,Thandi,Dlamini,Whole Life,Active,2011-04-10,2026-11-30,982.70,ZAR,Quarterly,BR0144,020,TX-C010-0000132,2026-10-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-693493,Isla,Martin,Credit Life,Active,2014-03-01,2026-11-30,7400.14,ZAR,Annual,BR0050,004,TX-C010-0000133,2026-11-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-798755,Lucas,Clark,Whole Life,In Force,2022-04-27,2026-11-30,7483.83,ZAR,Monthly,BR0002,030,TX-C010-0000134,2026-10-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-461318,Zara,Singh,Group Life,Active,2013-12-02,2026-11-30,6978.84,ZAR,Quarterly,BR0062,004,TX-C010-0000135,2026-10-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-167643,Amara,Dlamini,Endowment,Paid Up,2018-08-30,2026-11-30,1409.05,ZAR,Quarterly,BR0048,023,TX-C010-0000136,2026-10-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-528029,Aarav,Jones,Credit Life,Active,2023-06-11,2026-11-30,7894.66,ZAR,Quarterly,BR0011,026,TX-C010-0000137,2026-10-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-764042,Lucas,Chen,Credit Life,Pending,2011-11-08,2026-11-30,7775.89,ZAR,Semi-Annual,BR0045,009,TX-C010-0000138,2026-10-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-894645,Daniel,Martin,Group Life,Active,2011-08-07,2026-11-30,,ZAR,Annual,BR0130,002,TX-C010-0000139,2026-11-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-871716,Aarav,Singh,Term Life,Active,2014-10-27,2026-11-30,582.12,ZAR,Monthly,BR0074,016,TX-C010-0000140,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-275859,Grace,Martin,Universal Life,Lapsed,2022-05-30,2026-11-30,7994.99,ZAR,Monthly,BR0008,042,TX-C010-0000141,2026-10-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-301475 ,Aisha,Taylor,Credit Life,Active,2025-11-22,2026-11-30,7160.99,ZAR,Semi-Annual,BR0022,018,TX-C010-0000142,2026-10-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-490830,Amara,Patel,Group Life,Active,2017-06-16,2026-11-30,8403.56,ZAR,Annual,BR0068,032,TX-C010-0000143,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-767713,Thandi,Naidoo,Term Life,Active,2023-07-30,2026-11-30,6421.52,ZAR,Semi-Annual,BR0089, 036,TX-C010-0000144,2026-11-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-437820,Priya,Clark,Universal Life,Active,2019-07-07,2026-11-30,1776.14,ZAR,Quarterly,BR0036,011,TX-C010-0000145,2026-11-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-630098,Priya,Jones,Credit Life,Lapsed,2011-01-22,2026-11-30,2167.04,ZAR,Semi-Annual,BR0097,029,TX-C010-0000146,2026-11-12,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-685153,Grace,Smith,Group Life,Active,2021-08-31,2026-11-30,6583.98,ZAR,Annual,BR0126,012,TX-C010-0000147,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-470529,Lucas,Singh,Term Life,Active,2016-10-11,2026-11-30,1789.33,ZAR,Quarterly,BR0015,043,TX-C010-0000148,2026-10-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-120930,Lucas,Taylor,Universal Life,Active,2014-08-14,2026-11-30,,ZAR,Semi-Annual,BR0042,001,TX-C010-0000149,2026-10-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-608697,Aarav,Wilson,Credit Life,Paid Up,2025-04-10,2026-11-30,6142.31,ZAR,Monthly,BR0015,023,TX-C010-0000150,2026-10-31,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-163183,Lucas,Khan,Endowment,In Force,2019-03-02,2026-11-30,7151.12,ZAR,Annual,BR0119,004,TX-C010-0000151,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-391537,Aarav,Clark,Whole Life,Active,2010-01-20,2026-11-30,4761.91,ZAR,Quarterly,BR0125,011,TX-C010-0000152,2026-10-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-732428,Zara,Clark,Term Life,Paid Up,2012-05-26,2026-11-30,3065.49,ZAR,Semi-Annual,BR0014,027,TX-C010-0000153,2026-10-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-253245,Mia,Pillay,Term Life,Active,2023-04-27,2026-11-30,3517.69,ZAR,Monthly,BR0032,044,TX-C010-0000154,2026-10-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-254475,Mia,Naidoo,Term Life,Active,2014-03-28,2026-11-30,2960.81,ZAR,Semi-Annual,BR0115,005,TX-C010-0000155,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-610422,Amara,Jones,Whole Life,Lapsed,2012-02-12,2026-11-30,1046.95,ZAR,Semi-Annual,BR0102,007,TX-C010-0000156,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-518048,Arjun,Clark,Whole Life,In Force,2019-11-30,2026-11-30,4476.65,ZAR,Annual,BR0036,016,TX-C010-0000157,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-905567,Amara,Adams,Credit Life,Pending,2024-04-06,2026-11-30,1857.06,ZAR,Semi-Annual,BR0135,039,TX-C010-0000158,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-944489,Oliver,Mokoena,Group Life,Pending,2017-12-11,2026-11-30,7853.38,ZAR,Quarterly,BR0037,044,TX-C010-0000159,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-875222,Priya,Wilson,Group Life,Active,2015-03-26,2026-11-30,6765.36,ZAR,Annual,BR0110,021,TX-C010-0000160,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-842185,Lucas,Clark,Credit Life,Active,2022-07-03,2026-11-30,6197.20,ZAR,Monthly,BR0104,040,TX-C010-0000161,2026-11-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-452812,Arjun,Jones,Universal Life,Active,2014-03-10,2026-11-30,2221.00,ZAR,Monthly,BR0065,023,TX-C010-0000162,2026-10-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-521441,Arjun,Naidoo,Credit Life,Active,2022-08-20,2026-11-30,7524.81,ZAR,Annual,BR0121,018,TX-C010-0000163,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-701891,Aarav,Adams,Whole Life,Active,2022-02-05,2026-11-30,7602.39,ZAR,Annual,BR0006,045,TX-C010-0000164,2026-11-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-209384,Grace,Martin,Universal Life,Active,2022-10-17,2026-11-30,4146.19,ZAR,Semi-Annual,BR0046,001,TX-C010-0000165,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-280153,Arjun,Clark,Credit Life,In Force,2019-01-19,2026-11-30,7448.27,ZAR,Quarterly,BR0015,007,TX-C010-0000166,2026-10-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-342795,Grace,Mokoena,Whole Life,Active,2011-11-18,2026-11-30,4927.28,ZAR,Annual,BR0027,002,TX-C010-0000167,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-363416,Amara,Khan,Term Life,Active,2025-01-23,2026-11-30,2251.47,ZAR,Quarterly,BR0023,038,TX-C010-0000168,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-740993,Aarav,Dlamini,Universal Life,Active,2023-01-04,2026-11-30,3412.93,ZAR,Semi-Annual,BR0119,032,TX-C010-0000169,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-613374,Noah,Khan,Whole Life,Active,2018-10-23,2026-11-30,2300.43,ZAR,Semi-Annual,BR0050,009,TX-C010-0000170,2026-10-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-384847,Aisha,Singh,Universal Life,Surrendered,2013-01-22,2026-11-30,404.14,ZAR,Annual,BR0113,007,TX-C010-0000171,2026-10-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-327234,Noah,Pillay,Group Life,Paid Up,2012-01-01,2026-11-30,3447.63,ZAR,Monthly,BR0135,014,TX-C010-0000172,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-348431,Arjun,Martin,Whole Life,Active,2017-01-18,2026-11-30,7900.42,ZAR,Annual,BR0127,013,TX-C010-0000173,2026-10-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-250571,Noah,Martin,Term Life,Paid Up,2010-03-27,2026-11-30,7871.33,ZAR,Monthly,BR0138,030,TX-C010-0000174,2026-10-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-934138,Ethan,Smith,Group Life,Active,2020-03-10,2026-11-30,379.82,ZAR,Monthly,BR0033,029,TX-C010-0000175,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-751025,Daniel,Mokoena,Term Life,Pending,2023-11-06,2026-11-30,6295.05,ZAR,Monthly,BR0101,002,TX-C010-0000176,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-978277,Oliver,Jones,Term Life,Active,2019-01-02,2026-11-30,7533.73,ZAR,Semi-Annual,BR0095,025,TX-C010-0000177,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-851441,Aarav,Chen,Term Life,Paid Up,2010-06-02,2026-11-30,5255.14,ZAR,Annual,BR0135,020,TX-C010-0000178,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-916848,Priya,Pillay,Endowment,Active,2018-10-31,2026-11-30,3551.87,ZAR,Annual,BR0132,036,TX-C010-0000179,2026-10-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-217357,Thandi,Jones,Universal Life,Surrendered,2011-07-21,2026-11-30,2518.42,ZAR,Monthly,BR0004,030,TX-C010-0000180,2026-10-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-972784,Liam,Pillay,Endowment,Active,2011-05-27,2026-11-30,4040.02,ZAR,Monthly,BR0011,033,TX-C010-0000181,2026-11-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-810515,Noah,Smith,Whole Life,Active,2011-07-10,2026-11-30,2000.49,ZAR,Monthly,BR0093,032,TX-C010-0000182,2026-11-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-405227,Ethan,Taylor,Universal Life,Paid Up,2014-05-30,2026-11-30,4739.54,ZAR,Monthly,BR0136,015,TX-C010-0000183,2026-11-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-240247,Ethan,Wilson,Universal Life,Active,2017-07-07,2026-11-30,4099.14,ZAR,Quarterly,BR0018,017,TX-C010-0000184,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-545793,Lucas,Martin,Credit Life,Active,2017-05-14,2026-11-30,6918.57,ZAR,Quarterly,BR0085,031,TX-C010-0000185,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-160677,Liam,Martin,Group Life,Surrendered,2023-05-09,2026-11-30,3246.37,ZAR,Annual,BR0012,003,TX-C010-0000186,2026-10-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-234755,Lucas,Khan,Endowment,Active,2019-04-19,2026-11-30,6662.57,ZAR,Monthly,BR0052,013,TX-C010-0000187,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-720165,Liam,Smith,Universal Life,Active,2010-08-03,2026-11-30,1009.65,ZAR,Quarterly,BR0062,026,TX-C010-0000188,2026-10-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-726119,Aisha,Chen,Endowment,Lapsed,2019-07-29,2026-11-30,2879.12,ZAR,Quarterly,BR0056,029,TX-C010-0000189,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-533504,Oliver,Adams,Endowment,Pending,2014-05-09,2026-11-30,3280.10,ZAR,Quarterly,BR0023,008,TX-C010-0000190,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-280612,Mia,Brown,Universal Life,Surrendered,2013-06-24,2026-11-30,8168.68,ZAR,Quarterly,BR0097,037,TX-C010-0000191,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-971402,Zara,Clark,Term Life,Active,2023-09-11,2026-11-30,6740.68,ZAR,Monthly,BR0053,011,TX-C010-0000192,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-489570,Mia,Naidoo,Term Life,In Force,2021-02-08,2026-11-30,,ZAR,Annual,BR0142,021,TX-C010-0000193,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-640441,Mia,Wilson,Credit Life,Active,2011-08-21,2026-11-30,7814.75,ZAR,Semi-Annual,BR0047,032,TX-C010-0000194,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-408269,Priya,Chen,Group Life,Active,2022-07-02,2026-11-30,2370.89,ZAR,Semi-Annual,BR0095, 039,TX-C010-0000195,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-590880,Oliver,Adams,Group Life,Paid Up,2011-01-29,2026-11-30,7035.67,ZAR,Semi-Annual,BR0007, 024,TX-C010-0000196,2026-11-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-888718,Thandi,Clark,Credit Life,In Force,2021-06-06,2026-11-30,2626.85,ZAR,Semi-Annual,BR0026,033,TX-C010-0000197,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-251630,Amara,Dlamini,Term Life,Active,2017-03-31,2026-11-30,7863.90,ZAR,Annual,BR0006,032,TX-C010-0000198,2026-11-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-865009,Amara,Adams,Credit Life,Active,2017-04-04,2026-11-30,5260.49,ZAR,Quarterly,BR0099,025,TX-C010-0000199,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-754195,Ethan,Taylor,Endowment,In Force,2017-06-10,2026-11-30,4936.72,ZAR,Annual,BR0057,032,TX-C010-0000200,2026-11-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-115041,Mia,Brown,Term Life,Active,2024-07-11,2026-11-30,1759.16,ZAR,Semi-Annual,BR0062,024,TX-C010-0000201,2026-11-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-911451,Priya,Wilson,Universal Life,Pending,2013-07-20,2026-11-30,8218.03,ZAR,Quarterly,BR0135,006,TX-C010-0000202,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-826501,Isla,Mokoena,Endowment,Active,2014-08-15,2026-11-30,2922.21,ZAR,Annual,BR0008,007,TX-C010-0000203,2026-11-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-597840,Liam,Taylor,Term Life,Active,2012-02-19,2026-11-30,1919.15,ZAR,Quarterly,BR0029,032,TX-C010-0000204,2026-11-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-547668,Priya,Chen,Group Life,Lapsed,2022-04-23,2026-11-30,1055.35,ZAR,Quarterly,BR0120,023,TX-C010-0000205,2026-10-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-193524,Amara,Taylor,Whole Life,Paid Up,2015-11-24,2026-11-30,6919.37,ZAR,Semi-Annual,BR0106,018,TX-C010-0000206,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-707573,Lucas,Singh,Endowment,Active,2015-11-21,2026-11-30,373.25,ZAR,Annual,BR0130,009,TX-C010-0000207,2026-10-31,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-874311,Grace,Wilson,Whole Life,Active,2012-09-23,2026-11-30,1945.32,ZAR,Semi-Annual,BR0086,012,TX-C010-0000208,2026-10-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-959578,Oliver,Patel,Endowment,Lapsed,2014-07-08,2026-11-30,3138.19,ZAR,Annual,BR0144,026,TX-C010-0000209,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-100069,Mia,Dlamini,Term Life,Active,2010-09-25,2026-11-30,6006.84,ZAR,Semi-Annual,BR0050,034,TX-C010-0000210,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-300899,Thandi,Chen,Credit Life,Active,2021-05-31,2026-11-30,7283.19,ZAR,Annual,BR0040,028,TX-C010-0000211,2026-10-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-235445,Aisha,Patel,Term Life,Active,2015-01-11,2026-11-30,5559.43,ZAR,Semi-Annual,BR0119,043,TX-C010-0000212,2026-10-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-619057,Ethan,Smith,Term Life,Paid Up,2017-07-28,2026-11-30,1498.18,ZAR,Semi-Annual,BR0109,023,TX-C010-0000213,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-935882,Liam,Taylor,Whole Life,Active,2021-05-15,2026-11-30,800.22,ZAR,Quarterly,BR0116,042,TX-C010-0000214,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-892214,Mia,Martin,Endowment,Lapsed,2022-05-08,2026-11-30,5757.98,ZAR,Quarterly,BR0033,026,TX-C010-0000215,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-707823,Liam,Martin,Group Life,Active,2017-04-01,2026-11-30,3357.01,ZAR,Annual,BR0104,045,TX-C010-0000216,2026-11-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-168852,Oliver,Smith,Universal Life,Active,2020-06-17,2026-11-30,1462.30,ZAR,Semi-Annual,BR0091,030,TX-C010-0000217,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-109612,Aarav,Brown,Term Life,Active,2014-09-23,2026-11-30,6451.20,ZAR,Semi-Annual,BR0144,006,TX-C010-0000218,2026-10-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-316237,Noah,Adams,Endowment,Active,2017-01-27,2026-11-30,2220.91,ZAR,Annual,BR0100,032,TX-C010-0000219,2026-10-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-310305,Zara,Taylor,Group Life,Paid Up,2025-01-09,2026-11-30,4538.79,ZAR,Semi-Annual,BR0035,013,TX-C010-0000220,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-136692,Isla,Naidoo,Credit Life,Active,2023-02-16,2026-11-30,2932.07,ZAR,Quarterly,BR0099,016,TX-C010-0000221,2026-10-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-435381,Isla,Dlamini,Term Life,Active,2017-12-05,2026-11-30,3226.78,ZAR,Monthly,BR0107, 038,TX-C010-0000222,2026-11-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-732101,Lucas,Jones,Whole Life,Active,2010-06-12,2026-11-30,5936.98,ZAR,Annual,BR0109,005,TX-C010-0000223,2026-10-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-534850,Lucas,Clark,Endowment,Active,2021-02-10,2026-11-30,6745.27,ZAR,Annual,BR0035,008,TX-C010-0000224,2026-11-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-373342,Isla,Adams,Whole Life,Active,2011-06-02,2026-11-30,673.15,ZAR,Semi-Annual,BR0063,027,TX-C010-0000225,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-146264,Amara,Clark,Credit Life,In Force,2019-01-31,2026-11-30,4357.31,ZAR,Quarterly,BR0042,021,TX-C010-0000226,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-671913,Mia,Martin,Credit Life,Active,2023-09-25,2026-11-30,5432.86,ZAR,Monthly,BR0070,024,TX-C010-0000227,2026-11-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-449915,Liam,Clark,Group Life,Paid Up,2014-09-19,2026-11-30,7914.56,ZAR,Monthly,BR0031,040,TX-C010-0000228,2026-11-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-441278,Zara,Smith,Whole Life,Active,2016-09-25,2026-11-30,803.22,ZAR,Monthly,BR0071,036,TX-C010-0000229,2026-11-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-779647,Ethan,Wilson,Whole Life,Paid Up,2024-12-18,2026-11-30,,ZAR,Annual,BR0124,012,TX-C010-0000230,2026-10-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-459917,Aisha,Patel,Term Life,Active,2020-01-21,2026-11-30,4328.25,ZAR,Quarterly,BR0066,003,TX-C010-0000231,2026-11-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-178260,Aisha,Smith,Group Life,Pending,2012-08-16,2026-11-30,4200.71,ZAR,Quarterly,BR0149,017,TX-C010-0000232,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-324008,Aarav,Smith,Endowment,Paid Up,2018-11-18,2026-11-30,1421.15,ZAR,Semi-Annual,BR0091,042,TX-C010-0000233,2026-11-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-790130,Oliver,Brown,Group Life,Active,2011-05-27,2026-11-30,4552.62,ZAR,Quarterly,BR0126,034,TX-C010-0000234,2026-11-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-668341,Liam,Chen,Term Life,Active,2013-03-04,2026-11-30,537.12,ZAR,Semi-Annual,BR0105,028,TX-C010-0000235,2026-11-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-888291,Aisha,Naidoo,Whole Life,Paid Up,2023-08-16,2026-11-30,3740.81,ZAR,Monthly,BR0104,013,TX-C010-0000236,2026-11-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-343829,Daniel,Patel,Credit Life,Active,2020-02-14,2026-11-30,7024.28,ZAR,Annual,BR0077,024,TX-C010-0000237,2026-10-13,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-895911,Isla,Martin,Whole Life,Active,2017-12-25,2026-11-30,5896.52,ZAR,Quarterly,BR0136,022,TX-C010-0000238,2026-10-30,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-779686,Oliver,Jones,Credit Life,Actve,2010-05-06,2026-11-30,442.53,ZAR,Quarterly,BR0092,041,TX-C010-0000239,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-414495,Priya,Wilson,Whole Life,Active,2021-09-24,2026-11-30,7115.57,ZAR,Monthly,BR0121,028,TX-C010-0000240,2026-10-31,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-274212,Zara,Chen,Credit Life,Active,2019-11-16,2026-11-30,7504.26,ZAR,Monthly,BR0001,009,TX-C010-0000241,2026-10-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-426229,Noah,Naidoo,Endowment,Active,2010-09-22,2026-11-30,5321.68,ZAR,Monthly,BR0133,030,TX-C010-0000242,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-505978,Oliver,Khan,Group Life,Pending,2020-06-29,2026-11-30,2782.89,ZAR,Quarterly,BR0119,022,TX-C010-0000243,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-207132,Amara,Taylor,Universal Life,Active,31/13/2024,2026-11-30,3359.84,ZAR,Monthly,BR0141,006,TX-C010-0000244,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-273499,Lucas,Dlamini,Group Life,Lapsed,2025-10-24,2026-11-30,7205.75,ZAR,Quarterly,BR0111,032,TX-C010-0000245,2026-11-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-732117,Isla,Martin,Credit Life,Active,2022-09-03,2026-11-30,8397.89,ZAR,Monthly,BR0132,034,TX-C010-0000246,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-714419,Noah,Clark,Credit Life,Active,2022-06-28,2026-11-30,7670.95,ZAR,Quarterly,BR0110,045,TX-C010-0000247,2026-10-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-211251,Isla,Taylor,Term Life,Active,2015-03-11,2026-11-30,"ZAR 7,269.00",ZAR,Monthly,BR0090,003,TX-C010-0000248,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-925336,Aisha,Dlamini,Universal Life,Active,2017-10-16,2026-11-30,3363.50,ZAR,Annual,BR0005,020,TX-C010-0000249,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-253514,Arjun,Dlamini,Whole Life,Lapsed,2021-09-21,2026-11-30,5934.41,ZAR,Semi-Annual,BR0038,044,TX-C010-0000250,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-200419,Thandi,Clark,Credit Life,In Force,2012-10-16,2026-11-30,2482.39,ZAR,Annual,BR0118,010,TX-C010-0000251,2026-11-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-274903,Priya,Naidoo,Whole Life,Paid Up,2020-01-13,2026-11-30,7579.44,ZAR,Annual,BR0046,012,TX-C010-0000252,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-325530,Daniel,Chen,Term Life,Active,2015-01-26,2026-11-30,5799.70,ZAR,Annual,BR0134,031,TX-C010-0000253,2026-11-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-915837,Lucas,Khan,Endowment,Active,2018-07-28,2026-11-30,3017.44,ZAR,Semi-Annual,BR0126,006,TX-C010-0000254,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-888611,Isla,Dlamini,Endowment,Active,2011-07-06,2026-11-30,5604.48,ZAR,Semi-Annual,BR0052,002,TX-C010-0000255,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-830263,Arjun,Jones,Whole Life,Active,2023-05-18,2026-11-30,"ZAR 1,426.78",ZAR,Monthly,BR0084,028,TX-C010-0000256,2026-11-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-208650 ,Aisha,Clark,Universal Life,Active,2022-03-25,2026-11-30,4438.58,ZAR,Quarterly,BR0067,017,TX-C010-0000257,2026-10-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-769689,Ethan,Chen,Whole Life,Active,2025-07-06,2026-11-30,2498.19,ZAR,Semi-Annual,BR0051,021,TX-C010-0000258,2026-11-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-487943,Daniel,Jones,Term Life,Actve,2023-04-08,2026-11-30,851.15,ZAR,Quarterly,BR0016,009,TX-C010-0000259,2026-11-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-913515,Isla,Chen,Universal Life,Active,2020-10-10,2026-11-30,3009.30,ZAR,Monthly,BR0076,026,TX-C010-0000260,2026-10-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-417901,Grace,Patel,Endowment,Surrendered,2014-06-27,2026-11-30,5136.67,ZAR,Annual,BR0088,002,TX-C010-0000261,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-799762,Zara,Naidoo,Term Life,Active,2015-12-27,2026-11-30,6050.14,ZAR,Quarterly,BR0117, 010,TX-C010-0000262,2026-10-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-902100,Liam,Khan,Whole Life,Lapsed,2016-07-28,2026-11-30,1264.33,ZAR,Semi-Annual,BR0007,010,TX-C010-0000263,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-568837,Grace,Mokoena,Group Life,Active,2017-01-27,2026-11-30,4422.29,ZAR,Semi-Annual,BR0075,015,TX-C010-0000264,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-672740,Ethan,Jones,Endowment,Active,2017-06-10,2026-11-30,2068.87,ZAR,Annual,BR0081,014,TX-C010-0000265,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-378634,Aisha,Adams,Term Life,Pending,2017-11-29,2026-11-30,4888.84,ZAR,Quarterly,BR0129,022,TX-C010-0000266,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-123786,Arjun,Adams,Universal Life,Active,2020-11-01,2026-11-30,2632.88,ZAR,Semi-Annual,BR0041,034,TX-C010-0000267,2026-10-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-597069,Priya,Brown,Credit Life,Active,2013-02-23,2026-11-30,2521.78,ZAR,Monthly,BR0075,022,TX-C010-0000268,2026-11-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-201205,Mia,Dlamini,Universal Life,Active,2019-11-02,2026-11-30,5059.94,ZAR,Semi-Annual,BR0051, 039,TX-C010-0000269,2026-10-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-515525,Grace,Khan,Endowment,Active,2014-09-15,2026-11-30,436.99,ZAR,Quarterly,BR0075,012,TX-C010-0000270,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-386954,Isla,Chen,Universal Life,Active,2013-12-29,2026-11-30,8371.80,ZAR,Semi-Annual,BR0143,003,TX-C010-0000271,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-209477,Zara,Clark,Term Life,Pending,2018-03-17,2026-11-30,5992.84,ZAR,Semi-Annual,BR0111,006,TX-C010-0000272,2026-11-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-697095,Ethan,Taylor,Whole Life,Active,2019-03-26,2026-11-30,2685.58,ZAR,Semi-Annual,BR0026,005,TX-C010-0000273,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-188373,Oliver,Mokoena,Term Life,Active,2024-05-13,2026-11-30,7582.68,ZAR,Quarterly,BR0100,010,TX-C010-0000274,2026-10-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-559483,Lucas,Clark,Term Life,Active,2017-03-27,2026-11-30,6754.61,ZAR,Quarterly,BR0015,038,TX-C010-0000275,2026-11-02,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-767983,Daniel,Wilson,Group Life,Lapsed,2012-03-19,2026-11-30,3107.80,ZAR,Semi-Annual,BR0113,024,TX-C010-0000276,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-554347,Lucas,Taylor,Group Life,Active,2023-04-28,2026-11-30,5812.72,ZAR,Monthly,BR0126,037,TX-C010-0000277,2026-10-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-229576,Zara,Martin,Term Life,Active,2011-07-23,2026-11-30,8186.40,ZAR,Quarterly,BR0107,013,TX-C010-0000278,2026-10-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-145803,Daniel,Naidoo,Endowment,Active,2015-04-09,2026-11-30,2998.36,ZAR,Semi-Annual,BR0070, 010,TX-C010-0000279,2026-11-05,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-349985,Zara,Singh,Term Life,Surrendered,2023-12-25,2026-11-30,5720.89,ZAR,Quarterly,BR0029,023,TX-C010-0000280,2026-10-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-513166,Thandi,Smith,Whole Life,Active,2020-05-17,2026-11-30,2932.73,ZAR,Quarterly,BR0004,031,TX-C010-0000281,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-322151,Noah,Jones,Whole Life,Lapsed,2018-12-31,2026-11-30,3963.87,ZAR,Monthly,BR0146,025,TX-C010-0000282,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-475464,Liam,Taylor,Universal Life,In Force,2014-11-14,2026-11-30,6557.24,ZAR,Monthly,BR0122,012,TX-C010-0000283,2026-11-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-895001,Grace,Chen,Endowment,In Force,2019-11-20,2026-11-30,7058.94,ZAR,Monthly,BR0104,008,TX-C010-0000284,2026-11-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-434406,Ethan,Chen,Term Life,Active,2011-07-22,2026-11-30,4376.66,ZAR,Annual,BR0006,031,TX-C010-0000285,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-447449,Daniel,Taylor,Whole Life,Paid Up,2023-06-18,2026-11-30,1226.85,ZAR,Semi-Annual,BR0118,019,TX-C010-0000286,2026-11-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-569622,Lucas,Pillay,Group Life,In Force,2015-04-05,2026-11-30,2682.02,ZAR,Annual,BR0012,044,TX-C010-0000287,2026-10-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-984180,Lucas,Chen,Endowment,In Force,2018-11-02,2026-11-30,1108.73,ZAR,Quarterly,BR0079,028,TX-C010-0000288,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-122393,Amara,Martin,Endowment,Pending,2016-04-25,2026-11-30,2112.46,ZAR,Quarterly,BR0050,013,TX-C010-0000289,2026-11-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-951341,Ethan,Martin,Group Life,Lapsed,2022-05-14,2026-11-30,6642.00,ZAR,Annual,BR0071,027,TX-C010-0000290,2026-10-02,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-804361,Zara,Chen,Term Life,Active,2022-09-14,2026-11-30,6232.57,ZAR,Quarterly,BR0077,033,TX-C010-0000291,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-662198,Oliver,Khan,Endowment,Active,2017-05-31,2026-11-30,846.86,ZAR,Quarterly,BR0059,016,TX-C010-0000292,2026-11-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-534014,Noah,Adams,Group Life,Surrendered,2013-04-19,2026-11-30,2137.24,ZAR,Quarterly,BR0010,030,TX-C010-0000293,2026-11-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-840704,Liam,Martin,Group Life,Active,2020-09-30,2026-11-30,5806.47,ZAR,Semi-Annual,BR0023,039,TX-C010-0000294,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-218796,Zara,Chen,Universal Life,Active,2024-01-26,2026-11-30,3713.22,ZAR,Annual,BR0096,012,TX-C010-0000295,2026-10-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-340734,Amara,Dlamini,Group Life,Pending,2013-07-30,2026-11-30,1650.36,ZAR,Quarterly,BR0107,006,TX-C010-0000296,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-970616,Ethan,Khan,Universal Life,Active,2013-12-06,2026-11-30,3722.19,ZAR,Annual,BR0087,029,TX-C010-0000297,2026-10-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-682352,Grace,Smith,Endowment,Active,2023-08-26,2026-11-30,4871.01,ZAR,Quarterly,BR0054,020,TX-C010-0000298,2026-10-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-259718,Zara,Clark,Whole Life,Active,2025-03-19,2026-11-30,6137.93,ZAR,Annual,BR0043,044,TX-C010-0000299,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-708570,Arjun,Chen,Group Life,Paid Up,2012-12-01,2026-11-30,996.64,ZAR,Semi-Annual,BR0071,019,TX-C010-0000300,2026-10-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-912851,Arjun,Patel,Endowment,Active,2012-11-12,2026-11-30,1442.38,ZAR,Semi-Annual,BR0078,008,TX-C010-0000301,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-224162,Zara,Jones,Universal Life,Active,2022-01-13,2026-11-30,6706.55,ZAR,Monthly,BR0075,034,TX-C010-0000302,2026-11-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-588039,Aarav,Jones,Credit Life,Active,2021-06-09,2026-11-30,5126.79,ZAR,Monthly,BR0058,044,TX-C010-0000303,2026-10-15,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-684968,Lucas,Jones,Term Life,Active,2018-08-01,2026-11-30,1022.86,ZAR,Quarterly,BR0059,029,TX-C010-0000304,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-186795,Mia,Adams,Endowment,Paid Up,2013-06-06,2026-11-30,2880.40,ZAR,Monthly,BR0133,034,TX-C010-0000305,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-831049,Amara,Clark,Term Life,Active,2013-01-15,2026-11-30,5235.94,ZAR,Monthly,BR0100,040,TX-C010-0000306,2026-11-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-207895,Grace,Martin,Endowment,Active,2011-08-01,2026-11-30,2073.12,ZAR,Quarterly,BR0093,022,TX-C010-0000307,2026-10-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-823490,Aisha,Taylor,Credit Life,In Force,2021-07-12,2026-11-30,3974.15,ZAR,Semi-Annual,BR0087,027,TX-C010-0000308,2026-10-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-180344,Amara,Pillay,Endowment,Active,2010-11-14,2026-11-30,3647.59,ZAR,Annual,BR0132,031,TX-C010-0000309,2026-10-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-434938,Arjun,Brown,Whole Life,Lapsed,31/13/2024,2026-11-30,8114.55,ZAR,Semi-Annual,BR0124,016,TX-C010-0000310,2026-10-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-433446,Mia,Taylor,Term Life,Active,2018-01-29,2026-11-30,1343.54,ZAR,Quarterly,BR0027,017,TX-C010-0000311,2026-11-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-988852,Thandi,Mokoena,Universal Life,Active,2023-07-04,2026-11-30,4053.07,ZAR,Annual,BR0068,002,TX-C010-0000312,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-792994,Noah,Naidoo,Credit Life,Active,2020-07-11,2026-11-30,3735.02,ZAR,Monthly,BR0097,005,TX-C010-0000313,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-412628,Amara,Chen,Group Life,Surrendered,2018-11-26,2026-11-30,284.00,ZAR,Quarterly,BR0121, 043,TX-C010-0000314,2026-11-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-773794,Zara,Taylor,Universal Life,In Force,2019-05-16,2026-11-30,4263.42,ZAR,Annual,BR0080,031,TX-C010-0000315,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-492479,Liam,Chen,Universal Life,Active,2019-05-10,2026-11-30,5859.24,ZAR,Semi-Annual,BR0118,010,TX-C010-0000316,2026-10-06,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-503824,Daniel,Clark,Group Life,Paid Up,2020-03-03,2026-11-30,,ZAR,Monthly,BR0092,019,TX-C010-0000317,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-398560,Priya,Pillay,Group Life,Active,2025-06-10,2026-11-30,1245.32,ZAR,Annual,BR0120,029,TX-C010-0000318,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-469409,Aarav,Jones,Whole Life,Active,2012-06-16,2026-11-30,6294.23,ZAR,Semi-Annual,BR0082,027,TX-C010-0000319,2026-10-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-409361,Aarav,Martin,Credit Life,Active,2011-11-06,2026-11-30,1293.21,ZAR,Monthly,BR0058,037,TX-C010-0000320,2026-10-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-629037,Oliver,Martin,Universal Life,Active,2014-11-30,2026-11-30,4675.74,ZAR,Semi-Annual,BR0083,031,TX-C010-0000321,2026-10-02,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-956177,Noah,Naidoo,Whole Life,Active,2025-10-10,2026-11-30,1989.17,ZAR,Annual,BR0134,034,TX-C010-0000322,2026-11-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-708700,Mia,Taylor,Term Life,Active,2011-04-12,2026-11-30,4093.42,ZAR,Annual,BR0116,024,TX-C010-0000323,2026-10-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-531046,Noah,Clark,Endowment,Lapsed,2013-11-20,2026-11-30,4963.12,ZAR,Quarterly,BR0053,017,TX-C010-0000324,2026-11-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-332082,Liam,Brown,Universal Life,Active,2018-11-01,2026-11-30,3928.90,ZAR,Annual,BR0129,018,TX-C010-0000325,2026-11-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-899784,Zara,Singh,Endowment,Active,2014-05-14,2026-11-30,8365.45,ZAR,Annual,BR0143,041,TX-C010-0000326,2026-11-10,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-461955,Arjun,Chen,Whole Life,Pending,2018-06-24,2026-11-30,357.71,ZAR,Quarterly,BR0073,030,TX-C010-0000327,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-894210,Priya,Taylor,Credit Life,Active,2015-12-16,2026-11-30,2534.70,ZAR,Semi-Annual,BR0044,005,TX-C010-0000328,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-898336,Daniel,Martin,Endowment,Active,2025-05-09,2026-11-30,5138.22,ZAR,Semi-Annual,BR0067,036,TX-C010-0000329,2026-10-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-782446,Liam,Patel,Universal Life,In Force,2024-11-11,2026-11-30,5683.56,ZAR,Semi-Annual,BR0146,042,TX-C010-0000330,2026-10-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-282830,Lucas,Khan,Term Life,In Force,2016-07-19,2026-11-30,6376.13,ZAR,Quarterly,BR0083,027,TX-C010-0000331,2026-10-22,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-214629,Aarav,Smith,Term Life,Active,2013-08-09,2026-11-30,1022.66,ZAR,Annual,BR0043,004,TX-C010-0000332,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-958912,Isla,Brown,Group Life,Lapsed,2010-07-16,2026-11-30,826.28,ZAR,Annual,BR0023,020,TX-C010-0000333,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-394687,Zara,Brown,Endowment,Lapsed,2010-10-30,2026-11-30,4305.25,ZAR,Semi-Annual,BR0032,017,TX-C010-0000334,2026-11-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-288429,Aisha,Patel,Whole Life,Active,2014-04-17,2026-11-30,1353.15,ZAR,Annual,BR0017,041,TX-C010-0000335,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-486610,Lucas,Clark,Group Life,Active,2018-04-14,2026-11-30,2072.38,ZAR,Monthly,BR0079,036,TX-C010-0000336,2026-10-30,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-645059,Zara,Naidoo,Whole Life,Active,2021-02-23,2026-11-30,1820.21,ZAR,Monthly,BR0135,013,TX-C010-0000337,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-341036,Priya,Jones,Whole Life,Active,2020-11-08,2026-11-30,1497.95,ZAR,Semi-Annual,BR0063,022,TX-C010-0000338,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-158493,Oliver,Pillay,Term Life,Pending,2011-11-19,2026-11-30,5292.76,ZAR,Annual,BR0134, 030,TX-C010-0000339,2026-10-31,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-347211,Zara,Brown,Group Life,Paid Up,2025-06-12,2026-11-30,7034.77,ZAR,Annual,BR0014,015,TX-C010-0000340,2026-11-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-106103,Priya,Pillay,Whole Life,Lapsed,2017-09-09,2026-11-30,6405.82,ZAR,Monthly,BR0004,005,TX-C010-0000341,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-591415,Liam,Jones,Whole Life,Lapsed,2024-07-14,2026-11-30,6355.87,ZAR,Semi-Annual,BR0045,017,TX-C010-0000342,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-678991,Grace,Naidoo,Universal Life,Paid Up,2012-07-18,2026-11-30,718.11,ZAR,Quarterly,BR0051,038,TX-C010-0000343,2026-10-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-244394,Noah,Khan,Credit Life,Surrendered,2018-11-30,2026-11-30,1357.49,ZAR,Quarterly,BR0057,008,TX-C010-0000344,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-214405,Mia,Martin,Term Life,Active,2022-08-07,2026-11-30,6385.34,ZAR,Annual,BR0052,011,TX-C010-0000345,2026-10-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-157587,Grace,Pillay,Whole Life,Surrendered,31/13/2024,2026-11-30,3626.74,ZAR,Monthly,BR0037,032,TX-C010-0000346,2026-10-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-569924,Mia,Brown,Term Life,Paid Up,2012-08-06,2026-11-30,834.13,ZAR,Annual,BR0045,032,TX-C010-0000347,2026-11-18,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-810175,Isla,Mokoena,Whole Life,Active,2022-09-27,2026-11-30,7215.20,ZAR,Semi-Annual,BR0069,014,TX-C010-0000348,2026-10-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-479660,Aarav,Taylor,Term Life,Active,2021-12-05,2026-11-30,2117.88,ZAR,Annual,BR0096,016,TX-C010-0000349,2026-11-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-719931,Grace,Pillay,Term Life,Lapsed,2014-09-10,2026-11-30,8237.11,ZAR,Semi-Annual,BR0027,026,TX-C010-0000350,2026-10-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-495682,Priya,Jones,Term Life,Surrendered,2015-12-08,2026-11-30,3829.93,ZAR,Quarterly,BR0037,008,TX-C010-0000351,2026-10-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-175251,Daniel,Wilson,Credit Life,Active,2020-06-03,2026-11-30,4829.98,ZAR,Semi-Annual,BR0127,003,TX-C010-0000352,2026-10-22,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-208511,Daniel,Taylor,Credit Life,Active,2024-04-19,2026-11-30,824.15,ZAR,Annual,BR0010,016,TX-C010-0000353,2026-11-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-914288,Daniel,Khan,Whole Life,Pending,2022-07-25,2026-11-30,4265.62,ZAR,Semi-Annual,BR0125, 028,TX-C010-0000354,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-628738,Zara,Chen,Term Life,Active,2014-03-02,2026-11-30,6792.07,ZAR,Annual,BR0091,001,TX-C010-0000355,2026-10-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-656149,Ethan,Pillay,Endowment,Paid Up,2023-04-27,2026-11-30,5523.75,ZAR,Quarterly,BR0067,019,TX-C010-0000356,2026-11-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-292082,Arjun,Mokoena,Term Life,Active,2016-03-12,2026-11-30,4060.87,ZAR,Annual,BR0051,045,TX-C010-0000357,2026-11-22,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-829802,Lucas,Chen,Endowment,Active,2012-03-25,2026-11-30,1847.22,ZAR,Annual,BR0080,015,TX-C010-0000358,2026-11-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-384552,Amara,Dlamini,Credit Life,Active,2023-11-15,2026-11-30,4303.90,ZAR,Semi-Annual,BR0136,035,TX-C010-0000359,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-463616,Amara,Mokoena,Term Life,Paid Up,2019-11-07,2026-11-30,6111.76,ZAR,Annual,BR0115,031,TX-C010-0000360,2026-10-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-209805,Zara,Wilson,Credit Life,Active,2012-05-08,2026-11-30,369.98,ZAR,Quarterly,BR0086,040,TX-C010-0000361,2026-11-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-817298,Isla,Singh,Term Life,Active,2019-08-31,2026-11-30,4255.66,ZAR,Semi-Annual,BR0034,015,TX-C010-0000362,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-858962,Lucas,Mokoena,Whole Life,Active,2018-09-20,2026-11-30,7388.86,ZAR,Monthly,BR0141,026,TX-C010-0000363,2026-10-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-565649,Oliver,Patel,Group Life,Active,2010-10-31,2026-11-30,6398.45,ZAR,Monthly,BR0097, 017,TX-C010-0000364,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-887520,Aarav,Dlamini,Term Life,Active,2013-06-30,2026-11-30,7522.63,ZAR,Monthly,BR0056,045,TX-C010-0000365,2026-10-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-119274,Priya,Martin,Endowment,Active,2014-02-27,2026-11-30,2176.67,ZAR,Semi-Annual,BR0072,028,TX-C010-0000366,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-758369,Aisha,Singh,Credit Life,Active,2024-06-28,2026-11-30,8353.97,ZAR,Quarterly,BR0063,033,TX-C010-0000367,2026-10-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-847615,Lucas,Chen,Group Life,Actve,2011-11-04,2026-11-30,7605.47,ZAR,Quarterly,BR0094,028,TX-C010-0000368,2026-11-06,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-929046,Thandi,Wilson,Endowment,Paid Up,2021-01-14,2026-11-30,1616.02,ZAR,Semi-Annual,BR0103,004,TX-C010-0000369,2026-10-22,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-686675,Priya,Wilson,Credit Life,Surrendered,2019-09-18,2026-11-30,1753.52,ZAR,Semi-Annual,BR0048,021,TX-C010-0000370,2026-10-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-849246,Noah,Martin,Universal Life,Active,2024-04-29,2026-11-30,1831.93,ZAR,Semi-Annual,BR0146,011,TX-C010-0000371,2026-11-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-698361,Liam,Wilson,Endowment,Lapsed,2020-11-20,2026-11-30,7233.75,ZAR,Semi-Annual,BR0030,012,TX-C010-0000372,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-561074,Daniel,Mokoena,Whole Life,Paid Up,2011-07-31,2026-11-30,1859.39,ZAR,Monthly,BR0013,037,TX-C010-0000373,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-503376,Priya,Naidoo,Credit Life,Active,2018-04-05,2026-11-30,3344.25,ZAR,Monthly,BR0103,030,TX-C010-0000374,2026-11-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-362784,Zara,Khan,Endowment,Active,2017-03-22,2026-11-30,6749.18,ZAR,Semi-Annual,BR0133,015,TX-C010-0000375,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-793451,Arjun,Jones,Whole Life,In Force,2023-07-10,2026-11-30,1117.55,ZAR,Semi-Annual,BR0021,017,TX-C010-0000376,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-683698,Daniel,Brown,Whole Life,Active,2020-08-16,2026-11-30,3323.55,ZAR,Monthly,BR0016,039,TX-C010-0000377,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-780292,Arjun,Martin,Group Life,Paid Up,2014-07-04,2026-11-30,7900.35,ZAR,Semi-Annual,BR0038,008,TX-C010-0000378,2026-10-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-834130,Amara,Martin,Endowment,Active,2015-02-28,2026-11-30,6478.62,ZAR,Monthly,BR0040,003,TX-C010-0000379,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-595860,Arjun,Mokoena,Credit Life,Active,2013-01-02,2026-11-30,7871.79,ZAR,Monthly,BR0070,039,TX-C010-0000380,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-373150,Liam,Dlamini,Universal Life,Pending,2016-07-12,2026-11-30,8157.58,ZAR,Annual,BR0069,021,TX-C010-0000381,2026-11-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-875424,Isla,Taylor,Credit Life,Active,2021-04-26,2026-11-30,600.63,ZAR,Semi-Annual,BR0076,016,TX-C010-0000382,2026-10-11,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-126189,Lucas,Smith,Credit Life,Active,2025-02-24,2026-11-30,3767.34,ZAR,Semi-Annual,BR0066,041,TX-C010-0000383,2026-11-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-518102,Liam,Pillay,Whole Life,Lapsed,2012-03-28,2026-11-30,1801.54,ZAR,Semi-Annual,BR0125,045,TX-C010-0000384,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-505412,Oliver,Naidoo,Whole Life,Paid Up,2018-04-30,2026-11-30,2926.28,ZAR,Quarterly,BR0038,010,TX-C010-0000385,2026-10-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-757127,Priya,Khan,Credit Life,Paid Up,2023-04-10,2026-11-30,4076.92,ZAR,Quarterly,BR0006,037,TX-C010-0000386,2026-11-10,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-218948,Priya,Naidoo,Term Life,Paid Up,2019-11-10,2026-11-30,5957.63,ZAR,Semi-Annual,BR0065,017,TX-C010-0000387,2026-11-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-231572,Isla,Khan,Endowment,Pending,2010-09-10,2026-11-30,4040.61,ZAR,Monthly,BR0100,035,TX-C010-0000388,2026-10-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-137923,Aarav,Jones,Whole Life,Active,2019-04-08,2026-11-30,5732.20,ZAR,Monthly,BR0052,015,TX-C010-0000389,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-322593,Grace,Naidoo,Universal Life,In Force,2025-05-09,2026-11-30,503.15,ZAR,Quarterly,BR0051,043,TX-C010-0000390,2026-10-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-872855,Aisha,Patel,Whole Life,Active,2011-01-23,2026-11-30,6366.84,ZAR,Monthly,BR0098,023,TX-C010-0000391,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-447535,Lucas,Khan,Group Life,Active,2019-02-07,2026-11-30,6712.93,ZAR,Monthly,BR0124,024,TX-C010-0000392,2026-10-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-641729,Zara,Singh,Term Life,Active,2020-12-08,2026-11-30,4646.61,ZAR,Semi-Annual,BR0049,028,TX-C010-0000393,2026-11-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-845372,Aisha,Chen,Endowment,Active,2023-04-16,2026-11-30,1585.35,ZAR,Annual,BR0144,016,TX-C010-0000394,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-785854,Thandi,Naidoo,Whole Life,Active,2014-11-12,2026-11-30,6882.91,ZAR,Monthly,BR0135,032,TX-C010-0000395,2026-10-15,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-753647,Thandi,Patel,Whole Life,Lapsed,2017-09-28,2026-11-30,4159.57,ZAR,Monthly,BR0074, 045,TX-C010-0000396,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-458027,Isla,Khan,Endowment,Active,2021-02-13,2026-11-30,6142.15,ZAR,Quarterly,BR0098,015,TX-C010-0000397,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-715565,Liam,Pillay,Group Life,Active,2025-12-04,2026-11-30,6803.44,ZAR,Semi-Annual,BR0136,040,TX-C010-0000398,2026-11-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-325391,Oliver,Clark,Term Life,Active,2011-06-07,2026-11-30,7054.12,ZAR,Quarterly,BR0059,007,TX-C010-0000399,2026-10-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-788248,Lucas,Wilson,Universal Life,Active,2011-10-11,2026-11-30,4652.46,ZAR,Monthly,BR0072,041,TX-C010-0000400,2026-11-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-608476,Lucas,Khan,Group Life,In Force,2017-01-23,2026-11-30,8271.52,ZAR,Monthly,BR0087,043,TX-C010-0000401,2026-11-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-386049,Oliver,Naidoo,Credit Life,In Force,2022-12-31,2026-11-30,2288.11,ZAR,Monthly,BR0131,007,TX-C010-0000402,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-219426,Thandi,Mokoena,Credit Life,In Force,2015-06-14,2026-11-30,6849.87,ZAR,Semi-Annual,BR0055,043,TX-C010-0000403,2026-10-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-932446,Ethan,Jones,Group Life,Active,2023-01-08,2026-11-30,2157.37,ZAR,Semi-Annual,BR0125,012,TX-C010-0000404,2026-10-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-727667,Isla,Wilson,Endowment,Paid Up,2025-06-29,2026-11-30,4457.22,ZAR,Quarterly,BR0029,025,TX-C010-0000405,2026-10-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-421259,Noah,Brown,Universal Life,Active,2012-04-27,2026-11-30,1913.85,ZAR,Monthly,BR0061,005,TX-C010-0000406,2026-11-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-661576,Liam,Naidoo,Whole Life,Active,2017-03-22,2026-11-30,257.48,ZAR,Annual,BR0104,016,TX-C010-0000407,2026-11-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-484704,Zara,Wilson,Credit Life,Active,2017-06-07,2026-11-30,1881.42,ZAR,Annual,BR0103,017,TX-C010-0000408,2026-10-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-443523,Liam,Taylor,Endowment,Paid Up,2021-05-28,2026-11-30,1534.09,ZAR,Quarterly,BR0049,010,TX-C010-0000409,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-475300,Arjun,Wilson,Term Life,Active,2010-10-20,2026-11-30,3319.10,ZAR,Monthly,BR0009,035,TX-C010-0000410,2026-11-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-493757,Amara,Taylor,Universal Life,Active,2020-06-07,2026-11-30,4546.43,ZAR,Annual,BR0055,003,TX-C010-0000411,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-193073,Zara,Smith,Credit Life,Active,2010-02-11,2026-11-30,7366.05,ZAR,Monthly,BR0109,039,TX-C010-0000412,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-256306,Priya,Martin,Term Life,Paid Up,2011-01-19,2026-11-30,2790.33,ZAR,Monthly,BR0125,004,TX-C010-0000413,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-936348,Priya,Pillay,Term Life,Pending,2011-02-20,2026-11-30,426.89,ZAR,Annual,BR0080,024,TX-C010-0000414,2026-11-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-765381,Noah,Pillay,Group Life,Active,2021-05-25,2026-11-30,6671.20,ZAR,Quarterly,BR0111,028,TX-C010-0000415,2026-10-11,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-530172 ,Isla,Singh,Universal Life,Active,2014-11-09,2026-11-30,3612.83,ZAR,Quarterly,BR0056,006,TX-C010-0000416,2026-10-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-914236,Arjun,Patel,Endowment,Active,2010-06-30,2026-11-30,1655.35,ZAR,Quarterly,BR0126,028,TX-C010-0000417,2026-11-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-255300,Grace,Taylor,Credit Life,Active,2019-04-23,2026-11-30,7123.62,ZAR,Semi-Annual,BR0076,002,TX-C010-0000418,2026-11-16,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-313713,Oliver,Clark,Credit Life,Active,2021-03-16,2026-11-30,8351.48,ZAR,Semi-Annual,BR0087,045,TX-C010-0000419,2026-10-19,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-488004,Grace,Pillay,Group Life,Active,2022-06-09,2026-11-30,1764.43,ZAR,Annual,BR0127,041,TX-C010-0000420,2026-11-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-153569,Priya,Brown,Universal Life,Active,2014-10-25,2026-11-30,6774.59,ZAR,Monthly,BR0085,011,TX-C010-0000421,2026-11-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-341676,Lucas,Pillay,Credit Life,Active,2015-10-20,2026-11-30,5742.61,ZAR,Semi-Annual,BR0074,042,TX-C010-0000422,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-630270,Daniel,Taylor,Term Life,Active,2018-08-05,2026-11-30,6053.68,ZAR,Annual,BR0126,033,TX-C010-0000423,2026-10-31,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-415162,Arjun,Singh,Credit Life,Active,2013-07-17,2026-11-30,4347.45,ZAR,Annual,BR0091,040,TX-C010-0000424,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-958297,Aarav,Naidoo,Universal Life,Active,2020-02-16,2026-11-30,7712.53,ZAR,Monthly,BR0033,011,TX-C010-0000425,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-888542,Arjun,Taylor,Universal Life,Active,2021-09-19,2026-11-30,1628.06,ZAR,Monthly,BR0054,027,TX-C010-0000426,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-110547,Oliver,Pillay,Credit Life,Paid Up,2024-08-14,2026-11-30,1700.39,ZAR,Quarterly,BR0075,005,TX-C010-0000427,2026-11-17,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-317277,Arjun,Jones,Whole Life,Surrendered,2014-11-30,2026-11-30,870.39,ZAR,Monthly,BR0076,011,TX-C010-0000428,2026-10-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-566084,Oliver,Mokoena,Whole Life,Active,2025-06-27,2026-11-30,7817.11,ZAR,Annual,BR0135,012,TX-C010-0000429,2026-10-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-848508,Priya,Mokoena,Whole Life,Active,2021-10-23,2026-11-30,6566.15,ZAR,Semi-Annual,BR0040,006,TX-C010-0000430,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-507158,Lucas,Chen,Endowment,Active,2019-02-23,2026-11-30,4777.60,ZAR,Quarterly,BR0059,020,TX-C010-0000431,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-281291,Isla,Khan,Credit Life,Active,2013-02-21,2026-11-30,3067.44,ZAR,Annual,BR0093,017,TX-C010-0000432,2026-10-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-357897,Amara,Mokoena,Credit Life,Active,2024-06-09,2026-11-30,3867.07,ZAR,Annual,BR0064,024,TX-C010-0000433,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-688237,Thandi,Chen,Term Life,Active,2016-03-26,2026-11-30,5666.15,ZAR,Quarterly,BR0060,011,TX-C010-0000434,2026-10-10,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-332857,Oliver,Jones,Universal Life,Active,2025-03-31,2026-11-30,412.25,ZAR,Monthly,BR0120,022,TX-C010-0000435,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-856461,Isla,Smith,Whole Life,In Force,2016-03-09,2026-11-30,8495.60,ZAR,Monthly,BR0092,017,TX-C010-0000436,2026-11-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-705103,Noah,Naidoo,Endowment,Active,2012-10-29,2026-11-30,807.43,ZAR,Semi-Annual,BR0116,025,TX-C010-0000437,2026-10-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-981072,Zara,Smith,Credit Life,Active,2011-05-30,2026-11-30,6144.60,ZAR,Semi-Annual,BR0106,011,TX-C010-0000438,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-543382,Arjun,Smith,Whole Life,Pending,2011-04-30,2026-11-30,3311.95,ZAR,Annual,BR0109,043,TX-C010-0000439,2026-10-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-611982,Lucas,Chen,Universal Life,Active,2025-01-02,2026-11-30,867.83,ZAR,Quarterly,BR0076,011,TX-C010-0000440,2026-10-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-675033,Liam,Smith,Group Life,Active,2020-07-15,2026-11-30,7987.95,ZAR,Annual,BR0049,028,TX-C010-0000441,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-140382,Liam,Martin,Group Life,Active,2011-04-22,2026-11-30,2425.19,ZAR,Monthly,BR0081,025,TX-C010-0000442,2026-11-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-219100,Daniel,Wilson,Endowment,Active,2019-06-13,2026-11-30,4566.63,ZAR,Monthly,BR0119,011,TX-C010-0000443,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-439314,Priya,Dlamini,Universal Life,Active,2024-10-21,2026-11-30,4141.78,ZAR,Semi-Annual,BR0014,029,TX-C010-0000444,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-313306,Daniel,Clark,Whole Life,Active,2021-03-20,2026-11-30,1533.73,ZAR,Monthly,BR0137,019,TX-C010-0000445,2026-10-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-736235,Lucas,Jones,Endowment,Active,2011-06-09,2026-11-30,4717.05,ZAR,Annual,BR0009,024,TX-C010-0000446,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-236979,Lucas,Chen,Term Life,In Force,2012-09-17,2026-11-30,7537.76,ZAR,Semi-Annual,BR0095,026,TX-C010-0000447,2026-10-30,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-653880,Priya,Wilson,Term Life,Active,2025-11-20,2026-11-30,3739.69,ZAR,Annual,BR0055,009,TX-C010-0000448,2026-10-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-878593,Arjun,Brown,Group Life,In Force,2017-06-04,2026-11-30,4768.99,ZAR,Monthly,BR0140,038,TX-C010-0000449,2026-10-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-836799,Amara,Taylor,Group Life,Lapsed,2019-04-14,2026-11-30,6934.35,ZAR,Quarterly,BR0143,037,TX-C010-0000450,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-264926,Daniel,Brown,Whole Life,Active,2021-09-28,2026-11-30,4049.01,ZAR,Annual,BR0098,025,TX-C010-0000451,2026-11-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-504318,Priya,Taylor,Universal Life,Active,2013-12-06,2026-11-30,5567.48,ZAR,Annual,BR0053,010,TX-C010-0000452,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-212290,Aarav,Wilson,Credit Life,Active,2017-12-14,2026-11-30,3372.94,ZAR,Annual,BR0055,040,TX-C010-0000453,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-488002,Priya,Smith,Universal Life,Active,2022-09-08,2026-11-30,3560.85,ZAR,Quarterly,BR0095,026,TX-C010-0000454,2026-11-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-992777,Mia,Brown,Endowment,Active,2025-04-21,2026-11-30,1212.88,ZAR,Semi-Annual,BR0100,002,TX-C010-0000455,2026-10-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-395950,Ethan,Martin,Endowment,Active,2016-01-19,2026-11-30,3294.61,ZAR,Semi-Annual,BR0039,006,TX-C010-0000456,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-566537,Oliver,Chen,Endowment,Active,2014-04-14,2026-11-30,5532.64,ZAR,Annual,BR0058,043,TX-C010-0000457,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-887709,Zara,Khan,Credit Life,In Force,2021-06-19,2026-11-30,7339.25,ZAR,Monthly,BR0043,030,TX-C010-0000458,2026-10-31,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-513513,Zara,Adams,Term Life,Active,2012-06-02,2026-11-30,7028.94,ZAR,Annual,BR0007,019,TX-C010-0000459,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-738651,Amara,Patel,Group Life,Active,31/13/2024,2026-11-30,2015.97,ZAR,Monthly,BR0081,024,TX-C010-0000460,2026-11-03,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-401653,Aisha,Brown,Group Life,Active,2011-06-02,2026-11-30,2799.07,ZAR,Quarterly,BR0037,040,TX-C010-0000461,2026-10-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-272377,Amara,Taylor,Universal Life,Active,2014-04-16,2026-11-30,8183.73,ZAR,Monthly,BR0107,023,TX-C010-0000462,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-964946,Thandi,Clark,Term Life,Active,2011-03-14,2026-11-30,814.07,ZAR,Semi-Annual,BR0131,017,TX-C010-0000463,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-181720,Zara,Pillay,Group Life,Active,2017-08-15,2026-11-30,3280.71,ZAR,Annual,BR0096,010,TX-C010-0000464,2026-10-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-822039,Ethan,Mokoena,Universal Life,Surrendered,2020-01-23,2026-11-30,7870.80,ZAR,Semi-Annual,BR0147,033,TX-C010-0000465,2026-11-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-900882,Amara,Smith,Universal Life,Active,2010-08-08,2026-11-30,2949.41,ZAR,Annual,BR0111,021,TX-C010-0000466,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-759409,Zara,Patel,Term Life,Active,2019-05-10,2026-11-30,7050.96,ZAR,Monthly,BR0066,017,TX-C010-0000467,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-586578,Ethan,Smith,Whole Life,Active,2017-10-20,2026-11-30,6318.31,ZAR,Annual,BR0105,042,TX-C010-0000468,2026-10-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-595692,Oliver,Patel,Credit Life,Lapsed,2016-06-09,2026-11-30,6201.59,ZAR,Annual,BR0115,022,TX-C010-0000469,2026-10-01,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-206402,Isla,Dlamini,Endowment,Active,2020-08-31,2026-11-30,1633.01,ZAR,Semi-Annual,BR0095,029,TX-C010-0000470,2026-11-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-182217,Aarav,Martin,Universal Life,Active,2011-08-01,2026-11-30,365.82,ZAR,Annual,BR0007,043,TX-C010-0000471,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-817679,Mia,Khan,Group Life,Active,2010-01-17,2026-11-30,,ZAR,Monthly,BR0088,010,TX-C010-0000472,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-477337,Isla,Pillay,Whole Life,Active,2013-04-17,2026-11-30,5428.46,ZAR,Monthly,BR0101,036,TX-C010-0000473,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-415416,Ethan,Khan,Group Life,Active,2022-07-27,2026-11-30,3012.30,ZAR,Annual,BR0105,005,TX-C010-0000474,2026-11-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-145751,Zara,Wilson,Endowment,Active,2012-12-05,2026-11-30,5917.90,ZAR,Quarterly,BR0138,045,TX-C010-0000475,2026-10-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-975652,Daniel,Dlamini,Whole Life,Active,2021-07-08,2026-11-30,4782.84,ZAR,Monthly,BR0086,011,TX-C010-0000476,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-187919,Priya,Singh,Universal Life,Active,2015-08-05,2026-11-30,8156.77,ZAR,Monthly,BR0100,029,TX-C010-0000477,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-585016,Ethan,Adams,Whole Life,Active,2011-11-18,2026-11-30,7298.72,ZAR,Quarterly,BR0108,015,TX-C010-0000478,2026-10-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-817600,Isla,Chen,Endowment,Lapsed,2025-01-07,2026-11-30,2658.50,ZAR,Annual,BR0005,020,TX-C010-0000479,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-856893,Oliver,Mokoena,Term Life,Active,2012-11-04,2026-11-30,1883.09,ZAR,Monthly,BR0017,011,TX-C010-0000480,2026-10-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-389951,Liam,Wilson,Term Life,Lapsed,2024-01-16,2026-11-30,3707.44,ZAR,Monthly,BR0138,038,TX-C010-0000481,2026-10-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-223604,Zara,Patel,Credit Life,Paid Up,2013-06-18,2026-11-30,6676.47,ZAR,Monthly,BR0056,013,TX-C010-0000482,2026-11-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-751655,Thandi,Pillay,Group Life,Surrendered,31/13/2024,2026-11-30,8277.49,ZAR,Semi-Annual,BR0025,019,TX-C010-0000483,2026-10-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-334695,Grace,Adams,Group Life,Active,2023-06-11,2026-11-30,7792.13,ZAR,Monthly,BR0029,027,TX-C010-0000484,2026-11-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-908130,Aisha,Adams,Universal Life,Active,2019-02-27,2026-11-30,6936.26,ZAR,Quarterly,BR0126,026,TX-C010-0000485,2026-11-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-816457,Isla,Taylor,Whole Life,Active,2011-09-14,2026-11-30,602.98,ZAR,Quarterly,BR0001,019,TX-C010-0000486,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-754551,Ethan,Martin,Endowment,Active,2014-11-25,2026-11-30,4640.90,ZAR,Monthly,BR0079,026,TX-C010-0000487,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-124605,Ethan,Pillay,Credit Life,Active,23/12/2013,2026-11-30,7956.11,ZAR,Annual,BR0124,037,TX-C010-0000488,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-469776,Ethan,Clark,Endowment,Lapsed,2025-04-20,2026-11-30,6588.93,ZAR,Annual,BR0061,003,TX-C010-0000489,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-739749,Daniel,Pillay,Whole Life,Active,2019-08-31,2026-11-30,3782.91,ZAR,Annual,BR0071,020,TX-C010-0000490,2026-10-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-171653,Liam,Pillay,Group Life,In Force,2010-03-05,2026-11-30,7253.57,ZAR,Monthly,BR0074,032,TX-C010-0000491,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-566659,Noah,Chen,Endowment,Surrendered,2019-09-07,2026-11-30,517.98,ZAR,Monthly,BR0011,045,TX-C010-0000492,2026-11-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-527177,Aisha,Mokoena,Universal Life,Active,2017-03-04,2026-11-30,6518.54,ZAR,Annual,BR0014,001,TX-C010-0000493,2026-11-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-124685,Mia,Clark,Universal Life,Active,2011-06-18,2026-11-30,7595.02,ZAR,Annual,BR0137,015,TX-C010-0000494,2026-11-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-995842,Priya,Dlamini,Universal Life,Active,2023-06-13,2026-11-30,2586.30,ZAR,Semi-Annual,BR0017,035,TX-C010-0000495,2026-10-11,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-480541,Arjun,Dlamini,Group Life,Surrendered,2023-07-27,2026-11-30,6497.57,ZAR,Monthly,BR0102,026,TX-C010-0000496,2026-10-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-755229,Aarav,Chen,Term Life,Active,2023-06-05,2026-11-30,7232.36,ZAR,Monthly,BR0007,011,TX-C010-0000497,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-698508,Amara,Smith,Credit Life,Paid Up,2012-08-18,2026-11-30,7935.64,ZAR,Quarterly,BR0045,011,TX-C010-0000498,2026-10-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-975778,Zara,Brown,Credit Life,In Force,2025-08-04,2026-11-30,331.76,ZAR,Monthly,BR0111,012,TX-C010-0000499,2026-11-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-976168,Liam,Wilson,Term Life,Active,2022-06-22,2026-11-30,5175.98,ZAR,Annual,BR0020,020,TX-C010-0000500,2026-10-31,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-351405,Arjun,Wilson,Credit Life,Active,2014-05-03,2026-11-30,398.86,ZAR,Monthly,BR0114,031,TX-C010-0000501,2026-10-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-436802,Amara,Jones,Whole Life,Active,2011-04-25,2026-11-30,8315.86,ZAR,Monthly,BR0097,009,TX-C010-0000502,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-926396,Isla,Mokoena,Group Life,Active,2010-08-26,2026-11-30,3967.13,ZAR,Quarterly,BR0067,022,TX-C010-0000503,2026-11-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-349968,Oliver,Naidoo,Endowment,Pending,2018-01-06,2026-11-30,6730.37,ZAR,Quarterly,BR0011,005,TX-C010-0000504,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-741242,Oliver,Naidoo,Credit Life,Active,2013-09-26,2026-11-30,1700.45,ZAR,Quarterly,BR0020,002,TX-C010-0000505,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-650939,Liam,Mokoena,Credit Life,Active,2024-08-24,2026-11-30,4117.91,ZAR,Monthly,BR0061,039,TX-C010-0000506,2026-10-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-703065,Aisha,Wilson,Group Life,Active,2024-01-01,2026-11-30,3328.63,ZAR,Quarterly,BR0012,022,TX-C010-0000507,2026-10-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-368832,Daniel,Dlamini,Term Life,In Force,2018-12-13,2026-11-30,1757.80,ZAR,Annual,BR0024,023,TX-C010-0000508,2026-11-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-123491,Grace,Patel,Universal Life,Pending,2014-07-03,2026-11-30,4243.40,ZAR,Monthly,BR0118,031,TX-C010-0000509,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-352015,Mia,Wilson,Credit Life,In Force,2013-05-27,2026-11-30,2280.21,ZAR,Annual,BR0147,013,TX-C010-0000510,2026-11-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-652266,Thandi,Smith,Universal Life,Active,2019-11-25,2026-11-30,6141.62,ZAR,Monthly,BR0090,022,TX-C010-0000511,2026-11-19,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-914397,Grace,Clark,Credit Life,Surrendered,2010-12-20,2026-11-30,6066.28,ZAR,Semi-Annual,BR0003,035,TX-C010-0000512,2026-11-15,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-719838,Ethan,Pillay,Whole Life,Active,2014-05-23,2026-11-30,4861.94,ZAR,Monthly,BR0144,003,TX-C010-0000513,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-972469,Grace,Singh,Universal Life,Active,2016-04-22,2026-11-30,6025.10,ZAR,Quarterly,BR0035,012,TX-C010-0000514,2026-10-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-253043,Ethan,Khan,Credit Life,Paid Up,2021-02-22,2026-11-30,6781.58,ZAR,Monthly,BR0142,018,TX-C010-0000515,2026-10-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-727239,Grace,Chen,Whole Life,Paid Up,2020-03-15,2026-11-30,5370.24,ZAR,Quarterly,BR0108,032,TX-C010-0000516,2026-10-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-146864,Liam,Patel,Group Life,Active,2021-03-16,2026-11-30,6880.18,ZAR,Quarterly,BR0001,009,TX-C010-0000517,2026-11-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-671639,Amara,Chen,Credit Life,Lapsed,2010-01-20,2026-11-30,1010.13,ZAR,Annual,BR0094,017,TX-C010-0000518,2026-11-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-345610,Isla,Brown,Whole Life,Active,2013-05-26,2026-11-30,1384.80,ZAR,Semi-Annual,BR0104,001,TX-C010-0000519,2026-10-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-887785,Aisha,Singh,Universal Life,Active,2014-06-29,2026-11-30,3342.12,ZAR,Semi-Annual,BR0073,006,TX-C010-0000520,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-457035,Daniel,Chen,Group Life,In Force,2019-01-09,2026-11-30,2866.78,ZAR,Semi-Annual,BR0127,019,TX-C010-0000521,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-667132,Aarav,Martin,Credit Life,Surrendered,2017-08-02,2026-11-30,7338.42,ZAR,Semi-Annual,BR0074,026,TX-C010-0000522,2026-11-17,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-728780,Oliver,Naidoo,Endowment,Active,2010-07-12,2026-11-30,7884.75,ZAR,Semi-Annual,BR0129,036,TX-C010-0000523,2026-10-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-217614,Arjun,Wilson,Universal Life,Active,2024-05-12,2026-11-30,1289.01,ZAR,Monthly,BR0047,034,TX-C010-0000524,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-952237,Daniel,Brown,Whole Life,Paid Up,2010-01-13,2026-11-30,1829.34,ZAR,Monthly,BR0029,008,TX-C010-0000525,2026-10-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-278879,Liam,Brown,Whole Life,Lapsed,2024-05-06,2026-11-30,3417.40,ZAR,Monthly,BR0109,027,TX-C010-0000526,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-908150,Ethan,Clark,Whole Life,In Force,2024-06-05,2026-11-30,1601.82,ZAR,Semi-Annual,BR0038,015,TX-C010-0000527,2026-11-23,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-335168,Grace,Martin,Term Life,Active,2013-02-15,2026-11-30,2428.00,ZAR,Quarterly,BR0150, 021,TX-C010-0000528,2026-10-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-413694,Daniel,Wilson,Whole Life,Active,2024-12-14,2026-11-30,6869.12,ZAR,Monthly,BR0009,018,TX-C010-0000529,2026-11-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-371920,Grace,Patel,Endowment,Paid Up,2024-02-03,2026-11-30,6749.84,ZAR,Semi-Annual,BR0143,006,TX-C010-0000530,2026-10-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-699961,Liam,Adams,Universal Life,Pending,2023-08-19,2026-11-30,730.95,ZAR,Semi-Annual,BR0042,034,TX-C010-0000531,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-247692,Thandi,Patel,Credit Life,Active,2023-11-24,2026-11-30,5720.18,ZAR,Monthly,BR0065,002,TX-C010-0000532,2026-10-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-324247,Mia,Pillay,Term Life,Active,2011-12-01,2026-11-30,8238.55,ZAR,Monthly,BR0004,023,TX-C010-0000533,2026-11-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-531343,Ethan,Brown,Endowment,Active,2010-03-21,2026-11-30,4965.38,ZAR,Monthly,BR0117,010,TX-C010-0000534,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-600943,Oliver,Singh,Whole Life,Active,2021-01-15,2026-11-30,3597.78,ZAR,Annual,BR0119,018,TX-C010-0000535,2026-11-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-868865,Isla,Jones,Universal Life,Active,2010-12-10,2026-11-30,4249.16,ZAR,Quarterly,BR0142,003,TX-C010-0000536,2026-10-18,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-495266,Ethan,Chen,Credit Life,Lapsed,2018-12-05,2026-11-30,6790.82,ZAR,Annual,BR0136,035,TX-C010-0000537,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-506995,Daniel,Singh,Group Life,Paid Up,2025-06-10,2026-11-30,7175.95,ZAR,Quarterly,BR0136,023,TX-C010-0000538,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-125934,Liam,Singh,Group Life,Active,2013-09-24,2026-11-30,6818.29,ZAR,Semi-Annual,BR0110,009,TX-C010-0000539,2026-10-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-497034,Amara,Adams,Group Life,Paid Up,2025-11-25,2026-11-30,6433.86,ZAR,Annual,BR0135,009,TX-C010-0000540,2026-10-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-183041,Priya,Patel,Whole Life,Active,2021-02-06,2026-11-30,541.54,ZAR,Quarterly,BR0030,036,TX-C010-0000541,2026-11-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-811612,Mia,Martin,Universal Life,Active,2016-03-06,2026-11-30,4155.07,ZAR,Semi-Annual,BR0023,037,TX-C010-0000542,2026-11-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-948465,Zara,Naidoo,Universal Life,Surrendered,2013-06-19,2026-11-30,6794.75,ZAR,Quarterly,BR0044,019,TX-C010-0000543,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-544289,Zara,Dlamini,Term Life,Paid Up,2010-02-23,2026-11-30,8365.43,ZAR,Monthly,BR0120,005,TX-C010-0000544,2026-11-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-675619,Thandi,Clark,Whole Life,Lapsed,2013-12-14,2026-11-30,6969.47,ZAR,Annual,BR0120,008,TX-C010-0000545,2026-11-17,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-833818,Ethan,Singh,Term Life,Active,2022-06-12,2026-11-30,4073.33,ZAR,Annual,BR0023,005,TX-C010-0000546,2026-10-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-910327,Mia,Adams,Group Life,Lapsed,2019-01-12,2026-11-30,6793.81,ZAR,Annual,BR0054,023,TX-C010-0000547,2026-10-06,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-480713,Liam,Singh,Endowment,Paid Up,2014-05-27,2026-11-30,8075.40,ZAR,Quarterly,BR0109,041,TX-C010-0000548,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-566800,Aisha,Chen,Credit Life,Active,2022-12-13,2026-11-30,2285.47,ZAR,Quarterly,BR0003,044,TX-C010-0000549,2026-10-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-130205,Oliver,Martin,Group Life,Active,2023-05-20,2026-11-30,7053.09,ZAR,Monthly,BR0018,005,TX-C010-0000550,2026-10-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-137497,Noah,Taylor,Group Life,In Force,2020-10-30,2026-11-30,"1,384.07",ZAR,Semi-Annual,BR0129,030,TX-C010-0000551,2026-10-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-987473,Grace,Mokoena,Universal Life,Active,2021-06-09,2026-11-30,7944.31,ZAR,Annual,BR0131,001,TX-C010-0000552,2026-10-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-549000,Oliver,Mokoena,Group Life,Active,2013-04-07,2026-11-30,7516.85,ZAR,Annual,BR0072,003,TX-C010-0000553,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-310226,Zara,Smith,Group Life,Active,2018-08-30,2026-11-30,5010.71,ZAR,Semi-Annual,BR0078,002,TX-C010-0000554,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-926394,Noah,Khan,Endowment,Active,2024-01-01,2026-11-30,7588.90,ZAR,Annual,BR0110,020,TX-C010-0000555,2026-10-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-915684,Ethan,Brown,Term Life,Active,2014-02-14,2026-11-30,1397.01,ZAR,Quarterly,BR0042,018,TX-C010-0000556,2026-11-05,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-845448,Noah,Brown,Endowment,Active,2012-09-04,2026-11-30,693.78,ZAR,Annual,BR0111,010,TX-C010-0000557,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-520722,Lucas,Taylor,Group Life,Paid Up,2018-05-20,2026-11-30,7406.34,ZAR,Annual,BR0076, 040,TX-C010-0000558,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-316233,Zara,Pillay,Group Life,Active,2023-03-29,2026-11-30,640.24,ZAR,Monthly,BR0008,044,TX-C010-0000559,2026-10-30,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-662717,Liam,Brown,Group Life,Active,2025-11-22,2026-11-30,8372.03,ZAR,Monthly,BR0053,043,TX-C010-0000560,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-892928,Lucas,Khan,Credit Life,Active,2012-04-09,2026-11-30,278.78,ZAR,Annual,BR0059,026,TX-C010-0000561,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-473240,Mia,Smith,Term Life,Lapsed,2023-12-16,2026-11-30,7924.30,ZAR,Quarterly,BR0134,039,TX-C010-0000562,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-566951,Thandi,Patel,Endowment,Active,2010-04-19,2026-11-30,8480.37,ZAR,Monthly,BR0024,018,TX-C010-0000563,2026-10-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-820705,Noah,Taylor,Credit Life,Lapsed,2025-03-02,2026-11-30,3631.77,ZAR,Quarterly,BR0106,007,TX-C010-0000564,2026-10-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-875542,Noah,Brown,Term Life,Surrendered,2017-03-18,2026-11-30,1031.63,ZAR,Semi-Annual,BR0007,030,TX-C010-0000565,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-355092,Oliver,Taylor,Term Life,Pending,2011-04-09,2026-11-30,4301.41,ZAR,Quarterly,BR0072,012,TX-C010-0000566,2026-10-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-531071,Oliver,Chen,Credit Life,In Force,2014-04-09,2026-11-30,2607.49,ZAR,Monthly,BR0150,024,TX-C010-0000567,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-982729,Aisha,Jones,Credit Life,Active,2012-06-20,2026-11-30,1075.80,ZAR,Quarterly,BR0144,020,TX-C010-0000568,2026-10-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-559069,Lucas,Wilson,Credit Life,Active,2011-10-15,2026-11-30,7798.95,ZAR,Annual,BR0014,027,TX-C010-0000569,2026-11-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-227114,Arjun,Singh,Whole Life,Pending,2012-05-14,2026-11-30,4914.01,ZAR,Semi-Annual,BR0035,031,TX-C010-0000570,2026-10-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-470490,Noah,Mokoena,Endowment,In Force,2016-08-30,2026-11-30,5924.60,ZAR,Quarterly,BR0082,024,TX-C010-0000571,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-375612,Noah,Mokoena,Universal Life,Active,2019-06-14,2026-11-30,1601.58,ZAR,Semi-Annual,BR0146,043,TX-C010-0000572,2026-10-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-240858,Mia,Brown,Whole Life,Surrendered,2012-09-03,2026-11-30,725.88,ZAR,Semi-Annual,BR0037,039,TX-C010-0000573,2026-11-23,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-422517,Aisha,Martin,Whole Life,Lapsed,2015-08-03,2026-11-30,6549.11,ZAR,Monthly,BR0058,026,TX-C010-0000574,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-424485,Zara,Patel,Group Life,Active,31/13/2024,2026-11-30,3447.13,ZAR,Annual,BR0100,016,TX-C010-0000575,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-614481,Grace,Brown,Whole Life,Active,2020-06-28,2026-11-30,1432.78,ZAR,Monthly,BR0140,044,TX-C010-0000576,2026-10-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-848403,Ethan,Clark,Endowment,Active,2016-01-11,2026-11-30,1613.52,ZAR,Quarterly,BR0095,012,TX-C010-0000577,2026-10-15,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-310081,Priya,Patel,Term Life,Active,2014-08-22,2026-11-30,3061.45,ZAR,Semi-Annual,BR0012,014,TX-C010-0000578,2026-11-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-266713,Amara,Wilson,Whole Life,Active,2011-08-30,2026-11-30,5115.71,ZAR,Semi-Annual,BR0139,004,TX-C010-0000579,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-213283,Isla,Taylor,Whole Life,Pending,2021-03-31,2026-11-30,2502.09,ZAR,Monthly,BR0021,040,TX-C010-0000580,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-346598,Oliver,Brown,Endowment,Active,2025-01-04,2026-11-30,5651.44,ZAR,Quarterly,BR0146,018,TX-C010-0000581,2026-10-22,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-543097,Priya,Pillay,Universal Life,Active,2021-10-21,2026-11-30,4761.30,ZAR,Semi-Annual,BR0088,032,TX-C010-0000582,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-530060,Grace,Clark,Term Life,Active,2021-08-02,2026-11-30,3042.88,ZAR,Quarterly,BR0033, 018,TX-C010-0000583,2026-11-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-802421,Isla,Patel,Credit Life,Surrendered,2023-11-23,2026-11-30,2290.12,ZAR,Semi-Annual,BR0075,029,TX-C010-0000584,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-883749,Ethan,Pillay,Endowment,Paid Up,2021-11-30,2026-11-30,8197.16,ZAR,Annual,BR0134,038,TX-C010-0000585,2026-10-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-127859,Thandi,Patel,Endowment,Pending,2016-03-24,2026-11-30,7793.19,ZAR,Annual,BR0016,005,TX-C010-0000586,2026-10-30,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-635475,Arjun,Singh,Endowment,Active,2016-07-17,2026-11-30,2295.18,ZAR,Monthly,BR0004,028,TX-C010-0000587,2026-10-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-484443,Aarav,Clark,Group Life,Active,2025-04-05,2026-11-30,1424.75,ZAR,Monthly,BR0104,025,TX-C010-0000588,2026-10-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-240543,Liam,Smith,Credit Life,Active,2024-04-11,2026-11-30,7201.35,ZAR,Monthly,BR0032, 024,TX-C010-0000589,2026-10-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-658375,Zara,Clark,Group Life,Active,2012-12-04,2026-11-30,808.26,ZAR,Annual,BR0074,023,TX-C010-0000590,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-326955,Grace,Mokoena,Term Life,Paid Up,2012-01-18,2026-11-30,5332.99,ZAR,Semi-Annual,BR0032,013,TX-C010-0000591,2026-10-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-578770,Lucas,,Whole Life,Paid Up,2019-08-07,2026-11-30,5666.75,ZAR,Monthly,BR0096,024,TX-C010-0000592,2026-11-15,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-779142,Aisha,Smith,Term Life,Active,2019-04-21,2026-11-30,1633.47,ZAR,Semi-Annual,BR0058,022,TX-C010-0000593,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-378261,Noah,Singh,Universal Life,Surrendered,2024-10-22,2026-11-30,7172.78,ZAR,Annual,BR0080,006,TX-C010-0000594,2026-11-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-139600,Priya,Clark,Credit Life,Active,2025-01-17,2026-11-30,3486.65,ZAR,Semi-Annual,BR0044,004,TX-C010-0000595,2026-11-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-933704,Arjun,Adams,Term Life,Actve,2016-01-31,2026-11-30,3130.91,ZAR,Monthly,BR0004,002,TX-C010-0000596,2026-11-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-546600,Priya,Brown,Credit Life,Pending,2025-06-06,2026-11-30,556.52,ZAR,Monthly,BR0073,013,TX-C010-0000597,2026-10-05,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-219583,Noah,Mokoena,Credit Life,Lapsed,2023-09-15,2026-11-30,4677.80,ZAR,Semi-Annual,BR0093,012,TX-C010-0000598,2026-11-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-342572,Lucas,Taylor,Universal Life,In Force,2017-11-04,2026-11-30,1464.25,ZAR,Quarterly,BR0004,009,TX-C010-0000599,2026-11-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-471343,Amara,Wilson,Group Life,Active,2021-03-08,2026-11-30,7715.03,ZAR,Annual,BR0039,004,TX-C010-0000600,2026-10-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-822809,Amara,Adams,Group Life,Paid Up,2010-11-12,2026-11-30,968.81,ZAR,Annual,BR0147,017,TX-C010-0000601,2026-11-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-637728,Aarav,Smith,Universal Life,Pending,2022-08-24,2026-11-30,6253.09,ZAR,Semi-Annual,BR0001,011,TX-C010-0000602,2026-11-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-193790,Aisha,Clark,Endowment,Active,2024-02-22,2026-11-30,691.42,ZAR,Annual,BR0149,030,TX-C010-0000603,2026-11-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-236048,Noah,Singh,Universal Life,Lapsed,2014-05-02,2026-11-30,2090.29,ZAR,Annual,BR0026,029,TX-C010-0000604,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-748819,Thandi,Khan,Whole Life,Paid Up,2024-12-14,2026-11-30,297.89,ZAR,Annual,BR0011,011,TX-C010-0000605,2026-11-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-379542,Mia,Smith,Whole Life,Active,2020-06-29,2026-11-30,5178.02,ZAR,Quarterly,BR0122,026,TX-C010-0000606,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-446296,Aisha,Mokoena,Whole Life,Active,2023-11-26,2026-11-30,6152.61,ZAR,Monthly,BR0048,023,TX-C010-0000607,2026-10-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-447830,Priya,Taylor,Group Life,Active,2011-12-13,2026-11-30,7522.62,ZAR,Monthly,BR0124,013,TX-C010-0000608,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-979714,Ethan,Adams,Whole Life,Active,2011-12-10,2026-11-30,7084.72,ZAR,Annual,BR0052,012,TX-C010-0000609,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-429697,Aisha,Martin,Credit Life,Active,2019-11-14,2026-11-30,2988.82,ZAR,Semi-Annual,BR0125,010,TX-C010-0000610,2026-10-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-420877,Amara,Khan,Term Life,Active,2020-06-19,2026-11-30,4473.40,ZAR,Semi-Annual,BR0143,023,TX-C010-0000611,2026-10-15,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-444864,Daniel,Martin,Credit Life,Pending,2020-07-01,2026-11-30,4489.48,ZAR,Annual,BR0003,028,TX-C010-0000612,2026-10-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-181967,Mia,Taylor,Endowment,Surrendered,2024-05-12,2026-11-30,4955.52,ZAR,Annual,BR0102,035,TX-C010-0000613,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-911375,Grace,Adams,Endowment,Pending,2016-07-29,2026-11-30,5521.38,ZAR,Annual,BR0063,003,TX-C010-0000614,2026-11-24,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-547481,Thandi,Taylor,Whole Life,Paid Up,2013-12-10,2026-11-30,3245.24,ZAR,Monthly,BR0057,031,TX-C010-0000615,2026-10-15,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-777072,Noah,Jones,Whole Life,Active,2017-12-14,2026-11-30,5271.70,ZAR,Monthly,BR0116,015,TX-C010-0000616,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-403559,Arjun,Dlamini,Endowment,Pending,2024-08-16,2026-11-30,2193.64,ZAR,Annual,BR0107,043,TX-C010-0000617,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-595758,Aarav,Mokoena,Endowment,Active,2024-07-11,2026-11-30,911.35,ZAR,Annual,BR0033, 019,TX-C010-0000618,2026-11-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-807224,Aarav,Khan,Term Life,Active,2017-10-05,2026-11-30,1837.40,ZAR,Monthly,BR0102,042,TX-C010-0000619,2026-11-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-654933,Arjun,Smith,Credit Life,Active,2024-05-15,2026-11-30,6457.88,ZAR,Quarterly,BR0146,038,TX-C010-0000620,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-476220,Oliver,Singh,Credit Life,Active,2011-07-25,2026-11-30,490.56,ZAR,Quarterly,BR0123,024,TX-C010-0000621,2026-10-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-231581,Zara,Brown,Credit Life,Active,2022-09-06,2026-11-30,4375.11,ZAR,Quarterly,BR0133,042,TX-C010-0000622,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-480716,Daniel,Smith,Endowment,Active,2023-08-29,2026-11-30,4003.83,ZAR,Quarterly,BR0119,015,TX-C010-0000623,2026-11-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-573942,Grace,Naidoo,Endowment,Active,2015-09-13,2026-11-30,5154.27,ZAR,Semi-Annual,BR0123,026,TX-C010-0000624,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-134907,Ethan,Taylor,Endowment,Active,2010-08-24,2026-11-30,7713.93,ZAR,Monthly,BR0039,010,TX-C010-0000625,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-743616,Liam,Chen,Universal Life,Active,2018-10-25,2026-11-30,5908.43,ZAR,Annual,BR0052,045,TX-C010-0000626,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-333922,Aisha,Martin,Whole Life,In Force,2023-05-11,2026-11-30,6701.70,ZAR,Monthly,BR0009,042,TX-C010-0000627,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-400912,Grace,Chen,Endowment,In Force,2011-04-18,2026-11-30,7407.43,ZAR,Annual,BR0025,039,TX-C010-0000628,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-434969,Aarav,Taylor,Group Life,Paid Up,2015-12-18,2026-11-30,4801.68,ZAR,Monthly,BR0077,025,TX-C010-0000629,2026-10-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-388501,Lucas,Singh,Credit Life,Lapsed,2013-03-11,2026-11-30,2109.48,ZAR,Annual,BR0063,032,TX-C010-0000630,2026-11-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-247469,Grace,Patel,Credit Life,Pending,2024-02-23,2026-11-30,1297.19,ZAR,Quarterly,BR0025,021,TX-C010-0000631,2026-11-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-721313,Arjun,Wilson,Endowment,Lapsed,2012-05-16,2026-11-30,4007.75,ZAR,Annual,BR0035,033,TX-C010-0000632,2026-11-23,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-576865,Oliver,Naidoo,Whole Life,Actve,2013-10-23,2026-11-30,8157.35,ZAR,Annual,BR0044,021,TX-C010-0000633,2026-11-10,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-773873,Daniel,Naidoo,Endowment,Active,2017-05-17,2026-11-30,5791.18,ZAR,Monthly,BR0050,002,TX-C010-0000634,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-124007,Lucas,Patel,Term Life,Active,2020-11-02,2026-11-30,4665.32,ZAR,Monthly,BR0111,001,TX-C010-0000635,2026-11-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-497525,Lucas,Smith,Universal Life,Active,2013-09-07,2026-11-30,1040.85,ZAR,Quarterly,BR0055,031,TX-C010-0000636,2026-11-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-166592,Isla,Taylor,Endowment,In Force,2025-09-29,2026-11-30,4983.16,ZAR,Annual,BR0014,007,TX-C010-0000637,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-172495,Lucas,Wilson,Term Life,In Force,2019-07-30,2026-11-30,3535.11,ZAR,Annual,BR0140,023,TX-C010-0000638,2026-10-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-327129,Ethan,Jones,Universal Life,Surrendered,2010-07-11,2026-11-30,891.56,ZAR,Quarterly,BR0054,006,TX-C010-0000639,2026-10-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-624052,Daniel,Naidoo,Group Life,In Force,2017-01-17,2026-11-30,3411.51,ZAR,Monthly,BR0125,012,TX-C010-0000640,2026-10-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-572740,Isla,Pillay,Universal Life,Active,2010-01-20,2026-11-30,5913.96,ZAR,Quarterly,BR0081,041,TX-C010-0000641,2026-11-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-981163,Noah,Chen,Term Life,Active,2017-02-20,2026-11-30,1204.94,ZAR,Annual,BR0048,010,TX-C010-0000642,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-361931,Priya,Pillay,Endowment,Active,2020-04-05,2026-11-30,2116.61,ZAR,Quarterly,BR0087,003,TX-C010-0000643,2026-10-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-261677,Priya,Khan,Whole Life,Active,2023-05-13,2026-11-30,1240.40,ZAR,Quarterly,BR0110,043,TX-C010-0000644,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-471880,Arjun,Martin,Group Life,Active,2025-07-26,2026-11-30,5631.99,ZAR,Annual,BR0141,016,TX-C010-0000645,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-449734,Zara,Clark,Universal Life,Actve,2010-03-12,2026-11-30,4728.08,ZAR,Monthly,BR0045,034,TX-C010-0000646,2026-11-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-360733,Priya,Taylor,Term Life,Paid Up,2020-02-15,2026-11-30,8467.41,ZAR,Quarterly,BR0116,030,TX-C010-0000647,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-207269,Liam,Dlamini,Term Life,In Force,2013-03-05,2026-11-30,3402.04,ZAR,Quarterly,BR0123,009,TX-C010-0000648,2026-10-28,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-624091,Amara,Clark,Universal Life,Surrendered,2010-03-15,2026-11-30,7979.18,ZAR,Semi-Annual,BR0076,025,TX-C010-0000649,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-382714,Ethan,Singh,Credit Life,Active,2018-01-29,2026-11-30,1636.91,ZAR,Monthly,BR0081,010,TX-C010-0000650,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-857738,Priya,Chen,Universal Life,Active,2018-02-22,2026-11-30,6279.92,ZAR,Annual,BR0083,038,TX-C010-0000651,2026-11-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-750374,Lucas,Smith,Credit Life,Active,2020-11-11,2026-11-30,4963.49,ZAR,Annual,BR0096,036,TX-C010-0000652,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-725592,Liam,Pillay,Universal Life,Surrendered,2025-09-22,2026-11-30,7748.33,ZAR,Semi-Annual,BR0096,038,TX-C010-0000653,2026-10-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-310955,Lucas,Smith,Term Life,Active,2010-01-22,2026-11-30,1863.63,ZAR,Semi-Annual,BR0033,012,TX-C010-0000654,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-979709,Daniel,Clark,Whole Life,Active,2015-01-26,2026-11-30,2985.21,ZAR,Annual,BR0024,023,TX-C010-0000655,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-686911,Zara,Naidoo,Term Life,Active,2022-09-14,2026-11-30,3140.44,ZAR,Annual,BR0018,035,TX-C010-0000656,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-114727,Zara,Taylor,Term Life,Active,2025-07-13,2026-11-30,2647.13,ZAR,Semi-Annual,BR0026,023,TX-C010-0000657,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-873767,Liam,Taylor,Credit Life,Active,2024-12-03,2026-11-30,1207.92,ZAR,Quarterly,BR0090,020,TX-C010-0000658,2026-11-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-686913,Zara,Clark,Group Life,Paid Up,2023-02-06,2026-11-30,2373.82,ZAR,Annual,BR0100,031,TX-C010-0000659,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-921420,Amara,Martin,Group Life,Active,2014-09-14,2026-11-30,3181.63,ZAR,Monthly,BR0026,021,TX-C010-0000660,2026-11-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-464717,Priya,Jones,Endowment,Surrendered,2013-05-30,2026-11-30,3985.94,ZAR,Monthly,BR0118,013,TX-C010-0000661,2026-10-30,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-144300,Priya,Khan,Endowment,Lapsed,2011-11-12,2026-11-30,7652.16,ZAR,Annual,BR0087,005,TX-C010-0000662,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-451796,Zara,Wilson,Endowment,Active,2016-10-13,2026-11-30,4776.29,ZAR,Quarterly,BR0076,045,TX-C010-0000663,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-626273,Daniel,Wilson,Whole Life,Active,2015-11-17,2026-11-30,1198.40,ZAR,Annual,BR0117,040,TX-C010-0000664,2026-10-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-670124,Lucas,Khan,Whole Life,Active,2013-09-03,2026-11-30,297.26,ZAR,Monthly,BR0131,012,TX-C010-0000665,2026-10-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-685174,Amara,Khan,Group Life,Pending,2016-02-14,2026-11-30,310.95,ZAR,Annual,BR0121,026,TX-C010-0000666,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-724398,Aarav,Pillay,Whole Life,Active,2017-04-13,2026-11-30,7132.64,ZAR,Monthly,BR0143,019,TX-C010-0000667,2026-11-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-139741,Mia,Brown,Universal Life,Active,2016-10-09,2026-11-30,2213.39,ZAR,Monthly,BR0033,010,TX-C010-0000668,2026-10-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-735810,Aisha,Brown,Universal Life,Lapsed,2010-03-07,2026-11-30,3697.52,ZAR,Monthly,BR0058,033,TX-C010-0000669,2026-10-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-167927,Ethan,Chen,Whole Life,Active,2014-05-06,2026-11-30,6019.56,ZAR,Semi-Annual,BR0094,018,TX-C010-0000670,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-316362,Ethan,Patel,Term Life,In Force,2015-01-26,2026-11-30,4849.22,ZAR,Monthly,BR0023,022,TX-C010-0000671,2026-11-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-428330,Noah,Wilson,Universal Life,Pending,2015-04-09,2026-11-30,1522.99,ZAR,Annual,BR0062,044,TX-C010-0000672,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-838177,Arjun,Pillay,Universal Life,Active,2015-11-05,2026-11-30,7647.61,ZAR,Monthly,BR0146,009,TX-C010-0000673,2026-11-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-950017,Amara,Taylor,Whole Life,Active,2020-01-24,2026-11-30,5930.98,ZAR,Semi-Annual,BR0070,018,TX-C010-0000674,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-966114,Oliver,Taylor,Universal Life,Active,2016-06-19,2026-11-30,4249.86,ZAR,Semi-Annual,BR0081,011,TX-C010-0000675,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-295174,Liam,Singh,Credit Life,Surrendered,2015-05-11,2026-11-30,3878.00,ZAR,Annual,BR0131,028,TX-C010-0000676,2026-11-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-310693,Lucas,Jones,Whole Life,Active,2016-07-09,2026-11-30,4349.12,ZAR,Monthly,BR0043,039,TX-C010-0000677,2026-11-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-948315,Aisha,Singh,Group Life,Surrendered,2021-04-01,2026-11-30,300.61,ZAR,Annual,BR0116,022,TX-C010-0000678,2026-10-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-868399,Aisha,Taylor,Endowment,Active,2020-01-02,2026-11-30,5438.93,ZAR,Semi-Annual,BR0069,028,TX-C010-0000679,2026-11-10,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-451954,Oliver,Chen,Credit Life,Active,2014-05-05,2026-11-30,1237.46,ZAR,Quarterly,BR0124,021,TX-C010-0000680,2026-11-25,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-651906,Aisha,Clark,Credit Life,Active,2024-10-13,2026-11-30,6639.93,ZAR,Quarterly,BR0008,038,TX-C010-0000681,2026-11-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-994542,Amara,Taylor,Universal Life,In Force,2014-09-12,2026-11-30,2235.42,ZAR,Semi-Annual,BR0101,045,TX-C010-0000682,2026-11-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-727800,Aarav,Brown,Group Life,Active,2023-08-16,2026-11-30,5320.79,ZAR,Quarterly,BR0086,019,TX-C010-0000683,2026-11-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-185936,Isla,Khan,Credit Life,Actve,2024-12-21,2026-11-30,"ZAR 1,952.06",ZAR,Monthly,BR0084,003,TX-C010-0000684,2026-10-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-262171,Mia,Khan,Term Life,Active,2020-05-17,2026-11-30,1215.04,ZAR,Monthly,BR0025,004,TX-C010-0000685,2026-11-16,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-699012,Arjun,Dlamini,Term Life,Active,17/03/2024,2026-11-30,6145.23,ZAR,Annual,BR0007, 006,TX-C010-0000686,2026-10-13,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-406699,Liam,Jones,Universal Life,Active,2022-07-20,2026-11-30,3597.90,ZAR,Semi-Annual,BR0026,035,TX-C010-0000687,2026-11-01,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-885022,Ethan,Singh,Universal Life,Lapsed,2012-05-14,2026-11-30,6480.32,ZAR,Annual,BR0017,042,TX-C010-0000688,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-580716,Grace,Wilson,Universal Life,In Force,2015-10-07,2026-11-30,5514.36,ZAR,Quarterly,BR0133,016,TX-C010-0000689,2026-11-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-873878,Ethan,Brown,Universal Life,Active,2022-02-15,2026-11-30,4720.39,ZAR,Semi-Annual,BR0102,041,TX-C010-0000690,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-461766,Thandi,Clark,Credit Life,Active,2019-10-11,2026-11-30,2785.12,ZAR,Quarterly,BR0139,008,TX-C010-0000691,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-368404,Grace,Pillay,Universal Life,Active,2023-07-26,2026-11-30,2741.21,ZAR,Semi-Annual,BR0143,033,TX-C010-0000692,2026-10-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-938323,Aarav,Wilson,Credit Life,Paid Up,2023-05-05,2026-11-30,7703.90,ZAR,Monthly,BR0139,021,TX-C010-0000693,2026-11-11,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-558994,Amara,Singh,Term Life,In Force,2022-08-18,2026-11-30,340.36,ZAR,Semi-Annual,BR0116,026,TX-C010-0000694,2026-10-01,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-225265 ,Mia,Pillay,Whole Life,Surrendered,2021-04-11,2026-11-30,3947.20,ZAR,Monthly,BR0093,022,TX-C010-0000695,2026-10-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-762083,Grace,Clark,Universal Life,Paid Up,11/12/2016,2026-11-30,2621.43,ZAR,Annual,BR0131,034,TX-C010-0000696,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-325873,Arjun,Wilson,Whole Life,Active,2014-11-01,2026-11-30,396.69,ZAR,Semi-Annual,BR0145,020,TX-C010-0000697,2026-11-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-964680,Zara,Smith,Credit Life,Active,31/13/2024,2026-11-30,1135.38,ZAR,Quarterly,BR0116,034,TX-C010-0000698,2026-10-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-660432,Thandi,Mokoena,Endowment,Active,2016-08-16,2026-11-30,1734.11,ZAR,Monthly,BR0055,038,TX-C010-0000699,2026-10-13,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-103204,Isla,Patel,Endowment,Active,2016-11-17,2026-11-30,5183.05,ZAR,Quarterly,BR0090,001,TX-C010-0000700,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-142675,Arjun,Clark,Group Life,Active,2025-03-28,2026-11-30,8318.92,ZAR,Annual,BR0130,020,TX-C010-0000701,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-647856,Lucas,Khan,Credit Life,Active,2024-01-14,2026-11-30,4743.80,ZAR,Semi-Annual,BR0059,034,TX-C010-0000702,2026-11-19,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-440571,Liam,Taylor,Term Life,Active,2022-04-03,2026-11-30,8072.73,ZAR,Annual,BR0048,005,TX-C010-0000703,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-442546,Arjun,Mokoena,Term Life,Paid Up,2013-07-20,2026-11-30,7941.76,ZAR,Monthly,BR0114,037,TX-C010-0000704,2026-10-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-520017,Noah,Pillay,Universal Life,Pending,2021-12-01,2026-11-30,8091.86,ZAR,Monthly,BR0018,006,TX-C010-0000705,2026-11-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-957467,Mia,Singh,Credit Life,Lapsed,2023-11-15,2026-11-30,5088.76,ZAR,Quarterly,BR0134,018,TX-C010-0000706,2026-11-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-276868,Liam,Clark,Endowment,Lapsed,2023-09-02,2026-11-30,482.39,ZAR,Semi-Annual,BR0125,034,TX-C010-0000707,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-368328,Mia,Naidoo,Whole Life,Pending,2013-02-25,2026-11-30,6499.68,ZAR,Monthly,BR0126,005,TX-C010-0000708,2026-10-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-743704,Arjun,Martin,Credit Life,Surrendered,2010-03-31,2026-11-30,7496.97,ZAR,Monthly,BR0024,012,TX-C010-0000709,2026-10-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-342217,Aarav,Singh,Universal Life,Active,2012-08-06,2026-11-30,8337.13,ZAR,Annual,BR0041,004,TX-C010-0000710,2026-11-25,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-527817,Liam,Adams,Endowment,Active,2015-07-15,2026-11-30,3597.71,ZAR,Quarterly,BR0070,019,TX-C010-0000711,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-315308,Zara,Clark,Term Life,Active,2011-11-25,2026-11-30,4966.66,ZAR,Annual,BR0048,014,TX-C010-0000712,2026-11-05,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-257371,Zara,Dlamini,Universal Life,Active,2018-01-21,2026-11-30,4871.67,ZAR,Semi-Annual,BR0035,032,TX-C010-0000713,2026-11-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-694137,Oliver,Pillay,Term Life,Paid Up,2012-06-06,2026-11-30,5000.71,ZAR,Monthly,BR0145,020,TX-C010-0000714,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-745347,Zara,Singh,Endowment,Lapsed,2013-10-05,2026-11-30,1891.28,ZAR,Quarterly,BR0014,014,TX-C010-0000715,2026-10-09,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-803062,Isla,Naidoo,Term Life,Lapsed,2019-07-23,2026-11-30,2792.92,ZAR,Quarterly,BR0072,030,TX-C010-0000716,2026-11-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-312478,Aarav,Patel,Credit Life,Active,2010-02-26,2026-11-30,4151.09,ZAR,Quarterly,BR0133,039,TX-C010-0000717,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-850323,Ethan,Dlamini,Group Life,Active,2016-11-02,2026-11-30,7411.22,ZAR,Quarterly,BR0149,038,TX-C010-0000718,2026-10-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-698910,Liam,Pillay,Whole Life,Lapsed,2013-03-09,2026-11-30,2474.32,ZAR,Quarterly,BR0029,020,TX-C010-0000719,2026-10-31,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-958179,Aisha,Smith,Endowment,Pending,2011-09-13,2026-11-30,8269.98,ZAR,Monthly,BR0137, 022,TX-C010-0000720,2026-10-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-941692,Thandi,Brown,Term Life,Paid Up,2013-10-01,2026-11-30,"ZAR 3,737.32",ZAR,Quarterly,BR0022,013,TX-C010-0000721,2026-11-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-147816,Ethan,Naidoo,Universal Life,Active,2010-06-14,2026-11-30,5415.00,ZAR,Monthly,BR0141,016,TX-C010-0000722,2026-11-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-361277,Mia,Clark,Group Life,Active,2015-03-11,2026-11-30,6574.98,ZAR,Annual,BR0006,008,TX-C010-0000723,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-324778,Zara,Wilson,Term Life,Lapsed,2013-03-25,2026-11-30,1936.04,ZAR,Semi-Annual,BR0077,025,TX-C010-0000724,2026-11-02,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-449010,Aisha,Singh,Whole Life,Active,2012-05-23,2026-11-30,1913.26,ZAR,Annual,BR0048,011,TX-C010-0000725,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-735475,Amara,Wilson,Endowment,Active,2014-08-19,2026-11-30,1849.82,ZAR,Semi-Annual,BR0058,003,TX-C010-0000726,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-801335,Grace,Taylor,Whole Life,Active,2023-04-07,2026-11-30,2579.80,ZAR,Quarterly,BR0134,028,TX-C010-0000727,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-505282,Zara,Wilson,Universal Life,Pending,2018-01-07,2026-11-30,6251.33,ZAR,Annual,BR0073,041,TX-C010-0000728,2026-11-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-811823,Thandi,Pillay,Endowment,Active,2022-01-26,2026-11-30,583.50,ZAR,Annual,BR0144,019,TX-C010-0000729,2026-11-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-730241,Arjun,Singh,Credit Life,Active,2024-10-23,2026-11-30,6373.44,ZAR,Quarterly,BR0101,039,TX-C010-0000730,2026-10-01,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-512956,Grace,Clark,Endowment,Active,2014-11-11,2026-11-30,839.41,ZAR,Monthly,BR0077,033,TX-C010-0000731,2026-10-26,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-921158,Ethan,Adams,Universal Life,Active,2010-09-13,2026-11-30,800.05,ZAR,Monthly,BR0012,040,TX-C010-0000732,2026-11-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-473331,Grace,Adams,Universal Life,In Force,2018-11-10,2026-11-30,6763.13,ZAR,Annual,BR0095,042,TX-C010-0000733,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-677838,Lucas,Chen,Endowment,Active,2015-08-28,2026-11-30,3321.15,ZAR,Monthly,BR0028,040,TX-C010-0000734,2026-10-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-722692,Zara,Chen,Group Life,Pending,2013-03-11,2026-11-30,3445.06,ZAR,Semi-Annual,BR0050,023,TX-C010-0000735,2026-11-01,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-239506,Priya,Dlamini,Credit Life,Paid Up,2014-11-08,2026-11-30,6633.02,ZAR,Annual,BR0020,043,TX-C010-0000736,2026-10-28,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-443759,Grace,Patel,Whole Life,Lapsed,2019-03-09,2026-11-30,2645.30,ZAR,Semi-Annual,BR0115,038,TX-C010-0000737,2026-10-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-213829,Liam,Brown,Universal Life,Paid Up,2011-03-27,2026-11-30,3630.68,ZAR,Quarterly,BR0024,013,TX-C010-0000738,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-849733,Amara,Naidoo,Whole Life,Active,2020-11-22,2026-11-30,5902.26,ZAR,Monthly,BR0030,025,TX-C010-0000739,2026-11-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-491284,Aisha,Mokoena,Universal Life,Active,2023-06-03,2026-11-30,704.84,ZAR,Quarterly,BR0137,010,TX-C010-0000740,2026-10-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-323149,Oliver,Mokoena,Whole Life,Pending,2014-11-15,2026-11-30,1394.12,ZAR,Semi-Annual,BR0121,022,TX-C010-0000741,2026-11-16,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-499322,Grace,Chen,Endowment,Active,2014-04-21,2026-11-30,7513.80,ZAR,Annual,BR0048,010,TX-C010-0000742,2026-11-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-745550,Grace,Patel,Endowment,Active,2018-09-21,2026-11-30,6641.36,ZAR,Semi-Annual,BR0021,017,TX-C010-0000743,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-471586,Aarav,Chen,Term Life,Active,2011-05-30,2026-11-30,7950.73,ZAR,Quarterly,BR0094,033,TX-C010-0000744,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-822130,Grace,Patel,Term Life,Active,2017-01-07,2026-11-30,4555.86,ZAR,Semi-Annual,BR0121,030,TX-C010-0000745,2026-11-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-604640,Mia,Chen,Credit Life,Active,2013-05-17,2026-11-30,612.65,ZAR,Quarterly,BR0117,004,TX-C010-0000746,2026-10-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-695018,Lucas,Mokoena,Group Life,Pending,2024-07-28,2026-11-30,3052.31,ZAR,Annual,BR0036,040,TX-C010-0000747,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-518172,Ethan,Chen,Whole Life,Active,2018-01-17,2026-11-30,1168.46,ZAR,Annual,BR0037,011,TX-C010-0000748,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-563153,Liam,Taylor,Whole Life,Paid Up,2011-11-29,2026-11-30,1600.52,ZAR,Semi-Annual,BR0086,007,TX-C010-0000749,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-477458,Daniel,Adams,Universal Life,Active,2016-03-29,2026-11-30,"ZAR 3,228.76",ZAR,Semi-Annual,BR0064,027,TX-C010-0000750,2026-10-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-208639,Daniel,Wilson,Term Life,Active,2015-12-03,2026-11-30,3238.40,ZAR,Annual,BR0045,041,TX-C010-0000751,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-438730,Lucas,Dlamini,Group Life,Lapsed,2012-08-11,2026-11-30,4566.44,ZAR,Semi-Annual,BR0018,014,TX-C010-0000752,2026-11-20,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-856983,Daniel,Smith,Credit Life,Lapsed,2018-08-15,2026-11-30,4074.20,ZAR,Monthly,BR0044,008,TX-C010-0000753,2026-11-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-360513,Priya,Chen,Term Life,Active,2014-06-20,2026-11-30,8442.92,ZAR,Annual,BR0106,003,TX-C010-0000754,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-375142,Grace,Patel,Group Life,Active,2018-05-13,2026-11-30,7958.91,ZAR,Quarterly,BR0139,011,TX-C010-0000755,2026-11-11,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-274867,Aarav,Smith,Endowment,Active,2021-06-25,2026-11-30,7137.84,ZAR,Monthly,BR0035,045,TX-C010-0000756,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-702906,Aarav,Jones,Group Life,Active,2014-09-20,2026-11-30,"ZAR 4,075.90",ZAR,Annual,BR0025,022,TX-C010-0000757,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-627310,Grace,Pillay,Credit Life,Pending,2020-08-22,2026-11-30,3049.54,ZAR,Monthly,BR0014,026,TX-C010-0000758,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-133671,Aisha,Chen,Endowment,Active,2016-03-19,2026-11-30,3972.91,ZAR,Monthly,BR0011,031,TX-C010-0000759,2026-11-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-982474,Zara,Adams,Term Life,Lapsed,10/01/2013,2026-11-30,3121.38,ZAR,Annual,BR0073,016,TX-C010-0000760,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-327228,Thandi,Singh,Credit Life,Pending,2020-10-13,2026-11-30,4278.25,ZAR,Annual,BR0079,003,TX-C010-0000761,2026-10-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-373038,Thandi,Taylor,Term Life,Lapsed,2014-12-01,2026-11-30,7335.13,ZAR,Semi-Annual,BR0110,040,TX-C010-0000762,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-988269,Zara,Dlamini,Universal Life,Active,2010-04-15,2026-11-30,936.30,ZAR,Quarterly,BR0094,004,TX-C010-0000763,2026-10-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-217901,Lucas,Chen,Endowment,Lapsed,2016-02-18,2026-11-30,7246.39,ZAR,Annual,BR0040,035,TX-C010-0000764,2026-10-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-796136,Amara,Chen,Whole Life,Active,2010-05-31,2026-11-30,6515.82,ZAR,Quarterly,BR0116,029,TX-C010-0000765,2026-10-22,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-294586,Thandi,Patel,Term Life,Paid Up,2017-10-05,2026-11-30,6690.95,ZAR,Annual,BR0045,009,TX-C010-0000766,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-196646,Ethan,Patel,Endowment,Active,2010-09-06,2026-11-30,5178.82,ZAR,Quarterly,BR0146,037,TX-C010-0000767,2026-10-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-943313,Liam,Naidoo,Whole Life,Active,2022-05-21,2026-11-30,2750.93,ZAR,Monthly,BR0086,041,TX-C010-0000768,2026-10-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-267312,Zara,Adams,Universal Life,Actve,2018-04-09,2026-11-30,1907.66,ZAR,Monthly,BR0035,017,TX-C010-0000769,2026-11-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-927225,Aarav,Khan,Credit Life,Actve,2011-07-24,2026-11-30,3651.00,ZAR,Semi-Annual,BR0085,038,TX-C010-0000770,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-583605,Grace,Chen,Endowment,Paid Up,2022-03-21,2026-11-30,4096.93,ZAR,Annual,BR0110,040,TX-C010-0000771,2026-11-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-162164,Noah,Martin,Endowment,Paid Up,2022-02-16,2026-11-30,2187.62,ZAR,Semi-Annual,BR0141,027,TX-C010-0000772,2026-11-12,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-378305,Thandi,Brown,Credit Life,Pending,2020-07-23,2026-11-30,3472.65,ZAR,Monthly,BR0064,007,TX-C010-0000773,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-148464,Aisha,Martin,Whole Life,Surrendered,31/13/2024,2026-11-30,1071.57,ZAR,Quarterly,BR0041,038,TX-C010-0000774,2026-11-30,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-534341,Noah,Adams,Whole Life,Active,2019-09-15,2026-11-30,5578.98,ZAR,Annual,BR0059,002,TX-C010-0000775,2026-10-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-301034,Daniel,Mokoena,Endowment,Active,2022-04-13,2026-11-30,1729.78,ZAR,Annual,BR0079,004,TX-C010-0000776,2026-11-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-435947,Isla,Dlamini,Endowment,Paid Up,2020-10-19,2026-11-30,4896.11,ZAR,Monthly,BR0063,005,TX-C010-0000777,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-517341,Oliver,Martin,Credit Life,Paid Up,2014-07-31,2026-11-30,3241.96,ZAR,Annual,BR0037,020,TX-C010-0000778,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-973049,Amara,Singh,Credit Life,Pending,2024-06-06,2026-11-30,7362.97,ZAR,Quarterly,BR0111,045,TX-C010-0000779,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-478029,Daniel,Pillay,Universal Life,In Force,2025-04-03,2026-11-30,2823.32,ZAR,Annual,BR0106,039,TX-C010-0000780,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-589638,Aarav,Patel,Universal Life,Active,2016-01-21,2026-11-30,6900.36,ZAR,Annual,BR0022,018,TX-C010-0000781,2026-11-06,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-598750,Thandi,Adams,Whole Life,Active,2012-05-19,2026-11-30,486.88,ZAR,Semi-Annual,BR0003,025,TX-C010-0000782,2026-10-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-303541,Zara,Taylor,Term Life,Paid Up,2012-12-07,2026-11-30,4431.83,ZAR,Annual,BR0091,012,TX-C010-0000783,2026-11-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-893347,Lucas,Martin,Group Life,Active,2010-05-05,2026-11-30,7617.94,ZAR,Quarterly,BR0148,007,TX-C010-0000784,2026-10-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-445636,Grace,Jones,Endowment,Active,2015-04-09,2026-11-30,7614.28,ZAR,Annual,BR0149,032,TX-C010-0000785,2026-10-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-243954,Zara,Jones,Universal Life,Pending,2016-10-29,2026-11-30,7549.43,ZAR,Semi-Annual,BR0009,018,TX-C010-0000786,2026-10-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-924769,Mia,Martin,Endowment,Active,2020-12-08,2026-11-30,5682.36,ZAR,Annual,BR0046,037,TX-C010-0000787,2026-10-25,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-234631,Isla,Chen,Group Life,Surrendered,2022-05-13,2026-11-30,3717.69,ZAR,Quarterly,BR0082,013,TX-C010-0000788,2026-11-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-697616,Aisha,Singh,Credit Life,Pending,2014-03-05,2026-11-30,2260.22,ZAR,Monthly,BR0118,040,TX-C010-0000789,2026-10-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-899518,Priya,Chen,Group Life,Active,2016-07-06,2026-11-30,3510.94,ZAR,Semi-Annual,BR0098,037,TX-C010-0000790,2026-11-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-982707,Aarav,Martin,Group Life,Surrendered,2024-08-25,2026-11-30,954.51,ZAR,Quarterly,BR0087,033,TX-C010-0000791,2026-11-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-381695,Oliver,Jones,Endowment,Paid Up,2019-01-03,2026-11-30,5755.45,ZAR,Annual,BR0093,024,TX-C010-0000792,2026-11-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-908696,Thandi,Chen,Whole Life,Active,2010-07-03,2026-11-30,3773.27,ZAR,Monthly,BR0136,016,TX-C010-0000793,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-570066,Aarav,Pillay,Group Life,Active,2017-10-31,2026-11-30,6360.01,ZAR,Monthly,BR0062,016,TX-C010-0000794,2026-11-09,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-141993,Amara,Naidoo,Endowment,Active,2010-04-11,2026-11-30,3675.37,ZAR,Quarterly,BR0093,027,TX-C010-0000795,2026-11-12,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-985301,Priya,Brown,Universal Life,Pending,2020-08-20,2026-11-30,7030.75,ZAR,Annual,BR0050,018,TX-C010-0000796,2026-10-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-275243,Noah,,Group Life,Paid Up,2023-02-12,2026-11-30,6283.15,ZAR,Semi-Annual,BR0042,014,TX-C010-0000797,2026-11-13,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-877799,Grace,Chen,Whole Life,Paid Up,2012-09-26,2026-11-30,6650.50,ZAR,Annual,BR0073,027,TX-C010-0000798,2026-11-13,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-873902,Daniel,Mokoena,Endowment,Active,2013-09-19,2026-11-30,8063.90,ZAR,Quarterly,BR0046,013,TX-C010-0000799,2026-10-05,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-731032,Oliver,Wilson,Term Life,Surrendered,2021-09-13,2026-11-30,7215.18,ZAR,Annual,BR0073,001,TX-C010-0000800,2026-11-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-299312,Liam,Dlamini,Universal Life,Actve,2017-11-07,2026-11-30,,ZAR,Quarterly,BR0072,024,TX-C010-0000801,2026-11-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-361075,Aarav,Patel,Group Life,Active,2024-09-09,2026-11-30,6339.60,ZAR,Quarterly,BR0039,040,TX-C010-0000802,2026-10-30,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-307990,Noah,Brown,Universal Life,Active,2024-02-08,2026-11-30,3140.65,ZAR,Monthly,BR0087,024,TX-C010-0000803,2026-11-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-909527,Liam,Mokoena,Endowment,Active,2017-01-27,2026-11-30,7028.86,ZAR,Annual,BR0025,009,TX-C010-0000804,2026-10-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-603106,Grace,Martin,Endowment,Active,2019-02-20,2026-11-30,8275.25,ZAR,Quarterly,BR0079,009,TX-C010-0000805,2026-10-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-805247,Liam,Wilson,Term Life,Active,2024-03-27,2026-11-30,5737.21,ZAR,Semi-Annual,BR0137,012,TX-C010-0000806,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-744913,Lucas,Smith,Credit Life,Paid Up,2014-04-20,2026-11-30,6871.98,ZAR,Annual,BR0059,006,TX-C010-0000807,2026-11-28,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-183685,Amara,Chen,Credit Life,Active,2020-09-15,2026-11-30,1107.49,ZAR,Semi-Annual,BR0058,003,TX-C010-0000808,2026-11-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-909538,Ethan,Naidoo,Endowment,In Force,2021-12-18,2026-11-30,2075.04,ZAR,Monthly,BR0090,027,TX-C010-0000809,2026-11-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-179312,Arjun,Taylor,Group Life,Active,2024-11-10,2026-11-30,4032.28,ZAR,Quarterly,BR0070,011,TX-C010-0000810,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-999489,Isla,Taylor,Universal Life,Lapsed,2022-12-10,2026-11-30,7731.66,ZAR,Semi-Annual,BR0009,020,TX-C010-0000811,2026-11-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-807799,Aisha,Mokoena,Universal Life,Active,2021-10-28,2026-11-30,5641.27,ZAR,Monthly,BR0044,001,TX-C010-0000812,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-191259,Grace,Chen,Credit Life,Active,2020-03-02,2026-11-30,3243.15,ZAR,Semi-Annual,BR0055,011,TX-C010-0000813,2026-11-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-918093,Oliver,Clark,Universal Life,Active,2019-04-02,2026-11-30,1155.61,ZAR,Annual,BR0141,030,TX-C010-0000814,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-140110,Aarav,Naidoo,Whole Life,Paid Up,2021-09-09,2026-11-30,7212.91,ZAR,Annual,BR0012,036,TX-C010-0000815,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-488792,Ethan,Dlamini,Endowment,Surrendered,2025-10-21,2026-11-30,1588.15,ZAR,Annual,BR0014,004,TX-C010-0000816,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-280182,Noah,Pillay,Group Life,Active,2016-12-11,2026-11-30,6689.52,ZAR,Quarterly,BR0070,028,TX-C010-0000817,2026-11-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-138891,Oliver,Taylor,Whole Life,Active,2017-01-17,2026-11-30,4969.36,ZAR,Quarterly,BR0100,045,TX-C010-0000818,2026-10-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-221638,Priya,Mokoena,Endowment,Active,2022-09-12,2026-11-30,2203.12,ZAR,Annual,BR0098,038,TX-C010-0000819,2026-11-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-650992,Liam,Naidoo,Universal Life,Active,2020-06-10,2026-11-30,4037.42,ZAR,Monthly,BR0147,030,TX-C010-0000820,2026-10-28,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-753329,Amara,Wilson,Credit Life,Active,2014-07-30,2026-11-30,4327.43,ZAR,Monthly,BR0085,010,TX-C010-0000821,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-429484,Aisha,Brown,Whole Life,Active,2019-02-19,2026-11-30,3149.36,ZAR,Monthly,BR0024,044,TX-C010-0000822,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-526849,Mia,Taylor,Group Life,Active,2014-03-04,2026-11-30,3595.86,ZAR,Annual,BR0074,005,TX-C010-0000823,2026-10-30,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-319285,Oliver,Mokoena,Group Life,Active,2012-04-28,2026-11-30,3107.17,ZAR,Monthly,BR0008,032,TX-C010-0000824,2026-10-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-949782,Ethan,Naidoo,Credit Life,Active,2022-07-28,2026-11-30,4585.07,ZAR,Annual,BR0125,020,TX-C010-0000825,2026-11-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-812962,Lucas,Pillay,Universal Life,Active,2013-01-06,2026-11-30,7484.96,ZAR,Semi-Annual,BR0059, 032,TX-C010-0000826,2026-10-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-271736,Isla,Mokoena,Term Life,Paid Up,2025-06-23,2026-11-30,2949.46,ZAR,Monthly,BR0024,010,TX-C010-0000827,2026-11-08,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-763148,Mia,Patel,Whole Life,Lapsed,2013-11-13,2026-11-30,2147.51,ZAR,Monthly,BR0048,037,TX-C010-0000828,2026-10-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-132541,Ethan,Pillay,Endowment,Active,2015-07-05,2026-11-30,902.89,ZAR,Quarterly,BR0111,020,TX-C010-0000829,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-225807,Priya,Taylor,Universal Life,Active,2016-01-30,2026-11-30,3866.54,ZAR,Semi-Annual,BR0148,022,TX-C010-0000830,2026-11-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-412594,Mia,Martin,Endowment,Active,2021-04-04,2026-11-30,5037.22,ZAR,Quarterly,BR0080,008,TX-C010-0000831,2026-11-20,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-316498,Arjun,Clark,Credit Life,Active,2020-11-29,2026-11-30,6068.47,ZAR,Semi-Annual,BR0006,042,TX-C010-0000832,2026-11-21,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-164198,Thandi,Pillay,Group Life,Active,2021-07-06,2026-11-30,7056.01,ZAR,Quarterly,BR0017,025,TX-C010-0000833,2026-11-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-567616,Amara,Martin,Universal Life,Active,2016-08-06,2026-11-30,1921.38,ZAR,Quarterly,BR0047,017,TX-C010-0000834,2026-11-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-753135,Daniel,Martin,Whole Life,In Force,2018-10-30,2026-11-30,5341.43,ZAR,Quarterly,BR0145,013,TX-C010-0000835,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-206054,Liam,Adams,Endowment,Active,2019-11-29,2026-11-30,5975.87,ZAR,Monthly,BR0115,037,TX-C010-0000836,2026-10-16,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-423363,Aisha,Naidoo,Term Life,Active,2022-09-27,2026-11-30,5126.30,ZAR,Semi-Annual,BR0123,044,TX-C010-0000837,2026-11-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-976706,Ethan,Wilson,Term Life,In Force,2022-09-15,2026-11-30,2133.97,ZAR,Quarterly,BR0136,024,TX-C010-0000838,2026-10-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-602340,Isla,Brown,Credit Life,Active,2025-12-15,2026-11-30,1669.24,ZAR,Quarterly,BR0061,031,TX-C010-0000839,2026-10-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-340383,Mia,Chen,Term Life,Active,2024-09-28,2026-11-30,8449.62,ZAR,Quarterly,BR0085,039,TX-C010-0000840,2026-11-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-840058,Thandi,Adams,Universal Life,Active,2010-02-22,2026-11-30,7154.08,ZAR,Semi-Annual,BR0010,021,TX-C010-0000841,2026-10-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-534567,Arjun,Brown,Endowment,Active,2013-01-16,2026-11-30,4461.29,ZAR,Quarterly,BR0064,023,TX-C010-0000842,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-440422,Grace,Pillay,Endowment,Paid Up,2012-01-11,2026-11-30,778.84,ZAR,Monthly,BR0087,028,TX-C010-0000843,2026-10-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-308107,Aarav,Dlamini,Term Life,Pending,2019-01-06,2026-11-30,422.38,ZAR,Annual,BR0007,029,TX-C010-0000844,2026-11-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-480024,Lucas,Clark,Whole Life,Active,2023-03-03,2026-11-30,6672.35,ZAR,Monthly,BR0097,012,TX-C010-0000845,2026-10-27,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-911748,Noah,Naidoo,Group Life,Active,2014-04-08,2026-11-30,7781.78,ZAR,Quarterly,BR0066,024,TX-C010-0000846,2026-10-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-742764,Isla,Naidoo,Group Life,Active,2024-01-18,2026-11-30,3999.73,ZAR,Quarterly,BR0034,012,TX-C010-0000847,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-147510,Aisha,Taylor,Group Life,Surrendered,2025-03-18,2026-11-30,7725.87,ZAR,Monthly,BR0065,006,TX-C010-0000848,2026-11-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-203984,Priya,Brown,Term Life,In Force,2022-02-23,2026-11-30,5353.60,ZAR,Annual,BR0029,013,TX-C010-0000849,2026-10-30,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-992796,Oliver,Chen,Credit Life,Active,18/08/2016,2026-11-30,4197.74,ZAR,Monthly,BR0132,011,TX-C010-0000850,2026-10-19,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-641945,Arjun,Jones,Term Life,In Force,2020-05-05,2026-11-30,8368.59,ZAR,Monthly,BR0119,033,TX-C010-0000851,2026-11-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-486703,Lucas,Taylor,Term Life,Active,2015-07-17,2026-11-30,6844.77,ZAR,Monthly,BR0041,044,TX-C010-0000852,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-731734,Ethan,Khan,Universal Life,Paid Up,2024-03-24,2026-11-30,1330.31,ZAR,Semi-Annual,BR0047,045,TX-C010-0000853,2026-10-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-103863,Lucas,Brown,Group Life,Active,2013-09-06,2026-11-30,4588.64,ZAR,Monthly,BR0127,014,TX-C010-0000854,2026-10-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-932760,Aarav,Wilson,Endowment,Paid Up,2021-03-23,2026-11-30,2748.99,ZAR,Monthly,BR0047,038,TX-C010-0000855,2026-11-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-411929,Arjun,Dlamini,Whole Life,Pending,2021-04-08,2026-11-30,6272.51,ZAR,Annual,BR0046,005,TX-C010-0000856,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-572235,Isla,Chen,Endowment,Active,2012-03-25,2026-11-30,2291.58,ZAR,Semi-Annual,BR0031,017,TX-C010-0000857,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-862286,Arjun,Smith,Universal Life,Active,2014-01-14,2026-11-30,7323.74,ZAR,Monthly,BR0066,011,TX-C010-0000858,2026-11-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-396263,Liam,Adams,Term Life,Active,2019-11-14,2026-11-30,ZAR 642.08,ZAR,Monthly,BR0064,013,TX-C010-0000859,2026-11-10,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-304424,Lucas,Naidoo,Term Life,Active,2021-08-09,2026-11-30,7172.55,ZAR,Quarterly,BR0125,033,TX-C010-0000860,2026-11-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-373569,Amara,Khan,Endowment,In Force,2018-11-08,2026-11-30,5280.00,ZAR,Monthly,BR0005,026,TX-C010-0000861,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-560688,Amara,Chen,Endowment,Pending,2010-02-17,2026-11-30,1554.20,ZAR,Monthly,BR0046,009,TX-C010-0000862,2026-11-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-672075,Amara,Martin,Credit Life,Active,2022-12-31,2026-11-30,6516.73,ZAR,Quarterly,BR0004,018,TX-C010-0000863,2026-10-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-825840,Zara,Martin,Credit Life,Active,2012-10-23,2026-11-30,8176.03,ZAR,Semi-Annual,BR0048,037,TX-C010-0000864,2026-10-29,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-739692,Lucas,Singh,Credit Life,Active,2016-12-27,2026-11-30,7539.09,ZAR,Annual,BR0046,007,TX-C010-0000865,2026-10-23,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-461746,Noah,Khan,Universal Life,In Force,2019-10-06,2026-11-30,6950.93,ZAR,Monthly,BR0108,001,TX-C010-0000866,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-905175,Oliver,Dlamini,Whole Life,Paid Up,2022-12-02,2026-11-30,3603.01,ZAR,Monthly,BR0005, 041,TX-C010-0000867,2026-11-29,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-719584,Aarav,Naidoo,Term Life,Active,2017-01-30,2026-11-30,6971.05,ZAR,Semi-Annual,BR0097,026,TX-C010-0000868,2026-10-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-456666,Noah,Chen,Universal Life,Pending,2019-01-14,2026-11-30,5733.30,ZAR,Monthly,BR0074,018,TX-C010-0000869,2026-11-03,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-417644,Amara,Taylor,Group Life,Active,2016-11-29,2026-11-30,5998.31,ZAR,Annual,BR0064,018,TX-C010-0000870,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-107123,Oliver,Chen,Group Life,Active,2010-01-04,2026-11-30,7992.75,ZAR,Quarterly,BR0098,031,TX-C010-0000871,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-335204,Noah,Smith,Whole Life,Pending,2016-05-30,2026-11-30,542.36,ZAR,Semi-Annual,BR0049,009,TX-C010-0000872,2026-10-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-387524,Isla,Clark,Credit Life,Active,2021-07-23,2026-11-30,4253.39,ZAR,Monthly,BR0117,007,TX-C010-0000873,2026-11-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-844779,Mia,Pillay,Group Life,Surrendered,2015-05-09,2026-11-30,6360.06,ZAR,Monthly,BR0117,017,TX-C010-0000874,2026-10-17,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-734964,Priya,Smith,Credit Life,Lapsed,2019-04-05,2026-11-30,4731.82,ZAR,Semi-Annual,BR0091,039,TX-C010-0000875,2026-11-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-263199,Oliver,Mokoena,Universal Life,Pending,2018-01-10,2026-11-30,5650.36,ZAR,Semi-Annual,BR0056,016,TX-C010-0000876,2026-10-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-865604,Priya,Singh,Whole Life,Active,2018-09-10,2026-11-30,5607.87,ZAR,Semi-Annual,BR0004,007,TX-C010-0000877,2026-11-14,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-157390,Aisha,Wilson,Whole Life,Lapsed,2012-03-02,2026-11-30,1346.67,ZAR,Annual,BR0004,005,TX-C010-0000878,2026-11-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-918735,Arjun,Jones,Universal Life,Lapsed,2018-06-12,2026-11-30,2218.74,ZAR,Semi-Annual,BR0032,007,TX-C010-0000879,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-877290,Isla,Dlamini,Group Life,Active,2017-03-03,2026-11-30,3246.06,ZAR,Annual,BR0035,002,TX-C010-0000880,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-868533,Zara,Clark,Credit Life,Lapsed,2021-05-18,2026-11-30,1955.40,ZAR,Monthly,BR0083,044,TX-C010-0000881,2026-10-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-671191,Oliver,Khan,Universal Life,Active,2024-01-02,2026-11-30,3168.42,ZAR,Annual,BR0073,040,TX-C010-0000882,2026-11-10,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-539602,Daniel,Patel,Credit Life,Active,2017-05-14,2026-11-30,6370.50,ZAR,Quarterly,BR0050,030,TX-C010-0000883,2026-10-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-416570,Liam,Brown,Universal Life,Active,2015-11-19,2026-11-30,1125.68,ZAR,Semi-Annual,BR0087,042,TX-C010-0000884,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-548025,Liam,Dlamini,Credit Life,Lapsed,2017-06-16,2026-11-30,7424.68,ZAR,Monthly,BR0042,008,TX-C010-0000885,2026-11-25,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-114049,Daniel,Khan,Whole Life,Active,2025-09-15,2026-11-30,2439.33,ZAR,Semi-Annual,BR0043,031,TX-C010-0000886,2026-11-22,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-692672,Aisha,Naidoo,Whole Life,Active,2023-01-25,2026-11-30,3620.72,ZAR,Annual,BR0103,025,TX-C010-0000887,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-434018,Priya,Wilson,Group Life,Active,2020-06-13,2026-11-30,4665.23,ZAR,Quarterly,BR0041,040,TX-C010-0000888,2026-10-04,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-853679,Liam,Taylor,Group Life,Active,2011-12-19,2026-11-30,2242.62,ZAR,Monthly,BR0097,024,TX-C010-0000889,2026-11-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-736711,Thandi,Chen,Term Life,Paid Up,2016-05-22,2026-11-30,4372.67,ZAR,Quarterly,BR0120,015,TX-C010-0000890,2026-10-18,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-532006,Zara,Smith,Group Life,Lapsed,2025-05-28,2026-11-30,758.43,ZAR,Annual,BR0115,029,TX-C010-0000891,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-528048,Zara,Khan,Whole Life,Active,2012-08-20,2026-11-30,5434.46,ZAR,Annual,BR0082,015,TX-C010-0000892,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-425538,Mia,Brown,Universal Life,Active,2023-09-15,2026-11-30,7236.46,ZAR,Semi-Annual,BR0139,002,TX-C010-0000893,2026-10-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-851023,Amara,Naidoo,Whole Life,Active,2015-10-27,2026-11-30,4550.04,ZAR,Monthly,BR0018,031,TX-C010-0000894,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-290964,Oliver,Patel,Universal Life,Active,2014-08-24,2026-11-30,7604.92,ZAR,Annual,BR0092,021,TX-C010-0000895,2026-11-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-456048,Amara,Adams,Term Life,Paid Up,2010-08-22,2026-11-30,7810.14,ZAR,Monthly,BR0057,042,TX-C010-0000896,2026-11-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-788787,Mia,Brown,Universal Life,In Force,2015-02-25,2026-11-30,1648.55,ZAR,Semi-Annual,BR0140,028,TX-C010-0000897,2026-11-07,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-634270,Daniel,Patel,Group Life,Active,2017-04-14,2026-11-30,2200.43,ZAR,Monthly,BR0062,009,TX-C010-0000898,2026-11-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-899507,Liam,Martin,Term Life,Lapsed,2017-01-18,2026-11-30,4833.60,ZAR,Semi-Annual,BR0131,009,TX-C010-0000899,2026-11-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-563544,Mia,Pillay,Group Life,Active,2023-08-24,2026-11-30,4389.52,ZAR,Semi-Annual,BR0103,034,TX-C010-0000900,2026-11-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-188763,Aarav,Wilson,Universal Life,Lapsed,2019-11-01,2026-11-30,7551.53,ZAR,Quarterly,BR0150,006,TX-C010-0000901,2026-10-17,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-312438,Daniel,Dlamini,Endowment,Active,2013-10-01,2026-11-30,4457.81,ZAR,Semi-Annual,BR0057,033,TX-C010-0000902,2026-10-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-901157,Priya,Chen,Endowment,Surrendered,2023-04-07,2026-11-30,1736.59,ZAR,Annual,BR0019,009,TX-C010-0000903,2026-10-16,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-894280,Isla,Patel,Endowment,Active,2022-09-28,2026-11-30,1354.12,ZAR,Semi-Annual,BR0034,035,TX-C010-0000904,2026-10-06,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-426060,Mia,Smith,Whole Life,Active,2014-10-19,2026-11-30,426.04,ZAR,Semi-Annual,BR0070,005,TX-C010-0000905,2026-10-23,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-743039,Ethan,Adams,Credit Life,Active,2016-11-03,2026-11-30,1417.79,ZAR,Monthly,BR0085,025,TX-C010-0000906,2026-10-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-542725,Daniel,Jones,Endowment,Surrendered,2011-05-31,2026-11-30,5845.37,ZAR,Monthly,BR0025,005,TX-C010-0000907,2026-11-26,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-518267,Mia,Mokoena,Universal Life,Active,2018-01-31,2026-11-30,7148.16,ZAR,Monthly,BR0039,020,TX-C010-0000908,2026-11-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-572882,Aarav,Dlamini,Credit Life,Paid Up,2010-09-25,2026-11-30,5451.07,ZAR,Quarterly,BR0094,035,TX-C010-0000909,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-132000,Grace,Khan,Group Life,Lapsed,2023-05-08,2026-11-30,398.89,ZAR,Quarterly,BR0126, 021,TX-C010-0000910,2026-11-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-256804,Amara,Taylor,Group Life,Active,2024-11-19,2026-11-30,4046.04,ZAR,Semi-Annual,BR0010,018,TX-C010-0000911,2026-10-08,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-929914,Oliver,Smith,Whole Life,Paid Up,2021-01-12,2026-11-30,7774.15,ZAR,Monthly,BR0128,034,TX-C010-0000912,2026-10-04,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-457902,Daniel,Dlamini,Universal Life,Pending,2018-06-28,2026-11-30,862.18,ZAR,Annual,BR0037,039,TX-C010-0000913,2026-10-17,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-929114,Liam,Martin,Group Life,Active,2014-12-30,2026-11-30,6479.88,ZAR,Monthly,BR0015,009,TX-C010-0000914,2026-10-27,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-405885,Liam,Dlamini,Group Life,Active,2020-07-10,2026-11-30,2131.23,ZAR,Semi-Annual,BR0141, 032,TX-C010-0000915,2026-10-08,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-920166,Thandi,Singh,Universal Life,Active,2019-05-03,2026-11-30,6291.00,ZAR,Quarterly,BR0142,041,TX-C010-0000916,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-986100,Grace,Chen,Universal Life,In Force,2023-10-14,2026-11-30,2054.70,ZAR,Semi-Annual,BR0026,001,TX-C010-0000917,2026-11-01,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-578775,Ethan,Smith,Endowment,Active,2016-12-16,2026-11-30,5857.29,ZAR,Monthly,BR0053,033,TX-C010-0000918,2026-10-24,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-175814,Thandi,Dlamini,Whole Life,In Force,2023-08-01,2026-11-30,"6,835.44",ZAR,Annual,BR0001,024,TX-C010-0000919,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-822733,Lucas,Dlamini,Whole Life,Active,2010-01-14,2026-11-30,8259.05,ZAR,Semi-Annual,BR0112,040,TX-C010-0000920,2026-10-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-707624,Oliver,Singh,Universal Life,Active,2019-05-13,2026-11-30,759.68,ZAR,Monthly,BR0013, 011,TX-C010-0000921,2026-11-24,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-291385,Noah,Patel,Whole Life,Active,2023-12-31,2026-11-30,5197.08,ZAR,Annual,BR0051,036,TX-C010-0000922,2026-10-07,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-177675,Arjun,Patel,Group Life,Active,2013-04-29,2026-11-30,3270.37,ZAR,Monthly,BR0078,013,TX-C010-0000923,2026-10-03,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-300689,Aisha,Clark,Whole Life,Active,2010-01-10,2026-11-30,2029.96,ZAR,Quarterly,BR0131,040,TX-C010-0000924,2026-10-22,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-583009,Aisha,Dlamini,Group Life,Active,2016-12-22,2026-11-30,8463.68,ZAR,Quarterly,BR0003,036,TX-C010-0000925,2026-11-23,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-320569,Arjun,Smith,Whole Life,Surrendered,2019-02-25,2026-11-30,1724.98,ZAR,Annual,BR0114,009,TX-C010-0000926,2026-10-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-453806,Zara,Chen,Endowment,In Force,2022-02-02,2026-11-30,250.56,ZAR,Monthly,BR0111,034,TX-C010-0000927,2026-10-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-885508,Aisha,Martin,Universal Life,Active,2023-10-27,2026-11-30,6880.80,ZAR,Semi-Annual,BR0115,011,TX-C010-0000928,2026-11-30,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-665930,Priya,Mokoena,Credit Life,Surrendered,2010-02-11,2026-11-30,4570.18,ZAR,Annual,BR0089,030,TX-C010-0000929,2026-11-29,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-646176,Isla,Pillay,Endowment,Active,2018-01-19,2026-11-30,5003.59,ZAR,Quarterly,BR0069,011,TX-C010-0000930,2026-11-08,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-373901,Noah,Mokoena,Term Life,In Force,2010-10-20,2026-11-30,8380.06,ZAR,Semi-Annual,BR0084,002,TX-C010-0000931,2026-10-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-656587,Mia,Clark,Term Life,Active,2024-03-26,2026-11-30,2708.90,ZAR,Annual,BR0021,044,TX-C010-0000932,2026-11-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-105947,Grace,Patel,Credit Life,Paid Up,2019-06-03,2026-11-30,6694.50,ZAR,Semi-Annual,BR0055,019,TX-C010-0000933,2026-11-13,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-178524,Liam,Wilson,Credit Life,Surrendered,2013-05-28,2026-11-30,8287.33,ZAR,Quarterly,BR0039,010,TX-C010-0000934,2026-10-01,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-605968,Noah,Clark,Endowment,Active,2011-12-09,2026-11-30,6259.55,ZAR,Semi-Annual,BR0063,025,TX-C010-0000935,2026-11-14,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-867040,Ethan,Chen,Credit Life,In Force,2012-09-20,2026-11-30,2770.64,ZAR,Quarterly,BR0021,029,TX-C010-0000936,2026-11-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-195065,Zara,Jones,Universal Life,Active,2016-09-26,2026-11-30,1900.93,ZAR,Quarterly,BR0104,009,TX-C010-0000937,2026-11-03,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-165963,Noah,Singh,Group Life,Active,2025-06-30,2026-11-30,4529.85,ZAR,Semi-Annual,BR0058,022,TX-C010-0000938,2026-10-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-458216,Aarav,Pillay,Whole Life,Active,2024-10-23,2026-11-30,3299.63,ZAR,Semi-Annual,BR0046,042,TX-C010-0000939,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-955875,Zara,Singh,Endowment,Active,2013-04-20,2026-11-30,479.23,ZAR,Semi-Annual,BR0059, 041,TX-C010-0000940,2026-10-07,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-857471,Mia,Smith,Whole Life,Active,2017-04-14,2026-11-30,3702.52,ZAR,Monthly,BR0009,038,TX-C010-0000941,2026-11-11,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-913737,Lucas,Dlamini,Group Life,Active,2022-06-05,2026-11-30,878.21,ZAR,Quarterly,BR0147,016,TX-C010-0000942,2026-11-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-635846,Lucas,Wilson,Endowment,Active,2019-08-08,2026-11-30,360.43,ZAR,Monthly,BR0033,040,TX-C010-0000943,2026-11-19,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-424482,Aisha,Brown,Universal Life,In Force,2012-06-07,2026-11-30,1893.55,ZAR,Semi-Annual,BR0115,041,TX-C010-0000944,2026-10-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-128732,Zara,Chen,Universal Life,Pending,2025-04-24,2026-11-30,2101.78,ZAR,Semi-Annual,BR0050,014,TX-C010-0000945,2026-10-27,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-188046,Oliver,Dlamini,Group Life,Lapsed,2016-08-10,2026-11-30,3983.49,ZAR,Monthly,BR0054,028,TX-C010-0000946,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-430530,Isla,Jones,Whole Life,Surrendered,2023-09-02,2026-11-30,5896.15,ZAR,Semi-Annual,BR0016,006,TX-C010-0000947,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-904712,Arjun,Dlamini,Group Life,Active,2016-04-03,2026-11-30,2501.24,ZAR,Semi-Annual,BR0038,009,TX-C010-0000948,2026-10-02,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-536482,Liam,Chen,Whole Life,Active,2010-03-18,2026-11-30,5893.88,ZAR,Semi-Annual,BR0053,018,TX-C010-0000949,2026-11-15,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-528849,Arjun,Smith,Universal Life,Active,2012-08-28,2026-11-30,1543.56,ZAR,Semi-Annual,BR0133,007,TX-C010-0000950,2026-10-03,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-551563,Isla,Naidoo,Credit Life,Paid Up,2011-01-29,2026-11-30,6177.60,ZAR,Quarterly,BR0050,012,TX-C010-0000951,2026-11-26,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-997558,Grace,Patel,Universal Life,Paid Up,2015-01-14,2026-11-30,8161.61,ZAR,Annual,BR0042,042,TX-C010-0000952,2026-11-16,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-717370,Grace,Khan,Credit Life,Paid Up,2016-09-21,2026-11-30,261.19,ZAR,Annual,BR0136,002,TX-C010-0000953,2026-11-05,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-101383,Arjun,Jones,Endowment,Paid Up,2016-12-26,2026-11-30,3725.78,ZAR,Annual,BR0019,013,TX-C010-0000954,2026-11-23,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-424196,Mia,Clark,Universal Life,In Force,2018-10-02,2026-11-30,6648.74,ZAR,Monthly,BR0056,042,TX-C010-0000955,2026-10-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-799256,Liam,Brown,Whole Life,Active,2014-10-10,2026-11-30,7920.95,ZAR,Quarterly,BR0069,008,TX-C010-0000956,2026-10-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-303698,Mia,Brown,Credit Life,Active,2010-06-23,2026-11-30,4173.95,ZAR,Monthly,BR0035,039,TX-C010-0000957,2026-10-10,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-545163,Noah,Singh,Endowment,Active,2024-08-17,2026-11-30,2746.78,ZAR,Quarterly,BR0077,036,TX-C010-0000958,2026-11-14,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-780357,Aisha,Jones,Whole Life,Active,2018-05-17,2026-11-30,8205.16,ZAR,Annual,BR0125,013,TX-C010-0000959,2026-10-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-761210,Ethan,Martin,Group Life,Active,2017-02-19,2026-11-30,7254.22,ZAR,Monthly,BR0060,033,TX-C010-0000960,2026-11-18,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-921363,Arjun,Martin,Credit Life,Active,2016-09-12,2026-11-30,7032.68,ZAR,Semi-Annual,BR0053,035,TX-C010-0000961,2026-11-11,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-727369,Oliver,Pillay,Group Life,Active,2022-09-18,2026-11-30,6914.62,ZAR,Monthly,BR0021,031,TX-C010-0000962,2026-10-25,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-976777,Arjun,Pillay,Universal Life,In Force,2022-04-02,2026-11-30,8467.81,ZAR,Quarterly,BR0017,044,TX-C010-0000963,2026-11-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-228408,Ethan,Naidoo,Endowment,Active,2017-03-13,2026-11-30,3862.29,ZAR,Annual,BR0108,009,TX-C010-0000964,2026-10-02,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-275810,Isla,Dlamini,Whole Life,Active,2024-11-09,2026-11-30,4790.67,ZAR,Semi-Annual,BR0117,036,TX-C010-0000965,2026-10-18,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions, C010-835565 ,Zara,Chen,Term Life,Active,2024-08-18,2026-11-30,8002.15,ZAR,Semi-Annual,BR0145,001,TX-C010-0000966,2026-11-21,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-643217,Lucas,Mokoena,Universal Life,Surrendered,2023-02-20,2026-11-30,2780.42,ZAR,Semi-Annual,BR0082,005,TX-C010-0000967,2026-10-18,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-303840,Daniel,Clark,Term Life,Active,2013-04-10,2026-11-30,418.25,ZAR,Semi-Annual,BR0015,020,TX-C010-0000968,2026-10-27,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-773551,Arjun,Smith,Universal Life,Paid Up,2025-02-19,2026-11-30,"7,689.46",ZAR,Monthly,BR0014,028,TX-C010-0000969,2026-11-02,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-586935,Amara,Jones,Term Life,Active,2024-10-13,2026-11-30,1523.18,ZAR,Annual,BR0023,029,TX-C010-0000970,2026-10-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-187403,Daniel,Martin,Term Life,Active,2018-11-04,2026-11-30,4641.89,ZAR,Quarterly,BR0039,006,TX-C010-0000971,2026-10-12,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-248363,Mia,Singh,Universal Life,Active,2016-02-03,2026-11-30,6914.86,ZAR,Monthly,BR0073,005,TX-C010-0000972,2026-11-12,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-291653,Aarav,Dlamini,Group Life,Active,2014-11-04,2026-11-30,7920.88,ZAR,Annual,BR0004,045,TX-C010-0000973,2026-11-09,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-807723,Liam,Dlamini,Credit Life,Active,2015-08-12,2026-11-30,4605.70,ZAR,Quarterly,BR0009,022,TX-C010-0000974,2026-11-12,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-193822,Amara,Naidoo,Universal Life,Active,2018-02-04,2026-11-30,5183.62,ZAR,Semi-Annual,BR0013,033,TX-C010-0000975,2026-10-31,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-908247,Ethan,Clark,Universal Life,Lapsed,2019-07-31,2026-11-30,2165.75,ZAR,Annual,BR0085,023,TX-C010-0000976,2026-10-15,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-139372,Oliver,Wilson,Group Life,Active,2016-01-26,2026-11-30,7789.79,ZAR,Monthly,BR0037,043,TX-C010-0000977,2026-10-15,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-298511,Arjun,Dlamini,Universal Life,Active,2021-07-03,2026-11-30,4992.16,ZAR,Quarterly,BR0041,023,TX-C010-0000978,2026-11-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-667276,Noah,Naidoo,Group Life,Active,2023-06-22,2026-11-30,1137.29,ZAR,Monthly,BR0016,015,TX-C010-0000979,2026-10-24,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-759511,Isla,Taylor,Endowment,Active,2025-01-26,2026-11-30,6577.45,ZAR,Semi-Annual,BR0102,003,TX-C010-0000980,2026-10-24,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-926833,Aarav,Khan,Universal Life,Active,2011-10-06,2026-11-30,5713.21,ZAR,Annual,BR0024,013,TX-C010-0000981,2026-10-07,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-801931,Thandi,Jones,Group Life,Active,2010-12-08,2026-11-30,4951.99,ZAR,Quarterly,BR0024,029,TX-C010-0000982,2026-11-19,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-986764,Ethan,Chen,Term Life,Paid Up,2016-01-03,2026-11-30,322.39,ZAR,Monthly,BR0108,009,TX-C010-0000983,2026-11-29,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-746049,Mia,Taylor,Endowment,Active,2013-11-26,2026-11-30,259.10,ZAR,Quarterly,BR0145,004,TX-C010-0000984,2026-10-25,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-256949,Zara,Adams,Credit Life,Pending,2020-09-22,2026-11-30,7000.31,ZAR,Quarterly,BR0122,010,TX-C010-0000985,2026-10-26,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-495942,Amara,Dlamini,Group Life,Active,2017-10-01,2026-11-30,4190.26,ZAR,Monthly,BR0018,005,TX-C010-0000986,2026-11-18,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-778530,Arjun,Brown,Credit Life,Active,2018-02-24,2026-11-30,676.51,ZAR,Annual,BR0114,018,TX-C010-0000987,2026-10-16,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-988372,Daniel,Brown,Whole Life,Active,2010-09-07,2026-11-30,3049.67,ZAR,Monthly,BR0069,004,TX-C010-0000988,2026-10-01,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-668475,Lucas,Pillay,Universal Life,Active,2025-05-12,2026-11-30,7304.06,ZAR,Semi-Annual,BR0116,008,TX-C010-0000989,2026-11-20,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-487847,Amara,Mokoena,Endowment,Lapsed,2018-08-11,2026-11-30,4583.37,ZAR,Quarterly,BR0127,042,TX-C010-0000990,2026-10-04,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-382539,Aarav,Wilson,Universal Life,In Force,2022-05-03,2026-11-30,6030.88,ZAR,Semi-Annual,BR0058,004,TX-C010-0000991,2026-11-06,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-743854,Mia,Mokoena,Term Life,Active,2017-04-09,2026-11-30,1541.83,ZAR,Quarterly,BR0099,031,TX-C010-0000992,2026-11-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-711776,Daniel,Wilson,Whole Life,Active,2012-06-08,2026-11-30,6566.31,ZAR,Annual,BR0003,005,TX-C010-0000993,2026-11-04,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-139591,Lucas,Adams,Endowment,Active,2014-11-20,2026-11-30,8390.14,ZAR,Annual,BR0044,041,TX-C010-0000994,2026-10-14,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-619543,Ethan,Clark,Universal Life,Active,2014-04-14,2026-11-30,5139.45,ZAR,Monthly,BR0145,041,TX-C010-0000995,2026-10-09,BrokerPortal,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-732702,Mia,Patel,Group Life,Active,2014-05-21,2026-11-30,5606.74,ZAR,Annual,BR0098,016,TX-C010-0000996,2026-11-21,ClientExtract,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-948771,Zara,Martin,Group Life,Active,2010-06-20,2026-11-30,6017.73,ZAR,Semi-Annual,BR0120,020,TX-C010-0000997,2026-11-03,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-873434,Priya,Martin,Group Life,Surrendered,2012-07-01,2026-11-30,4158.38,ZAR,Annual,BR0126,003,TX-C010-0000998,2026-10-20,LegacyLife,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-883084,Aisha,Adams,Whole Life,Pending,2023-04-22,2026-11-30,4241.78,ZAR,Quarterly,BR0096,013,TX-C010-0000999,2026-11-21,PolicyAdmin,C010_PolicyExceptions_2026-11
+C010,Juniper Life & Pensions,C010-181430,Aisha,Smith,Whole Life,Active,2017-06-11,2026-11-30,4724.04,ZAR,Annual,BR0067,039,TX-C010-0001000,2026-10-07,LegacyLife,C010_PolicyExceptions_2026-11

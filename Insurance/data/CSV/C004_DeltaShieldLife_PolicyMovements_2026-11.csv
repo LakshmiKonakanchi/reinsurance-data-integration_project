@@ -1,0 +1,1001 @@
+﻿ClientCode,ClientName,PolicyNumber,InsuredFirstName,InsuredLastName,ProductType,PolicyStatus,InceptionDate,ReportDate,PremiumAmount,Currency,PaymentFrequency,BrokerCode,BranchCode,TransactionReference,TransactionDate,SourceSystem,SourceFile
+C004,Delta Shield Life,C004-296996,Aarav,Smith,Universal Life,Active,2012-12-26,2026-11-30,7971.16,AUD,Annual,BR0108,014,TX-C004-0000001,2026-10-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-990675,Aisha,Taylor,Endowment,Active,2013-04-20,2026-11-30,319.48,AUD,Semi-Annual,BR0105,039,TX-C004-0000002,2026-11-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-278881,Liam,Adams,Term Life,Actve,2013-09-20,2026-11-30,1718.61,AUD,Monthly,BR0089,026,TX-C004-0000003,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-827282,Ethan,Dlamini,Endowment,Active,2012-03-15,2026-11-30,749.31,AUD,Annual,BR0052,037,TX-C004-0000004,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-812649,Isla,Dlamini,Whole Life,Active,2023-06-10,2026-11-30,1246.11,AUD,Semi-Annual,BR0102,015,TX-C004-0000005,2026-11-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-142329,Thandi,Singh,Group Life,Active,2017-01-04,2026-11-30,3144.70,AUD,Quarterly,BR0134,005,TX-C004-0000006,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-894391,Oliver,Wilson,Group Life,Active,2013-03-13,2026-11-30,1451.04,AUD,Monthly,BR0011, 005,TX-C004-0000007,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-153407,Amara,Mokoena,Endowment,Paid Up,2017-09-27,2026-11-30,4695.85,AUD,Monthly,BR0052,032,TX-C004-0000008,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-756676,Noah,Chen,Whole Life,Lapsed,2024-05-25,2026-11-30,1774.83,AUD,Monthly,BR0071,013,TX-C004-0000009,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-980358,Priya,Clark,Universal Life,Active,2012-07-11,2026-11-30,778.66,AUD,Monthly,BR0150,018,TX-C004-0000010,2026-11-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-461426,Liam,Adams,Universal Life,Active,2019-03-03,2026-11-30,8184.56,AUD,Monthly,BR0120,010,TX-C004-0000011,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-438366,Grace,Pillay,Term Life,Active,2010-05-25,2026-11-30,379.86,AUD,Annual,BR0100,024,TX-C004-0000012,2026-10-21,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-665781,Daniel,Dlamini,Whole Life,Surrendered,2014-12-05,2026-11-30,7653.52,AUD,Monthly,BR0001,020,TX-C004-0000013,2026-11-13,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-159650,Priya,Mokoena,Credit Life,Paid Up,2015-06-08,2026-11-30,285.27,AUD,Annual,BR0090,036,TX-C004-0000014,2026-11-04,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-980258,Ethan,Clark,Term Life,Active,2013-09-23,2026-11-30,8470.09,AUD,Monthly,BR0121,045,TX-C004-0000015,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-192062,Priya,Chen,Group Life,Active,2024-04-12,2026-11-30,1575.00,AUD,Monthly,BR0102,008,TX-C004-0000016,2026-11-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-855122,Zara,Khan,Credit Life,Active,2015-02-11,2026-11-30,4637.97,AUD,Monthly,BR0108,044,TX-C004-0000017,2026-11-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-895410,Daniel,Taylor,Term Life,Lapsed,2013-07-01,2026-11-30,3146.61,AUD,Annual,BR0147,030,TX-C004-0000018,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-684299,Priya,Smith,Whole Life,Active,2024-12-25,2026-11-30,5882.70,AUD,Monthly,BR0028,014,TX-C004-0000019,2026-10-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-614990,Zara,Adams,Endowment,Paid Up,2020-01-28,2026-11-30,7790.41,AUD,Annual,BR0027,042,TX-C004-0000020,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-901774,Arjun,Brown,Universal Life,Active,2010-02-21,2026-11-30,6575.27,AUD,Annual,BR0061,025,TX-C004-0000021,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-423983,Thandi,Jones,Credit Life,Active,2024-05-18,2026-11-30,"2,342.33",AUD,Monthly,BR0089,035,TX-C004-0000022,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-990985,Daniel,Patel,Term Life,Active,2025-12-20,2026-11-30,3214.16,AUD,Semi-Annual,BR0139,023,TX-C004-0000023,2026-10-26,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-253289,Arjun,Brown,Credit Life,Active,2014-08-19,2026-11-30,4000.37,AUD,Quarterly,BR0034,034,TX-C004-0000024,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-319048,Zara,Clark,Universal Life,Active,2014-06-14,2026-11-30,1770.20,AUD,Monthly,BR0093,024,TX-C004-0000025,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-249888,Oliver,Khan,Group Life,Active,2018-06-29,2026-11-30,7132.36,AUD,Annual,BR0094,010,TX-C004-0000026,2026-10-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-359196,Noah,Pillay,Whole Life,Lapsed,2018-12-26,2026-11-30,6005.01,AUD,Monthly,BR0138,009,TX-C004-0000027,2026-11-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-305969,Aarav,Patel,Whole Life,Active,2025-08-01,2026-11-30,2318.57,AUD,Semi-Annual,BR0053,029,TX-C004-0000028,2026-11-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-954744,Aisha,Khan,Whole Life,Lapsed,2018-08-25,2026-11-30,5905.16,AUD,Annual,BR0068,030,TX-C004-0000029,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-969997,Oliver,Martin,Group Life,Active,2023-10-16,2026-11-30,7720.83,AUD,Annual,BR0075,009,TX-C004-0000030,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-119097,Aisha,Martin,Term Life,Paid Up,2010-12-03,2026-11-30,6763.22,AUD,Monthly,BR0073,045,TX-C004-0000031,2026-10-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-485597,Priya,Singh,Group Life,Active,2024-10-17,2026-11-30,7073.78,AUD,Annual,BR0093,028,TX-C004-0000032,2026-11-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-137581,Zara,Patel,Endowment,Pending,2014-06-05,2026-11-30,6047.99,AUD,Annual,BR0040,014,TX-C004-0000033,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-734496,Isla,Taylor,Term Life,Active,2018-02-24,2026-11-30,1956.05,AUD,Quarterly,BR0099,005,TX-C004-0000034,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-159607,Lucas,Pillay,Universal Life,Pending,2021-08-02,2026-11-30,4534.04,AUD,Monthly,BR0123,027,TX-C004-0000035,2026-11-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-439702,Ethan,Patel,Endowment,Active,2021-09-28,2026-11-30,7188.28,AUD,Semi-Annual,BR0133,006,TX-C004-0000036,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-923188,Isla,Dlamini,Whole Life,Active,2022-01-12,2026-11-30,5093.51,AUD,Annual,BR0021,032,TX-C004-0000037,2026-11-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-841885,Zara,Singh,Term Life,Paid Up,2015-04-06,2026-11-30,4691.99,AUD,Annual,BR0093,021,TX-C004-0000038,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-835812,Mia,Wilson,Universal Life,Surrendered,2013-12-09,2026-11-30,3366.60,AUD,Semi-Annual,BR0086,003,TX-C004-0000039,2026-10-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-519645,Daniel,Clark,Endowment,Pending,2016-05-24,2026-11-30,2597.80,AUD,Semi-Annual,BR0053,015,TX-C004-0000040,2026-10-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-481977,Zara,Clark,Endowment,Active,2020-03-24,2026-11-30,7365.49,AUD,Semi-Annual,BR0084,002,TX-C004-0000041,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-388201,Liam,Brown,Universal Life,Active,2024-01-22,2026-11-30,4108.17,AUD,Monthly,BR0018,022,TX-C004-0000042,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-746630,Aisha,Martin,Whole Life,Actve,2016-07-24,2026-11-30,5110.30,AUD,Monthly,BR0128,011,TX-C004-0000043,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-559145,Amara,Martin,Whole Life,Active,2010-07-24,2026-11-30,481.02,AUD,Quarterly,BR0013,025,TX-C004-0000044,2026-11-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-293662,Lucas,Adams,Endowment,Active,2012-04-26,2026-11-30,7551.21,AUD,Annual,BR0037,020,TX-C004-0000045,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377412,Liam,Pillay,Whole Life,Pending,2024-03-24,2026-11-30,3937.83,AUD,Semi-Annual,BR0013,039,TX-C004-0000046,2026-10-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-225200,Zara,Singh,Whole Life,Active,2011-10-30,2026-11-30,5047.52,AUD,Quarterly,BR0072,003,TX-C004-0000047,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-211233,Mia,Pillay,Term Life,Lapsed,2013-10-22,2026-11-30,,AUD,Monthly,BR0125,015,TX-C004-0000048,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-681375,Zara,Jones,Universal Life,Active,2018-04-29,2026-11-30,6338.59,AUD,Quarterly,BR0050,043,TX-C004-0000049,2026-10-05,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-338642,Thandi,Dlamini,Whole Life,Active,2020-11-17,2026-11-30,6980.55,AUD,Monthly,BR0088,031,TX-C004-0000050,2026-10-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-403200,Isla,Pillay,Group Life,Active,2016-08-07,2026-11-30,4111.91,AUD,Semi-Annual,BR0056,012,TX-C004-0000051,2026-10-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-171980,Mia,Khan,Universal Life,Active,2012-12-21,2026-11-30,6206.96,AUD,Semi-Annual,BR0146,003,TX-C004-0000052,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-499387,Aarav,Khan,Group Life,Paid Up,2016-07-26,2026-11-30,3779.72,AUD,Monthly,BR0138,028,TX-C004-0000053,2026-10-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-333341,Aisha,Singh,Group Life,Active,2014-11-15,2026-11-30,342.07,AUD,Annual,BR0093, 030,TX-C004-0000054,2026-10-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-837932,Grace,Adams,Group Life,Active,2025-07-25,2026-11-30,1066.42,AUD,Quarterly,BR0126,030,TX-C004-0000055,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-105401,Isla,Patel,Whole Life,Pending,2015-10-21,2026-11-30,3173.60,AUD,Annual,BR0045,014,TX-C004-0000056,2026-11-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-396183,Thandi,Khan,Credit Life,Actve,2024-08-23,2026-11-30,2699.38,AUD,Monthly,BR0128,037,TX-C004-0000057,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-795424,Grace,Khan,Group Life,In Force,2024-07-18,2026-11-30,287.27,AUD,Semi-Annual,BR0097,028,TX-C004-0000058,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-297796,Amara,Singh,Group Life,Active,2021-10-19,2026-11-30,2220.92,AUD,Monthly,BR0132,028,TX-C004-0000059,2026-10-27,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-688853,Isla,Clark,Endowment,Active,2010-04-06,2026-11-30,7699.76,AUD,Semi-Annual,BR0019,013,TX-C004-0000060,2026-11-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-961437,Liam,Khan,Term Life,Active,2013-09-06,2026-11-30,2594.05,AUD,Semi-Annual,BR0108,035,TX-C004-0000061,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-382273,Zara,Patel,Universal Life,Lapsed,2022-04-08,2026-11-30,8265.69,AUD,Semi-Annual,BR0102,007,TX-C004-0000062,2026-11-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377292,Lucas,Mokoena,Whole Life,Active,2025-04-04,2026-11-30,6199.89,AUD,Monthly,BR0083,042,TX-C004-0000063,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-369075,Arjun,Clark,Whole Life,Paid Up,2025-10-29,2026-11-30,5421.16,AUD,Quarterly,BR0065,001,TX-C004-0000064,2026-10-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-997307,Lucas,Pillay,Credit Life,Active,2010-04-15,2026-11-30,1148.64,AUD,Semi-Annual,BR0021,023,TX-C004-0000065,2026-11-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-744236,Liam,Smith,Term Life,In Force,2023-04-22,2026-11-30,7007.30,AUD,Annual,BR0033,004,TX-C004-0000066,2026-10-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-915584,Mia,Adams,Endowment,In Force,2020-06-08,2026-11-30,7627.16,AUD,Annual,BR0054,007,TX-C004-0000067,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-218070,Aarav,Singh,Term Life,Pending,2017-06-18,2026-11-30,7637.51,AUD,Semi-Annual,BR0098,001,TX-C004-0000068,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-451245,Thandi,Chen,Term Life,Active,2010-03-15,2026-11-30,1791.79,AUD,Monthly,BR0105,002,TX-C004-0000069,2026-10-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-836792,Priya,Brown,Endowment,Paid Up,2019-08-23,2026-11-30,2720.11,AUD,Annual,BR0038,043,TX-C004-0000070,2026-10-15,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-601135,Thandi,Dlamini,Credit Life,Paid Up,2014-03-22,2026-11-30,2944.32,AUD,Semi-Annual,BR0042,039,TX-C004-0000071,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-522003,Priya,Dlamini,Whole Life,In Force,2024-12-13,2026-11-30,3439.27,AUD,Quarterly,BR0063,030,TX-C004-0000072,2026-10-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-299560,Zara,Chen,Whole Life,Pending,2025-05-10,2026-11-30,7849.30,AUD,Semi-Annual,BR0094,009,TX-C004-0000073,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-528155,Oliver,Martin,Term Life,Paid Up,2018-07-03,2026-11-30,5730.26,AUD,Monthly,BR0054,014,TX-C004-0000074,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-416275,Liam,Wilson,Credit Life,Actve,2018-09-08,2026-11-30,1039.92,AUD,Semi-Annual,BR0074,022,TX-C004-0000075,2026-10-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-170612,Mia,Brown,Term Life,Lapsed,2012-12-01,2026-11-30,5553.11,AUD,Semi-Annual,BR0013,032,TX-C004-0000076,2026-11-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-923710,Isla,Khan,Whole Life,In Force,2019-01-17,2026-11-30,3784.32,AUD,Semi-Annual,BR0083,025,TX-C004-0000077,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-423062,Noah,Singh,Endowment,Active,2025-02-04,2026-11-30,1495.95,AUD,Annual,BR0143,038,TX-C004-0000078,2026-11-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-579541,Zara,Wilson,Whole Life,Active,2022-03-12,2026-11-30,8369.86,AUD,Annual,BR0101,025,TX-C004-0000079,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-992639,Aisha,Khan,Whole Life,Active,2022-09-04,2026-11-30,442.66,AUD,Annual,BR0088,030,TX-C004-0000080,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-889608,Oliver,Jones,Group Life,Surrendered,2020-09-12,2026-11-30,4492.51,AUD,Quarterly,BR0143,023,TX-C004-0000081,2026-11-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-104485,Mia,Wilson,Term Life,Active,2022-09-06,2026-11-30,2585.49,AUD,Quarterly,BR0003,007,TX-C004-0000082,2026-11-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-751352,Amara,Mokoena,Endowment,In Force,2022-10-11,2026-11-30,6980.87,AUD,Annual,BR0106,030,TX-C004-0000083,2026-11-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-170842,Aisha,Brown,Credit Life,In Force,2023-12-03,2026-11-30,4890.12,AUD,Quarterly,BR0069,017,TX-C004-0000084,2026-10-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-530749,Grace,Chen,Universal Life,Pending,2018-01-29,2026-11-30,7125.08,AUD,Monthly,BR0085,014,TX-C004-0000085,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-524973,Ethan,Taylor,Whole Life,Active,2018-10-24,2026-11-30,1655.30,AUD,Quarterly,BR0127,030,TX-C004-0000086,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-338305,Amara,Khan,Term Life,Active,2011-03-21,2026-11-30,2434.39,AUD,Monthly,BR0048,016,TX-C004-0000087,2026-11-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-227207,Zara,Naidoo,Credit Life,Active,2021-04-26,2026-11-30,2430.27,AUD,Quarterly,BR0013,001,TX-C004-0000088,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-904825,Grace,Wilson,Endowment,Paid Up,2020-05-25,2026-11-30,1713.62,AUD,Monthly,BR0114,039,TX-C004-0000089,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-279296,Lucas,Taylor,Group Life,Active,2025-12-07,2026-11-30,4074.83,AUD,Annual,BR0137,040,TX-C004-0000090,2026-10-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-741665,Noah,Naidoo,Whole Life,In Force,2015-06-15,2026-11-30,5874.77,AUD,Quarterly,BR0084,008,TX-C004-0000091,2026-10-08,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-454790,Noah,Patel,Group Life,Active,2022-07-05,2026-11-30,1192.38,AUD,Quarterly,BR0120,031,TX-C004-0000092,2026-11-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-949781,Isla,Smith,Whole Life,Pending,2015-12-27,2026-11-30,5934.29,AUD,Quarterly,BR0106,019,TX-C004-0000093,2026-10-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-130103,Priya,Adams,Whole Life,Active,2013-10-10,2026-11-30,1404.41,AUD,Annual,BR0045,026,TX-C004-0000094,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-413318,Noah,Khan,Universal Life,Active,2021-12-10,2026-11-30,3746.21,AUD,Quarterly,BR0119,003,TX-C004-0000095,2026-11-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-526837,Isla,Mokoena,Endowment,In Force,2013-03-05,2026-11-30,574.34,AUD,Monthly,BR0139,021,TX-C004-0000096,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-131923,Priya,Martin,Endowment,Active,2010-05-07,2026-11-30,4437.84,AUD,Annual,BR0101,041,TX-C004-0000097,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-827705,Liam,Martin,Universal Life,Active,2010-01-01,2026-11-30,4648.45,AUD,Annual,BR0070,038,TX-C004-0000098,2026-10-03,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-903300,Amara,Brown,Endowment,Active,31/13/2024,2026-11-30,2378.98,AUD,Quarterly,BR0042,014,TX-C004-0000099,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-753466,Ethan,Khan,Credit Life,In Force,2025-10-10,2026-11-30,297.43,AUD,Semi-Annual,BR0123,023,TX-C004-0000100,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-647139,Aisha,Naidoo,Whole Life,Active,2025-05-22,2026-11-30,7059.27,AUD,Monthly,BR0059,007,TX-C004-0000101,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-434863,Oliver,Smith,Whole Life,Active,2010-04-13,2026-11-30,4610.29,AUD,Annual,BR0104,038,TX-C004-0000102,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-171225,Aarav,Brown,Term Life,Surrendered,2011-11-21,2026-11-30,2150.00,AUD,Annual,BR0088,006,TX-C004-0000103,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-588334,Ethan,Brown,Universal Life,Active,2010-12-30,2026-11-30,6696.53,AUD,Semi-Annual,BR0102,018,TX-C004-0000104,2026-10-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-527626,Liam,Smith,Whole Life,Actve,2020-10-20,2026-11-30,7210.72,AUD,Semi-Annual,BR0108,016,TX-C004-0000105,2026-10-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-370002,Lucas,Khan,Term Life,Active,2021-07-01,2026-11-30,6776.76,AUD,Semi-Annual,BR0048,001,TX-C004-0000106,2026-11-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-179848,Zara,Brown,Endowment,Active,2012-09-08,2026-11-30,1434.37,AUD,Semi-Annual,BR0129,015,TX-C004-0000107,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-675068,Grace,Wilson,Group Life,Active,2025-11-14,2026-11-30,5548.90,AUD,Quarterly,BR0044,020,TX-C004-0000108,2026-10-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-331421,Zara,Pillay,Term Life,In Force,2025-05-10,2026-11-30,1563.25,AUD,Semi-Annual,BR0135,015,TX-C004-0000109,2026-10-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-426283,Noah,Singh,Endowment,In Force,2013-09-21,2026-11-30,2713.10,AUD,Monthly,BR0077, 011,TX-C004-0000110,2026-10-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-481545,Grace,Adams,Whole Life,Active,2021-10-25,2026-11-30,2588.19,AUD,Semi-Annual,BR0014,043,TX-C004-0000111,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-560661,Noah,Smith,Universal Life,Active,2017-01-01,2026-11-30,4840.53,AUD,Semi-Annual,BR0076,037,TX-C004-0000112,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-713245,Aarav,Smith,Universal Life,Surrendered,2017-07-15,2026-11-30,8212.43,AUD,Quarterly,BR0085,022,TX-C004-0000113,2026-10-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-928451,Isla,Wilson,Credit Life,Active,2019-09-26,2026-11-30,866.23,AUD,Annual,BR0039, 008,TX-C004-0000114,2026-11-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-158754,Ethan,Jones,Whole Life,Lapsed,2013-03-26,2026-11-30,6149.91,AUD,Annual,BR0050,013,TX-C004-0000115,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-784381,Grace,Martin,Whole Life,Active,2016-04-11,2026-11-30,3598.50,AUD,Quarterly,BR0092,019,TX-C004-0000116,2026-10-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-816955,Arjun,Mokoena,Endowment,Active,2017-04-30,2026-11-30,4589.39,AUD,Annual,BR0107,032,TX-C004-0000117,2026-11-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-143051,Amara,Martin,Group Life,Active,2022-04-04,2026-11-30,4574.59,AUD,Annual,BR0050,038,TX-C004-0000118,2026-10-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-687739,Priya,Singh,Endowment,Lapsed,2020-08-28,2026-11-30,2753.55,AUD,Annual,BR0089,033,TX-C004-0000119,2026-10-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-963948,Aarav,Patel,Whole Life,Active,2016-02-17,2026-11-30,4051.12,AUD,Annual,BR0019,019,TX-C004-0000120,2026-11-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-848251,Mia,Dlamini,Endowment,Active,2012-12-22,2026-11-30,2474.56,AUD,Semi-Annual,BR0006,022,TX-C004-0000121,2026-10-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-868409,Mia,Khan,Whole Life,In Force,2020-03-19,2026-11-30,5393.07,AUD,Annual,BR0028,041,TX-C004-0000122,2026-10-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-567432,Oliver,Khan,Group Life,In Force,2015-01-12,2026-11-30,4913.49,AUD,Quarterly,BR0119,016,TX-C004-0000123,2026-11-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-719218,Isla,Naidoo,Whole Life,Active,2019-05-23,2026-11-30,2872.78,AUD,Annual,BR0001,020,TX-C004-0000124,2026-11-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-787934,Aisha,Brown,Credit Life,Active,2014-01-18,2026-11-30,5377.15,AUD,Quarterly,BR0123,044,TX-C004-0000125,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-946133,Lucas,Patel,Whole Life,Active,2016-02-16,2026-11-30,6495.31,AUD,Monthly,BR0076, 010,TX-C004-0000126,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-756668,Daniel,Mokoena,Credit Life,Paid Up,2016-01-31,2026-11-30,1506.60,AUD,Annual,BR0025,008,TX-C004-0000127,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-671253,Oliver,Clark,Whole Life,Active,2020-02-20,2026-11-30,3472.92,AUD,Quarterly,BR0015,034,TX-C004-0000128,2026-11-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-325103,Grace,Pillay,Group Life,Active,2020-01-20,2026-11-30,7419.78,AUD,Quarterly,BR0094,035,TX-C004-0000129,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-196001,Arjun,Singh,Credit Life,Pending,2020-04-02,2026-11-30,6351.04,AUD,Quarterly,BR0092,018,TX-C004-0000130,2026-10-11,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-337637,Daniel,Smith,Term Life,Active,2018-12-17,2026-11-30,2266.30,AUD,Monthly,BR0105,035,TX-C004-0000131,2026-10-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-307869,Thandi,Mokoena,Group Life,Active,2018-01-11,2026-11-30,3644.87,AUD,Quarterly,BR0148,041,TX-C004-0000132,2026-10-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-651010,Oliver,Dlamini,Group Life,Surrendered,2013-11-08,2026-11-30,471.14,AUD,Semi-Annual,BR0112,017,TX-C004-0000133,2026-10-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-175708,Amara,Adams,Whole Life,Active,2024-03-12,2026-11-30,1853.54,AUD,Semi-Annual,BR0086,014,TX-C004-0000134,2026-10-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-220542,Zara,Naidoo,Credit Life,Active,2020-03-02,2026-11-30,2667.64,AUD,Monthly,BR0003,021,TX-C004-0000135,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-844572,Priya,Clark,Group Life,Active,2020-10-22,2026-11-30,7299.66,AUD,Quarterly,BR0017,040,TX-C004-0000136,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-605055,Ethan,Patel,Whole Life,Active,2017-02-15,2026-11-30,4832.23,AUD,Annual,BR0094,045,TX-C004-0000137,2026-11-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-314769,Ethan,Patel,Group Life,Active,2023-12-27,2026-11-30,5739.10,AUD,Quarterly,BR0136,011,TX-C004-0000138,2026-11-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-823769,Amara,Pillay,Universal Life,Active,2016-03-30,2026-11-30,617.61,AUD,Monthly,BR0009,006,TX-C004-0000139,2026-11-21,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-868012,Amara,Jones,Whole Life,Active,2025-06-02,2026-11-30,3181.15,AUD,Monthly,BR0145,018,TX-C004-0000140,2026-10-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-539354,Aisha,Dlamini,Credit Life,Active,2019-10-30,2026-11-30,2910.42,AUD,Monthly,BR0113,037,TX-C004-0000141,2026-10-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-150978,Priya,Taylor,Endowment,Active,2024-05-13,2026-11-30,4061.88,AUD,Semi-Annual,BR0133,006,TX-C004-0000142,2026-10-28,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-346179,Thandi,Jones,Group Life,Paid Up,2019-03-20,2026-11-30,1000.09,AUD,Annual,BR0104,010,TX-C004-0000143,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-228285,Oliver,Naidoo,Whole Life,In Force,2020-08-16,2026-11-30,3906.24,AUD,Monthly,BR0126,028,TX-C004-0000144,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-485556,Ethan,Dlamini,Whole Life,Active,2019-02-13,2026-11-30,4332.64,AUD,Semi-Annual,BR0132,008,TX-C004-0000145,2026-10-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-528498,Zara,Patel,Endowment,Active,2022-09-13,2026-11-30,5276.74,AUD,Monthly,BR0106,041,TX-C004-0000146,2026-11-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-159103,Oliver,Wilson,Endowment,Active,2011-11-27,2026-11-30,7913.95,AUD,Semi-Annual,BR0139,004,TX-C004-0000147,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-820089,Aisha,Adams,Group Life,Paid Up,2016-07-14,2026-11-30,4119.86,AUD,Quarterly,BR0029,024,TX-C004-0000148,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-275614,Amara,Adams,Group Life,In Force,2020-01-16,2026-11-30,2720.49,AUD,Quarterly,BR0039,022,TX-C004-0000149,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-854424,Priya,Wilson,Term Life,Active,2020-12-07,2026-11-30,5404.53,AUD,Monthly,BR0126,008,TX-C004-0000150,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-804791,Ethan,Dlamini,Term Life,In Force,2017-11-07,2026-11-30,2138.83,AUD,Semi-Annual,BR0024, 035,TX-C004-0000151,2026-11-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-573509,Grace,Smith,Whole Life,Active,2017-10-09,2026-11-30,4718.63,AUD,Semi-Annual,BR0043,028,TX-C004-0000152,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-547004,Isla,Patel,Whole Life,Active,2011-12-31,2026-11-30,5789.97,AUD,Quarterly,BR0002,024,TX-C004-0000153,2026-11-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-699425,Lucas,Chen,Group Life,Active,2021-07-23,2026-11-30,"AUD 5,723.89",AUD,Semi-Annual,BR0076, 013,TX-C004-0000154,2026-11-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-319098,Zara,Smith,Credit Life,Active,2024-05-03,2026-11-30,3537.14,AUD,Annual,BR0061,026,TX-C004-0000155,2026-10-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-968029,Oliver,Naidoo,Term Life,Active,2022-03-22,2026-11-30,6674.24,AUD,Semi-Annual,BR0013,044,TX-C004-0000156,2026-10-08,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-773677,Amara,Mokoena,Universal Life,Surrendered,2012-03-25,2026-11-30,3412.83,AUD,Monthly,BR0010,023,TX-C004-0000157,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-564319,Arjun,Pillay,Credit Life,Active,2011-03-13,2026-11-30,967.18,AUD,Annual,BR0125,014,TX-C004-0000158,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-845430,Aisha,Chen,Whole Life,Active,2011-11-20,2026-11-30,314.60,AUD,Monthly,BR0141,025,TX-C004-0000159,2026-11-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-515303,Noah,Brown,Group Life,Lapsed,2018-11-29,2026-11-30,2315.23,AUD,Semi-Annual,BR0147,033,TX-C004-0000160,2026-10-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377496,Noah,Wilson,Universal Life,Active,2017-12-06,2026-11-30,7460.10,AUD,Monthly,BR0068,011,TX-C004-0000161,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-584190,Lucas,Brown,Whole Life,Lapsed,2024-05-19,2026-11-30,7951.70,AUD,Annual,BR0092,020,TX-C004-0000162,2026-11-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life, C004-930504 ,Daniel,Brown,Endowment,Active,2012-03-16,2026-11-30,373.61,AUD,Quarterly,BR0054,020,TX-C004-0000163,2026-10-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-684293,Mia,Martin,Term Life,In Force,2020-07-28,2026-11-30,5089.03,AUD,Monthly,BR0127,035,TX-C004-0000164,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-335215,Thandi,Martin,Whole Life,Active,2017-02-14,2026-11-30,5561.74,AUD,Quarterly,BR0082,026,TX-C004-0000165,2026-10-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-521978,Noah,Brown,Universal Life,Active,2025-12-19,2026-11-30,7332.64,AUD,Monthly,BR0034,040,TX-C004-0000166,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-847835,Priya,Pillay,Term Life,Active,2019-03-20,2026-11-30,963.69,AUD,Quarterly,BR0081,034,TX-C004-0000167,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-576361,Lucas,Pillay,Term Life,Active,2022-05-18,2026-11-30,6537.43,AUD,Semi-Annual,BR0031,045,TX-C004-0000168,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-924817,Oliver,Pillay,Endowment,Active,2024-08-07,2026-11-30,5560.80,AUD,Annual,BR0043,029,TX-C004-0000169,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-430364,Aisha,Clark,Term Life,In Force,2024-10-29,2026-11-30,5483.72,AUD,Quarterly,BR0124,045,TX-C004-0000170,2026-11-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-450270,Mia,Martin,Group Life,Active,2021-10-25,2026-11-30,7938.85,AUD,Annual,BR0147,044,TX-C004-0000171,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-423817,Thandi,Clark,Whole Life,Lapsed,2022-01-19,2026-11-30,749.10,AUD,Monthly,BR0040,010,TX-C004-0000172,2026-10-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377658,Ethan,Clark,Group Life,In Force,2017-02-17,2026-11-30,5063.21,AUD,Semi-Annual,BR0112,042,TX-C004-0000173,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-273635,Mia,Wilson,Credit Life,Active,2025-06-13,2026-11-30,2373.78,AUD,Semi-Annual,BR0126,013,TX-C004-0000174,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-647410,Ethan,Clark,Whole Life,Paid Up,2023-09-21,2026-11-30,7413.79,AUD,Semi-Annual,BR0044,043,TX-C004-0000175,2026-10-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-395882,Aarav,Chen,Group Life,Active,2017-09-27,2026-11-30,7189.64,AUD,Semi-Annual,BR0069,034,TX-C004-0000176,2026-10-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-764046,Mia,Naidoo,Endowment,Active,2012-12-31,2026-11-30,2725.34,AUD,Semi-Annual,BR0034,020,TX-C004-0000177,2026-11-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-449963,Lucas,,Term Life,Active,2014-12-15,2026-11-30,1542.97,AUD,Quarterly,BR0133,031,TX-C004-0000178,2026-11-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-931331,Grace,Clark,Term Life,Paid Up,2013-11-26,2026-11-30,2347.88,AUD,Monthly,BR0111,010,TX-C004-0000179,2026-11-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-830834,Grace,Smith,Group Life,Active,2018-09-02,2026-11-30,8359.00,AUD,Quarterly,BR0039,017,TX-C004-0000180,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-765990,Aisha,Patel,Universal Life,Active,2018-09-16,2026-11-30,8139.25,AUD,Semi-Annual,BR0031,037,TX-C004-0000181,2026-10-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-159117,Amara,Pillay,Term Life,Paid Up,2013-09-23,2026-11-30,8006.99,AUD,Semi-Annual,BR0032,017,TX-C004-0000182,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-560837,Lucas,Wilson,Credit Life,Active,2020-10-20,2026-11-30,7681.22,AUD,Quarterly,BR0129,040,TX-C004-0000183,2026-11-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-224232,Thandi,Clark,Term Life,Active,2018-02-11,2026-11-30,5476.08,AUD,Semi-Annual,BR0137,041,TX-C004-0000184,2026-11-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-229429,Noah,Jones,Term Life,Active,2015-12-14,2026-11-30,4719.72,AUD,Quarterly,BR0070,024,TX-C004-0000185,2026-10-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-602698,Amara,Clark,Endowment,Lapsed,2012-11-23,2026-11-30,1785.50,AUD,Monthly,BR0019,031,TX-C004-0000186,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-304555,Aisha,Jones,Endowment,Active,2013-04-13,2026-11-30,4941.81,AUD,Quarterly,BR0003,035,TX-C004-0000187,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-425657,Isla,Brown,Credit Life,Lapsed,2024-07-24,2026-11-30,2531.98,AUD,Annual,BR0075,012,TX-C004-0000188,2026-10-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-111463,Lucas,Adams,Group Life,Paid Up,2010-09-29,2026-11-30,6891.41,AUD,Annual,BR0136,042,TX-C004-0000189,2026-10-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-251355,Thandi,Smith,Whole Life,Active,2016-03-13,2026-11-30,2445.89,AUD,Quarterly,BR0036,035,TX-C004-0000190,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-517042,Mia,Naidoo,Universal Life,In Force,2011-11-08,2026-11-30,1023.49,AUD,Quarterly,BR0015,024,TX-C004-0000191,2026-11-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-730980,Isla,Adams,Endowment,Active,2011-05-21,2026-11-30,7861.34,AUD,Semi-Annual,BR0102,041,TX-C004-0000192,2026-10-27,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-775118,Oliver,Singh,Group Life,Lapsed,2024-08-23,2026-11-30,3854.27,AUD,Semi-Annual,BR0028,004,TX-C004-0000193,2026-11-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-536545,Priya,Singh,Whole Life,Paid Up,2017-09-21,2026-11-30,7721.92,AUD,Quarterly,BR0093,040,TX-C004-0000194,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-453413,Liam,Taylor,Universal Life,Lapsed,2012-06-17,2026-11-30,530.32,AUD,Semi-Annual,BR0090,031,TX-C004-0000195,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-596524,Aarav,Pillay,Endowment,Actve,2022-08-12,2026-11-30,7715.12,AUD,Semi-Annual,BR0065,037,TX-C004-0000196,2026-10-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life, C004-460947 ,Aarav,Singh,Endowment,Active,2015-02-15,2026-11-30,8459.52,AUD,Annual,BR0087,037,TX-C004-0000197,2026-10-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-416601,Amara,Naidoo,Whole Life,Active,2021-08-13,2026-11-30,880.35,AUD,Monthly,BR0113,026,TX-C004-0000198,2026-10-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-109339,Priya,Naidoo,Endowment,Paid Up,2015-07-21,2026-11-30,6674.37,AUD,Annual,BR0029,010,TX-C004-0000199,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-904114,Thandi,Jones,Group Life,Active,2023-12-14,2026-11-30,7966.85,AUD,Monthly,BR0065,021,TX-C004-0000200,2026-11-04,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-362121,Daniel,Martin,Credit Life,Active,2019-04-13,2026-11-30,5777.07,AUD,Quarterly,BR0095,043,TX-C004-0000201,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-816099,Priya,Brown,Group Life,Surrendered,2012-04-22,2026-11-30,6157.28,AUD,Semi-Annual,BR0040,030,TX-C004-0000202,2026-11-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-246274,Aisha,Mokoena,Whole Life,Active,2018-12-08,2026-11-30,5507.27,AUD,Monthly,BR0126,038,TX-C004-0000203,2026-11-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-247821,Aisha,Smith,Term Life,In Force,2020-10-15,2026-11-30,6427.90,AUD,Quarterly,BR0034,045,TX-C004-0000204,2026-11-11,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-276383,Aarav,Taylor,Universal Life,Active,2018-11-23,2026-11-30,1073.37,AUD,Annual,BR0122,003,TX-C004-0000205,2026-10-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-277007,Thandi,Dlamini,Whole Life,In Force,2022-10-29,2026-11-30,3572.15,AUD,Annual,BR0045,043,TX-C004-0000206,2026-11-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-868602,Grace,Dlamini,Credit Life,Active,2020-05-06,2026-11-30,4454.03,AUD,Semi-Annual,BR0032,029,TX-C004-0000207,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-199202,Aisha,Adams,Term Life,In Force,2012-05-30,2026-11-30,8190.41,AUD,Annual,BR0096,045,TX-C004-0000208,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-614941,Mia,Mokoena,Endowment,Active,2024-07-10,2026-11-30,7832.89,AUD,Monthly,BR0012,028,TX-C004-0000209,2026-10-04,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-402179,Daniel,Naidoo,Endowment,Active,2013-02-16,2026-11-30,811.53,AUD,Quarterly,BR0140,038,TX-C004-0000210,2026-10-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-722030,Arjun,,Term Life,Active,2010-03-10,2026-11-30,4567.57,AUD,Monthly,BR0066,022,TX-C004-0000211,2026-11-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-533340,Priya,,Group Life,In Force,2025-11-11,2026-11-30,6501.56,AUD,Semi-Annual,BR0029,044,TX-C004-0000212,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-496548,Arjun,Dlamini,Term Life,Surrendered,2016-10-24,2026-11-30,1576.08,AUD,Annual,BR0066,017,TX-C004-0000213,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-722757,Aarav,Patel,Term Life,Surrendered,2018-05-26,2026-11-30,1355.05,AUD,Annual,BR0128,034,TX-C004-0000214,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-303395,Zara,Clark,Endowment,Pending,2023-04-21,2026-11-30,1677.69,AUD,Annual,BR0134,033,TX-C004-0000215,2026-11-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-292314,Noah,Brown,Endowment,Active,2022-05-19,2026-11-30,8224.07,AUD,Monthly,BR0049,019,TX-C004-0000216,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-613212,Aisha,Mokoena,Endowment,Active,2011-11-29,2026-11-30,1575.03,AUD,Monthly,BR0139,017,TX-C004-0000217,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-397799,Liam,Martin,Credit Life,Lapsed,2022-02-25,2026-11-30,1799.07,AUD,Annual,BR0112,023,TX-C004-0000218,2026-10-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-222329,Oliver,Mokoena,Credit Life,Pending,2010-06-24,2026-11-30,3154.88,AUD,Monthly,BR0146,020,TX-C004-0000219,2026-10-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-221590,Grace,Clark,Group Life,Active,2018-12-25,2026-11-30,7031.78,AUD,Monthly,BR0047,029,TX-C004-0000220,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-193516,Isla,Jones,Group Life,Active,2015-10-25,2026-11-30,921.52,AUD,Annual,BR0142,025,TX-C004-0000221,2026-10-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-467505,Thandi,Wilson,Endowment,Paid Up,2025-02-13,2026-11-30,5965.07,AUD,Monthly,BR0064,015,TX-C004-0000222,2026-10-31,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-697426,Arjun,Martin,Group Life,Lapsed,2020-05-10,2026-11-30,7848.26,AUD,Annual,BR0006,024,TX-C004-0000223,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-371098,Grace,Clark,Whole Life,Active,2025-07-10,2026-11-30,4326.03,AUD,Quarterly,BR0142,039,TX-C004-0000224,2026-10-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-467891,Isla,Brown,Whole Life,Active,2010-10-31,2026-11-30,8263.85,AUD,Semi-Annual,BR0066,017,TX-C004-0000225,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-713369,Arjun,Clark,Endowment,Paid Up,2013-07-12,2026-11-30,"AUD 1,398.27",AUD,Annual,BR0094,004,TX-C004-0000226,2026-11-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-462030,Ethan,Khan,Term Life,Active,2016-05-19,2026-11-30,2362.25,AUD,Annual,BR0033,018,TX-C004-0000227,2026-11-19,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-432392,Thandi,Naidoo,Group Life,Active,2010-11-09,2026-11-30,7030.69,AUD,Quarterly,BR0022,024,TX-C004-0000228,2026-10-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-824041,Amara,Dlamini,Endowment,Surrendered,2017-05-29,2026-11-30,7747.01,AUD,Quarterly,BR0041,024,TX-C004-0000229,2026-11-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-235992,Liam,Jones,Whole Life,Active,2018-03-02,2026-11-30,6828.26,AUD,Monthly,BR0042,044,TX-C004-0000230,2026-11-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-529169,Aarav,Chen,Universal Life,Active,2014-12-05,2026-11-30,3965.89,AUD,Annual,BR0014,044,TX-C004-0000231,2026-10-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-378530,Lucas,Brown,Term Life,Active,2019-11-12,2026-11-30,1033.82,AUD,Monthly,BR0008,004,TX-C004-0000232,2026-10-14,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-722071,Thandi,Martin,Whole Life,In Force,2023-07-31,2026-11-30,825.90,AUD,Quarterly,BR0005,002,TX-C004-0000233,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-378012,Amara,Dlamini,Endowment,Active,2014-12-24,2026-11-30,7960.42,AUD,Monthly,BR0010,031,TX-C004-0000234,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-414868,Zara,Jones,Universal Life,Active,2025-05-11,2026-11-30,8252.74,AUD,Monthly,BR0040,005,TX-C004-0000235,2026-10-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-125451,Daniel,Adams,Group Life,Pending,2015-05-05,2026-11-30,4095.16,AUD,Quarterly,BR0085,035,TX-C004-0000236,2026-10-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-106196,Amara,Adams,Whole Life,Active,2013-07-23,2026-11-30,3056.63,AUD,Quarterly,BR0053,010,TX-C004-0000237,2026-11-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-162724,Arjun,Taylor,Universal Life,Pending,2024-07-14,2026-11-30,6491.35,AUD,Annual,BR0051,042,TX-C004-0000238,2026-10-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-912103,Amara,Dlamini,Term Life,Paid Up,2017-02-11,2026-11-30,428.20,AUD,Semi-Annual,BR0016,004,TX-C004-0000239,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-247284,Aisha,Clark,Term Life,Active,2013-09-25,2026-11-30,7914.97,AUD,Quarterly,BR0037,009,TX-C004-0000240,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-757427,Lucas,Dlamini,Whole Life,Active,2022-03-27,2026-11-30,8322.37,AUD,Quarterly,BR0069,026,TX-C004-0000241,2026-11-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-382354,Zara,Martin,Credit Life,Active,2011-11-12,2026-11-30,8498.32,AUD,Monthly,BR0114,037,TX-C004-0000242,2026-10-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-948279,Oliver,Brown,Endowment,Active,2014-05-12,2026-11-30,2156.91,AUD,Quarterly,BR0034,041,TX-C004-0000243,2026-11-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-468603,Amara,Smith,Credit Life,Active,2017-01-10,2026-11-30,4601.67,AUD,Monthly,BR0080,019,TX-C004-0000244,2026-11-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-308628,Aarav,Brown,Whole Life,In Force,2011-05-11,2026-11-30,4535.59,AUD,Annual,BR0038,025,TX-C004-0000245,2026-11-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-555527,Lucas,Taylor,Term Life,Active,2010-01-03,2026-11-30,4821.03,AUD,Annual,BR0032,037,TX-C004-0000246,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-235813,Oliver,Patel,Term Life,Pending,2011-06-01,2026-11-30,2512.43,AUD,Annual,BR0078,002,TX-C004-0000247,2026-11-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-495798,Zara,Singh,Whole Life,In Force,2011-02-14,2026-11-30,6981.34,AUD,Monthly,BR0063,026,TX-C004-0000248,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-607149,Amara,Dlamini,Whole Life,In Force,2012-09-09,2026-11-30,5048.48,AUD,Monthly,BR0126,008,TX-C004-0000249,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-182232,Grace,Patel,Endowment,Lapsed,2025-10-24,2026-11-30,4568.79,AUD,Annual,BR0018,043,TX-C004-0000250,2026-11-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-367611,Mia,Adams,Term Life,Active,2024-05-22,2026-11-30,3598.95,AUD,Quarterly,BR0094,033,TX-C004-0000251,2026-11-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-783058,Grace,Brown,Universal Life,Actve,2013-07-15,2026-11-30,7946.21,AUD,Quarterly,BR0088,026,TX-C004-0000252,2026-11-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-163777,Ethan,Naidoo,Credit Life,Active,2025-01-22,2026-11-30,4985.14,AUD,Monthly,BR0149,012,TX-C004-0000253,2026-10-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-491762,Amara,Brown,Universal Life,Pending,2011-11-25,2026-11-30,8052.43,AUD,Quarterly,BR0097,001,TX-C004-0000254,2026-10-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-357292,Arjun,Khan,Endowment,Active,2022-05-18,2026-11-30,4208.36,AUD,Annual,BR0083,022,TX-C004-0000255,2026-10-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-798090,Liam,Clark,Group Life,Active,2014-11-28,2026-11-30,1606.06,AUD,Quarterly,BR0129,030,TX-C004-0000256,2026-11-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-680697,Mia,Khan,Endowment,Paid Up,2020-01-30,2026-11-30,7509.88,AUD,Semi-Annual,BR0029,018,TX-C004-0000257,2026-10-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-842966,Amara,Naidoo,Whole Life,Paid Up,2012-04-14,2026-11-30,6972.90,AUD,Semi-Annual,BR0003,017,TX-C004-0000258,2026-10-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-750743,Isla,Chen,Whole Life,Pending,2023-06-23,2026-11-30,1636.14,AUD,Quarterly,BR0007,022,TX-C004-0000259,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-701036,Isla,Mokoena,Universal Life,Active,2013-08-08,2026-11-30,1301.89,AUD,Monthly,BR0122,030,TX-C004-0000260,2026-11-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-169956,Noah,Singh,Term Life,Active,2014-03-21,2026-11-30,6222.53,AUD,Monthly,BR0011,008,TX-C004-0000261,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-649322,Aarav,Singh,Group Life,Pending,2011-02-12,2026-11-30,1731.68,AUD,Quarterly,BR0010,011,TX-C004-0000262,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-610932,Zara,Jones,Endowment,Paid Up,2019-10-23,2026-11-30,1328.75,AUD,Annual,BR0033,025,TX-C004-0000263,2026-11-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-223909,Daniel,Smith,Universal Life,Pending,2025-05-07,2026-11-30,2342.31,AUD,Monthly,BR0090,045,TX-C004-0000264,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-928496,Ethan,Brown,Whole Life,Active,2014-09-26,2026-11-30,6567.30,AUD,Semi-Annual,BR0058,007,TX-C004-0000265,2026-11-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310052,Mia,Naidoo,Whole Life,Active,2011-05-22,2026-11-30,1800.63,AUD,Monthly,BR0057,044,TX-C004-0000266,2026-11-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-490258,Thandi,Dlamini,Endowment,Active,2017-02-19,2026-11-30,4927.86,AUD,Quarterly,BR0050,017,TX-C004-0000267,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-514096,Aarav,Adams,Credit Life,Active,2024-05-30,2026-11-30,6119.70,AUD,Monthly,BR0086,004,TX-C004-0000268,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-123332,Zara,Chen,Universal Life,Surrendered,2012-12-26,2026-11-30,5161.46,AUD,Quarterly,BR0008,022,TX-C004-0000269,2026-10-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-366317,Oliver,Smith,Credit Life,Active,2021-10-28,2026-11-30,1787.70,AUD,Quarterly,BR0058,009,TX-C004-0000270,2026-10-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-817726,Grace,Khan,Endowment,Paid Up,2024-07-15,2026-11-30,7911.73,AUD,Quarterly,BR0036,032,TX-C004-0000271,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-330226,Thandi,Clark,Term Life,Active,2022-08-03,2026-11-30,7074.21,AUD,Quarterly,BR0065,042,TX-C004-0000272,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-436240,Arjun,Taylor,Whole Life,Active,2024-12-07,2026-11-30,1912.17,AUD,Semi-Annual,BR0080,009,TX-C004-0000273,2026-11-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-888524,Zara,Adams,Whole Life,Active,2016-01-25,2026-11-30,555.10,AUD,Quarterly,BR0121,039,TX-C004-0000274,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310677,Grace,Clark,Universal Life,Active,2021-04-28,2026-11-30,5150.61,AUD,Monthly,BR0046,001,TX-C004-0000275,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-740838,Aisha,Dlamini,Endowment,Paid Up,2025-05-24,2026-11-30,766.57,AUD,Semi-Annual,BR0087,007,TX-C004-0000276,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-141540,Priya,Adams,Endowment,Surrendered,2019-04-24,2026-11-30,6458.79,AUD,Monthly,BR0007,024,TX-C004-0000277,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-784622,Lucas,Taylor,Universal Life,Paid Up,2015-08-01,2026-11-30,716.78,AUD,Semi-Annual,BR0111,033,,2026-10-05,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-223196,Aisha,Dlamini,Group Life,Active,2016-07-02,2026-11-30,5978.28,AUD,Annual,BR0078,006,TX-C004-0000279,2026-10-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-226676,Thandi,Patel,Term Life,Active,2023-10-23,2026-11-30,4189.69,AUD,Semi-Annual,BR0003,031,TX-C004-0000280,2026-10-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-262590,Priya,Patel,Group Life,In Force,2011-08-12,2026-11-30,950.28,AUD,Semi-Annual,BR0080,023,TX-C004-0000281,2026-11-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-432258,Arjun,Pillay,Group Life,Active,2021-02-04,2026-11-30,1288.57,AUD,Monthly,BR0127,034,TX-C004-0000282,2026-10-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-142703,Lucas,Singh,Credit Life,Active,2024-03-09,2026-11-30,3826.11,AUD,Semi-Annual,BR0084,001,TX-C004-0000283,2026-11-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-302879,Arjun,Brown,Term Life,Active,2021-02-22,2026-11-30,4947.21,AUD,Monthly,BR0131,007,TX-C004-0000284,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-238833,Thandi,Wilson,Group Life,Pending,31/13/2024,2026-11-30,,AUD,Monthly,BR0070,035,TX-C004-0000285,2026-11-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-530647,Mia,Jones,Group Life,Active,2014-09-07,2026-11-30,2662.48,AUD,Quarterly,BR0008,019,TX-C004-0000286,2026-11-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-143735,Oliver,Singh,Endowment,Paid Up,2015-10-10,2026-11-30,1222.13,AUD,Semi-Annual,BR0008,018,TX-C004-0000287,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-512052,Daniel,Patel,Universal Life,Surrendered,2021-05-18,2026-11-30,4367.47,AUD,Semi-Annual,BR0076,035,TX-C004-0000288,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-669423,Amara,Dlamini,Whole Life,Lapsed,2012-11-16,2026-11-30,578.65,AUD,Monthly,BR0146,028,TX-C004-0000289,2026-11-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-328548,Noah,Brown,Endowment,Surrendered,2023-11-08,2026-11-30,1552.27,AUD,Annual,BR0125,036,TX-C004-0000290,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-739740,Lucas,Khan,Group Life,In Force,2015-04-21,2026-11-30,7776.47,AUD,Semi-Annual,BR0102,007,TX-C004-0000291,2026-11-12,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-693391,Aisha,Smith,Endowment,Active,2014-02-03,2026-11-30,5573.80,AUD,Annual,BR0134,018,TX-C004-0000292,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310784,Zara,Naidoo,Group Life,Paid Up,2022-12-28,2026-11-30,7797.84,AUD,Quarterly,BR0149,019,TX-C004-0000293,2026-11-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-576564,Priya,Pillay,Term Life,Active,31/13/2024,2026-11-30,5635.48,AUD,Quarterly,BR0079,026,TX-C004-0000294,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-156959,Daniel,Naidoo,Credit Life,Paid Up,2023-10-03,2026-11-30,5883.29,AUD,Monthly,BR0078,026,TX-C004-0000295,2026-10-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-231785,Grace,Patel,Group Life,Active,2018-04-19,2026-11-30,5579.43,AUD,Annual,BR0107,043,TX-C004-0000296,2026-11-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-133728,Ethan,Dlamini,Endowment,Active,2018-08-22,2026-11-30,7317.41,AUD,Monthly,BR0106,014,TX-C004-0000297,2026-11-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-306326,Arjun,Adams,Group Life,Active,2023-09-20,2026-11-30,5485.28,AUD,Semi-Annual,BR0008,042,TX-C004-0000298,2026-10-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-672127,Noah,Smith,Group Life,In Force,2022-03-27,2026-11-30,7248.16,AUD,Semi-Annual,BR0130,036,TX-C004-0000299,2026-11-15,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-752964,Amara,Naidoo,Term Life,Surrendered,2022-01-20,2026-11-30,7703.19,AUD,Monthly,BR0127,041,TX-C004-0000300,2026-11-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-312245,Isla,Martin,Whole Life,Active,2019-11-09,2026-11-30,"AUD 1,210.80",AUD,Quarterly,BR0094,014,TX-C004-0000301,2026-10-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-188446,Ethan,Patel,Whole Life,Active,2013-02-07,2026-11-30,6430.39,AUD,Semi-Annual,BR0150,025,TX-C004-0000302,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-438481,Zara,Chen,Group Life,Lapsed,2019-03-30,2026-11-30,4089.52,AUD,Quarterly,BR0122,030,TX-C004-0000303,2026-10-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-701504,Aarav,Taylor,Credit Life,Active,2010-11-18,2026-11-30,631.50,AUD,Annual,BR0133,013,TX-C004-0000304,2026-10-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-803455,Liam,Brown,Group Life,Active,2016-12-04,2026-11-30,6917.43,AUD,Annual,BR0008,033,TX-C004-0000305,2026-10-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-365234,Aarav,Taylor,Credit Life,Paid Up,2019-12-09,2026-11-30,5900.87,AUD,Annual,BR0009,044,TX-C004-0000306,2026-11-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-576831,Arjun,Naidoo,Term Life,Active,2018-12-27,2026-11-30,2144.98,AUD,Quarterly,BR0060,040,TX-C004-0000307,2026-10-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-836266,Noah,Naidoo,Whole Life,Paid Up,2016-05-07,2026-11-30,3355.98,AUD,Monthly,BR0093,045,TX-C004-0000308,2026-11-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-940978,Liam,Dlamini,Term Life,Lapsed,2024-02-05,2026-11-30,2025.11,AUD,Semi-Annual,BR0069,020,TX-C004-0000309,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-941108,Daniel,Khan,Term Life,Lapsed,2014-06-22,2026-11-30,2169.54,AUD,Annual,BR0010,026,TX-C004-0000310,2026-11-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-335901,Amara,Smith,Term Life,Active,2023-01-12,2026-11-30,3972.23,AUD,Quarterly,BR0141,007,TX-C004-0000311,2026-10-01,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-145538,Priya,Smith,Term Life,Active,2010-11-10,2026-11-30,8158.82,AUD,Annual,BR0117,017,TX-C004-0000312,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-842887,Daniel,Brown,Credit Life,Active,2011-01-11,2026-11-30,1915.88,AUD,Annual,BR0119,024,TX-C004-0000313,2026-11-20,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-525018,Priya,Wilson,Term Life,Active,2014-07-08,2026-11-30,1021.53,AUD,Monthly,BR0115,002,TX-C004-0000314,2026-11-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-737244,Grace,Mokoena,Universal Life,Lapsed,2016-05-18,2026-11-30,2030.38,AUD,Semi-Annual,BR0101,003,TX-C004-0000315,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-220577,Priya,Smith,Universal Life,Active,2020-10-29,2026-11-30,6616.13,AUD,Quarterly,BR0131,016,TX-C004-0000316,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-435815,Liam,Patel,Whole Life,Active,2016-09-16,2026-11-30,2448.19,AUD,Semi-Annual,BR0140,032,TX-C004-0000317,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-880723,Mia,Pillay,Endowment,Active,2023-09-19,2026-11-30,8360.31,AUD,Monthly,BR0059,019,TX-C004-0000318,2026-10-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-624865,Grace,Khan,Endowment,Active,2018-09-01,2026-11-30,8424.70,AUD,Quarterly,BR0064,006,TX-C004-0000319,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-580184,Priya,Mokoena,Credit Life,Lapsed,2020-07-03,2026-11-30,1093.76,AUD,Semi-Annual,BR0051,026,TX-C004-0000320,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-127743,Aarav,Jones,Whole Life,Active,2021-03-19,2026-11-30,1558.53,AUD,Monthly,BR0114,028,TX-C004-0000321,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-696425,Liam,Smith,Endowment,Active,2025-08-24,2026-11-30,2307.16,AUD,Quarterly,BR0010,023,TX-C004-0000322,2026-11-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-238146,Liam,Patel,Endowment,In Force,2025-06-01,2026-11-30,7318.49,AUD,Monthly,BR0079,017,TX-C004-0000323,2026-11-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-709215,Ethan,Naidoo,Universal Life,In Force,2022-07-04,2026-11-30,1244.05,AUD,Annual,BR0032,031,TX-C004-0000324,2026-11-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-565708,Lucas,Patel,Group Life,Active,2014-05-18,2026-11-30,731.13,AUD,Monthly,BR0009,005,TX-C004-0000325,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-867949,Liam,Pillay,Term Life,Pending,2018-03-01,2026-11-30,3243.30,AUD,Semi-Annual,BR0145,025,TX-C004-0000326,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-473606,Daniel,Chen,Group Life,Pending,2019-02-27,2026-11-30,3786.74,AUD,Annual,BR0104,041,TX-C004-0000327,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-605613,Priya,Jones,Endowment,Active,2015-09-14,2026-11-30,1115.94,AUD,Semi-Annual,BR0118,028,TX-C004-0000328,2026-10-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-752119,Ethan,Clark,Group Life,Active,2016-04-17,2026-11-30,2928.48,AUD,Monthly,BR0083,025,TX-C004-0000329,2026-10-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-153920,Isla,Martin,Endowment,Active,2020-01-27,2026-11-30,4147.14,AUD,Quarterly,BR0107,035,TX-C004-0000330,2026-10-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-183172,Daniel,Adams,Endowment,In Force,2017-08-03,2026-11-30,5768.67,AUD,Semi-Annual,BR0033,027,TX-C004-0000331,2026-10-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-156835,Daniel,Smith,Whole Life,Active,2019-08-17,2026-11-30,5435.04,AUD,Quarterly,BR0004,026,TX-C004-0000332,2026-10-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-120751,Daniel,Singh,Universal Life,Active,2022-08-30,2026-11-30,3300.33,AUD,Quarterly,BR0122,011,TX-C004-0000333,2026-10-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-256305,Liam,Adams,Term Life,Active,2019-11-21,2026-11-30,1706.29,AUD,Annual,BR0006,019,TX-C004-0000334,2026-11-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-401672,Lucas,Naidoo,Credit Life,Active,2015-02-28,2026-11-30,1773.45,AUD,Semi-Annual,BR0085,017,TX-C004-0000335,2026-11-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-400436,Grace,Adams,Term Life,Active,2012-02-13,2026-11-30,6615.41,AUD,Semi-Annual,BR0055,026,TX-C004-0000336,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-582361,Liam,Chen,Group Life,Active,2016-04-19,2026-11-30,4954.76,AUD,Monthly,BR0022,022,TX-C004-0000337,2026-10-31,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-718695,Daniel,Smith,Term Life,Active,2020-08-30,2026-11-30,4672.25,AUD,Annual,BR0079,001,TX-C004-0000338,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-847751,Aarav,Martin,Group Life,Active,2018-04-02,2026-11-30,5017.74,AUD,Semi-Annual,BR0013,007,TX-C004-0000339,2026-10-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-214566,Priya,Taylor,Term Life,Active,2024-02-20,2026-11-30,4239.92,AUD,Annual,BR0140,008,TX-C004-0000340,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-201609,Thandi,Singh,Universal Life,Active,2015-12-12,2026-11-30,4516.11,AUD,Semi-Annual,BR0073,014,TX-C004-0000341,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-492895,Mia,Chen,Group Life,In Force,2016-12-01,2026-11-30,7605.93,AUD,Annual,BR0088,003,TX-C004-0000342,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-755157,Isla,Naidoo,Whole Life,Active,2013-09-18,2026-11-30,"3,409.40",AUD,Monthly,BR0134,026,TX-C004-0000343,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-172830,Amara,Brown,Term Life,Active,2022-02-12,2026-11-30,768.98,AUD,Monthly,BR0002,006,TX-C004-0000344,2026-11-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-623380,Daniel,Singh,Credit Life,Active,2012-05-14,2026-11-30,5624.97,AUD,Annual,BR0139,039,TX-C004-0000345,2026-10-14,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-692297,Oliver,Martin,Group Life,Active,2020-10-07,2026-11-30,2249.79,AUD,Monthly,BR0014,003,TX-C004-0000346,2026-11-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-157085,Priya,Wilson,Credit Life,Active,2013-01-10,2026-11-30,4419.97,AUD,Monthly,BR0101,033,TX-C004-0000347,2026-10-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-224029,Oliver,Martin,Term Life,Lapsed,2015-11-19,2026-11-30,8470.88,AUD,Semi-Annual,BR0070,007,TX-C004-0000348,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-947442,Oliver,Singh,Endowment,Lapsed,2011-05-31,2026-11-30,4558.59,AUD,Annual,BR0079,013,TX-C004-0000349,2026-10-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-399594,Daniel,Khan,Endowment,Active,2016-02-07,2026-11-30,411.42,AUD,Annual,BR0070,042,TX-C004-0000350,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-333037,Priya,Khan,Endowment,Active,2012-11-02,2026-11-30,2043.99,AUD,Semi-Annual,BR0054,004,TX-C004-0000351,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-293876,Ethan,Mokoena,Whole Life,Paid Up,2011-05-01,2026-11-30,4847.83,AUD,Quarterly,BR0099,016,TX-C004-0000352,2026-11-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-205476,Daniel,Chen,Universal Life,Active,2023-08-31,2026-11-30,1686.70,AUD,Annual,BR0041,017,TX-C004-0000353,2026-11-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-621858,Ethan,Jones,Credit Life,Pending,2018-01-21,2026-11-30,2512.98,AUD,Monthly,BR0142,045,TX-C004-0000354,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-498802,Priya,Adams,Term Life,Active,2010-12-08,2026-11-30,3672.68,AUD,Quarterly,BR0082,032,TX-C004-0000355,2026-10-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-696376,Mia,Dlamini,Universal Life,Active,2012-11-09,2026-11-30,1328.12,AUD,Monthly,BR0009,013,TX-C004-0000356,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-868469,Arjun,Singh,Universal Life,Active,2011-03-10,2026-11-30,5772.47,AUD,Quarterly,BR0014,019,TX-C004-0000357,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-212532,Daniel,Khan,Group Life,Active,2016-02-01,2026-11-30,4883.44,AUD,Monthly,BR0113,007,TX-C004-0000358,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-368438,Grace,Martin,Term Life,Active,2025-06-01,2026-11-30,2466.30,AUD,Annual,BR0009,021,TX-C004-0000359,2026-11-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-963554,Ethan,Brown,Endowment,Lapsed,2011-10-07,2026-11-30,1114.56,AUD,Quarterly,BR0017,030,TX-C004-0000360,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-228205,Isla,Taylor,Group Life,Active,2011-09-23,2026-11-30,4889.52,AUD,Monthly,BR0119,032,TX-C004-0000361,2026-11-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-341592,Arjun,Khan,Group Life,Active,2019-06-02,2026-11-30,3686.89,AUD,Annual,BR0108,036,TX-C004-0000362,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-743240,Grace,Wilson,Whole Life,Active,2022-05-27,2026-11-30,4443.29,AUD,Quarterly,BR0057,009,TX-C004-0000363,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-201182,Liam,Smith,Group Life,Surrendered,2013-01-08,2026-11-30,8276.94,AUD,Monthly,BR0011,001,TX-C004-0000364,2026-11-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-295069,Isla,Patel,Term Life,Pending,2021-03-04,2026-11-30,7588.74,AUD,Quarterly,BR0149,016,TX-C004-0000365,2026-10-26,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-548552,Liam,,Universal Life,Active,2020-07-06,2026-11-30,846.75,AUD,Monthly,BR0104,023,TX-C004-0000366,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-226111,Ethan,Clark,Universal Life,Active,2012-11-06,2026-11-30,3600.20,AUD,Annual,BR0048,032,TX-C004-0000367,2026-11-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-228408,Daniel,Mokoena,Credit Life,Active,2023-02-03,2026-11-30,2161.87,AUD,Annual,BR0058,026,TX-C004-0000368,2026-11-19,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-333049,Grace,Dlamini,Credit Life,Active,2018-05-14,2026-11-30,2265.60,AUD,Semi-Annual,BR0070,001,TX-C004-0000369,2026-10-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-283298,Amara,Clark,Term Life,Active,2025-09-08,2026-11-30,2842.20,AUD,Annual,BR0116,015,TX-C004-0000370,2026-10-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-390426,Mia,Naidoo,Endowment,Active,2022-12-26,2026-11-30,1632.02,AUD,Semi-Annual,BR0083,036,TX-C004-0000371,2026-11-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-215756,Lucas,Clark,Endowment,Active,2020-08-09,2026-11-30,5101.78,AUD,Monthly,BR0063,035,TX-C004-0000372,2026-10-05,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-989788,Noah,Dlamini,Term Life,Active,2016-05-31,2026-11-30,7760.44,AUD,Monthly,BR0133,021,TX-C004-0000373,2026-10-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-315576,Priya,Khan,Term Life,Paid Up,2025-03-04,2026-11-30,5484.19,AUD,Semi-Annual,BR0057,017,TX-C004-0000374,2026-11-01,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-172808,Amara,Wilson,Whole Life,Active,2025-09-24,2026-11-30,7958.18,AUD,Semi-Annual,BR0029,034,,2026-10-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-982535,Arjun,Smith,Term Life,Active,2020-09-06,2026-11-30,1737.59,AUD,Monthly,BR0053,010,TX-C004-0000376,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-909801,Ethan,Mokoena,Credit Life,Lapsed,2017-12-26,2026-11-30,6478.24,AUD,Semi-Annual,BR0051,008,TX-C004-0000377,2026-10-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-466083,Arjun,Smith,Endowment,Active,2010-03-09,2026-11-30,6813.47,AUD,Monthly,BR0045,030,TX-C004-0000378,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-882489,Aarav,Taylor,Group Life,Surrendered,2011-12-14,2026-11-30,941.11,AUD,Monthly,BR0103,011,TX-C004-0000379,2026-11-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-650951,Isla,Wilson,Group Life,Active,2016-02-22,2026-11-30,7412.17,AUD,Quarterly,BR0072,015,TX-C004-0000380,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-865071,Arjun,Adams,Credit Life,In Force,2011-02-22,2026-11-30,8317.73,AUD,Semi-Annual,BR0048,044,TX-C004-0000381,2026-10-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-454343,Oliver,Dlamini,Group Life,Actve,2011-11-11,2026-11-30,4369.69,AUD,Annual,BR0102,007,TX-C004-0000382,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-544423,Grace,Dlamini,Credit Life,Active,2023-10-04,2026-11-30,4503.44,AUD,Annual,BR0143,015,TX-C004-0000383,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-917745,Thandi,Dlamini,Term Life,Active,2023-10-15,2026-11-30,1512.72,AUD,Annual,BR0069,036,TX-C004-0000384,2026-11-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-620184,Priya,Mokoena,Endowment,In Force,2025-01-22,2026-11-30,7159.13,AUD,Annual,BR0110,036,TX-C004-0000385,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-844658,Lucas,Adams,Group Life,Active,2014-12-26,2026-11-30,3991.10,AUD,Annual,BR0066,026,TX-C004-0000386,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-552907,Amara,Smith,Term Life,Active,2011-05-11,2026-11-30,7561.19,AUD,Quarterly,BR0076,040,TX-C004-0000387,2026-10-31,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-561414,Amara,Smith,Term Life,Active,2014-11-19,2026-11-30,7039.74,AUD,Monthly,BR0041,023,TX-C004-0000388,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-939789,Oliver,Jones,Group Life,Active,2014-11-01,2026-11-30,3918.47,AUD,Quarterly,BR0059,004,TX-C004-0000389,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-190395,Lucas,Patel,Whole Life,Active,2017-06-27,2026-11-30,8003.49,AUD,Annual,BR0031,030,TX-C004-0000390,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-239547,Aarav,Singh,Term Life,Active,31/13/2024,2026-11-30,6965.56,AUD,Semi-Annual,BR0074,018,TX-C004-0000391,2026-11-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-770231,Arjun,Wilson,Endowment,In Force,31/13/2024,2026-11-30,2326.56,AUD,Annual,BR0089,031,TX-C004-0000392,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-905620,Daniel,Clark,Term Life,Active,2011-01-12,2026-11-30,7802.79,AUD,Semi-Annual,BR0008,024,TX-C004-0000393,2026-11-20,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-727322,Aisha,Chen,Credit Life,Pending,2018-06-02,2026-11-30,8383.89,AUD,Annual,BR0067,010,TX-C004-0000394,2026-10-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-421731,Priya,Brown,Term Life,Surrendered,2020-07-22,2026-11-30,6145.33,AUD,Monthly,BR0075,039,TX-C004-0000395,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-325204,Thandi,Patel,Universal Life,In Force,2019-10-16,2026-11-30,3872.25,AUD,Annual,BR0013,042,TX-C004-0000396,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-313899,Aarav,Taylor,Term Life,Lapsed,2020-10-29,2026-11-30,7802.07,AUD,Monthly,BR0100,034,TX-C004-0000397,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-411107,Mia,Adams,Endowment,Active,2011-07-18,2026-11-30,4940.49,AUD,Annual,BR0027,033,,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-825919,Aarav,Smith,Term Life,Paid Up,2022-12-13,2026-11-30,2846.80,AUD,Monthly,BR0077,017,TX-C004-0000399,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-779964,Lucas,Chen,Whole Life,Surrendered,2025-04-04,2026-11-30,2339.51,AUD,Quarterly,BR0086,018,TX-C004-0000400,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-319802,Grace,Dlamini,Endowment,In Force,2021-07-05,2026-11-30,6000.28,AUD,Monthly,BR0146,018,TX-C004-0000401,2026-10-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-713831,Lucas,Brown,Endowment,Surrendered,2013-10-27,2026-11-30,815.58,AUD,Monthly,BR0028,021,TX-C004-0000402,2026-11-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-826026,Daniel,Chen,Universal Life,In Force,2019-03-17,2026-11-30,2919.72,AUD,Annual,BR0102,008,TX-C004-0000403,2026-10-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-351032,Arjun,Jones,Term Life,Actve,2020-01-30,2026-11-30,7126.64,AUD,Semi-Annual,BR0006,044,TX-C004-0000404,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-830951,Mia,Wilson,Endowment,Active,2018-02-16,2026-11-30,6174.08,AUD,Semi-Annual,BR0118,028,TX-C004-0000405,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-768585,Lucas,Adams,Endowment,Active,2025-11-23,2026-11-30,1437.12,AUD,Annual,BR0006,006,TX-C004-0000406,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-560107,Amara,Naidoo,Credit Life,Active,2015-08-02,2026-11-30,3108.77,AUD,Quarterly,BR0005,015,TX-C004-0000407,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-721459,Daniel,Pillay,Whole Life,Active,2021-06-24,2026-11-30,1745.29,AUD,Annual,BR0059,025,TX-C004-0000408,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-631702,Aisha,Martin,Universal Life,In Force,2015-02-10,2026-11-30,3706.33,AUD,Quarterly,BR0082,010,TX-C004-0000409,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-145878,Daniel,Patel,Universal Life,Active,2025-05-19,2026-11-30,4661.12,AUD,Annual,BR0124,030,TX-C004-0000410,2026-10-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-533593,Daniel,Adams,Endowment,Active,2025-03-17,2026-11-30,4662.14,AUD,Quarterly,BR0108,033,TX-C004-0000411,2026-10-05,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377338,Daniel,Martin,Group Life,Paid Up,2015-12-06,2026-11-30,5358.69,AUD,Annual,BR0133,026,TX-C004-0000412,2026-11-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-307562,Aarav,Mokoena,Group Life,Lapsed,2010-09-17,2026-11-30,346.62,AUD,Annual,BR0043,041,TX-C004-0000413,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-647663,Zara,Adams,Term Life,Pending,2013-05-24,2026-11-30,2743.94,AUD,Monthly,BR0118,004,TX-C004-0000414,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-100786,Daniel,Adams,Credit Life,In Force,2014-02-26,2026-11-30,4429.80,AUD,Annual,BR0016,006,TX-C004-0000415,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-893273,Grace,Taylor,Group Life,Lapsed,2017-03-28,2026-11-30,4894.31,AUD,Annual,BR0149,036,TX-C004-0000416,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-327544,Thandi,Khan,Endowment,In Force,2010-02-18,2026-11-30,1086.36,AUD,Quarterly,BR0013,025,TX-C004-0000417,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-212326,Aisha,Clark,Credit Life,Lapsed,2012-04-13,2026-11-30,8310.30,AUD,Monthly,BR0140,004,TX-C004-0000418,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-116162,Isla,Chen,Group Life,Active,2018-06-20,2026-11-30,1146.95,AUD,Annual,BR0149,025,TX-C004-0000419,2026-10-31,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-385359,Oliver,Singh,Group Life,Pending,2016-05-13,2026-11-30,4909.42,AUD,Quarterly,BR0150,032,TX-C004-0000420,2026-10-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-790201,Ethan,Taylor,Universal Life,Paid Up,2014-03-01,2026-11-30,,AUD,Quarterly,BR0133,034,TX-C004-0000421,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-782887,Priya,Khan,Term Life,Active,2012-12-13,2026-11-30,3086.27,AUD,Semi-Annual,BR0056,040,TX-C004-0000422,2026-11-27,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-971921,Liam,Wilson,Group Life,In Force,2014-04-16,2026-11-30,544.25,AUD,Semi-Annual,BR0084,024,TX-C004-0000423,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-146632,Zara,Wilson,Whole Life,Active,2018-02-12,2026-11-30,8152.23,AUD,Monthly,BR0032,024,TX-C004-0000424,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-138672,Grace,Dlamini,Endowment,Pending,2022-05-24,2026-11-30,4399.90,AUD,Semi-Annual,BR0092,010,TX-C004-0000425,2026-10-01,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-526697,Amara,Adams,Endowment,Active,2025-05-07,2026-11-30,6554.94,AUD,Semi-Annual,BR0081,013,TX-C004-0000426,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-705704,Isla,Smith,Group Life,Active,2010-02-28,2026-11-30,4694.72,AUD,Semi-Annual,BR0052,017,TX-C004-0000427,2026-10-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-597701,Ethan,Brown,Term Life,Active,2020-11-04,2026-11-30,400.34,AUD,Semi-Annual,BR0082,041,TX-C004-0000428,2026-10-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-656722,Lucas,Dlamini,Term Life,Pending,2015-10-08,2026-11-30,1590.67,AUD,Semi-Annual,BR0049,013,TX-C004-0000429,2026-10-26,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-225541,Oliver,Smith,Universal Life,Active,2024-01-18,2026-11-30,6413.68,AUD,Annual,BR0111,018,TX-C004-0000430,2026-11-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-838148,Arjun,Khan,Whole Life,Active,2020-01-07,2026-11-30,3369.81,AUD,Quarterly,BR0019,023,TX-C004-0000431,2026-10-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-819440,Liam,Singh,Term Life,Active,2021-02-25,2026-11-30,5834.04,AUD,Quarterly,BR0095,044,TX-C004-0000432,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-233376,Thandi,Naidoo,Universal Life,Active,2021-03-28,2026-11-30,4124.15,AUD,Quarterly,BR0078,030,TX-C004-0000433,2026-10-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-347747,Noah,Mokoena,Group Life,Paid Up,2019-10-07,2026-11-30,2143.08,AUD,Annual,BR0089,019,TX-C004-0000434,2026-10-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-265769,Aisha,Clark,Group Life,Lapsed,2024-02-19,2026-11-30,5553.99,AUD,Monthly,BR0142,019,TX-C004-0000435,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-999737,Grace,Jones,Endowment,In Force,2010-02-02,2026-11-30,5107.60,AUD,Annual,BR0111,025,TX-C004-0000436,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-200676,Ethan,Patel,Universal Life,Pending,2019-09-15,2026-11-30,8203.25,AUD,Annual,BR0065,018,TX-C004-0000437,2026-10-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-915502,Ethan,Adams,Term Life,Pending,2024-12-22,2026-11-30,6459.01,AUD,Quarterly,BR0131,026,TX-C004-0000438,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-562672,Amara,Brown,Endowment,In Force,2015-04-10,2026-11-30,4424.20,AUD,Quarterly,BR0086,014,TX-C004-0000439,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-637165,Liam,Taylor,Group Life,In Force,2019-06-07,2026-11-30,6989.13,AUD,Quarterly,BR0119,027,TX-C004-0000440,2026-10-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-884829,Grace,Taylor,Whole Life,Lapsed,31/13/2024,2026-11-30,3369.71,AUD,Annual,BR0062,027,TX-C004-0000441,2026-10-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-711702,Grace,Dlamini,Universal Life,In Force,2024-07-07,2026-11-30,3647.60,AUD,Annual,BR0042,007,TX-C004-0000442,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-988179,Grace,Singh,Term Life,Paid Up,2023-07-06,2026-11-30,4172.94,AUD,Annual,BR0014,005,TX-C004-0000443,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-202159,Grace,Chen,Universal Life,Active,2017-12-11,2026-11-30,2317.06,AUD,Semi-Annual,BR0102,026,TX-C004-0000444,2026-11-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-802555,Lucas,Jones,Credit Life,Active,2017-02-26,2026-11-30,4952.87,AUD,Semi-Annual,BR0007,038,TX-C004-0000445,2026-11-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-253762,Arjun,Martin,Group Life,Active,2015-04-20,2026-11-30,5769.92,AUD,Quarterly,BR0095,003,TX-C004-0000446,2026-11-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-805369,Mia,Mokoena,Credit Life,Active,2024-03-23,2026-11-30,1207.07,AUD,Semi-Annual,BR0067,024,TX-C004-0000447,2026-10-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-385885,Noah,Naidoo,Endowment,Active,12/11/2015,2026-11-30,2981.38,AUD,Annual,BR0103,005,TX-C004-0000448,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-738864,Aarav,Mokoena,Credit Life,Active,2015-08-09,2026-11-30,671.70,AUD,Annual,BR0056,020,TX-C004-0000449,2026-10-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-719653,Amara,Smith,Whole Life,Active,2012-01-03,2026-11-30,2159.38,AUD,Annual,BR0133,026,TX-C004-0000450,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-944237,Oliver,Dlamini,Whole Life,Active,2019-11-09,2026-11-30,5485.83,AUD,Monthly,BR0117,025,TX-C004-0000451,2026-11-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-324360,Arjun,Singh,Endowment,Active,2025-08-28,2026-11-30,3328.20,AUD,Annual,BR0036,022,TX-C004-0000452,2026-11-05,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-956836,Arjun,Dlamini,Endowment,Pending,2016-05-04,2026-11-30,4665.63,AUD,Quarterly,BR0131,045,TX-C004-0000453,2026-10-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-526922,Oliver,Jones,Group Life,Active,2025-11-30,2026-11-30,1432.59,AUD,Semi-Annual,BR0111,012,TX-C004-0000454,2026-11-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-766520,Mia,Naidoo,Credit Life,Active,2023-03-07,2026-11-30,7114.31,AUD,Quarterly,BR0131,009,TX-C004-0000455,2026-10-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-927715,Grace,Naidoo,Whole Life,Active,2011-05-10,2026-11-30,954.29,AUD,Annual,BR0037,034,TX-C004-0000456,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-526589,Priya,Clark,Credit Life,Active,2010-01-24,2026-11-30,3015.73,AUD,Quarterly,BR0024,025,TX-C004-0000457,2026-11-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-255172,Aisha,Taylor,Universal Life,Surrendered,2010-04-26,2026-11-30,7744.60,AUD,Semi-Annual,BR0128,007,TX-C004-0000458,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-859889,Aarav,Chen,Credit Life,Active,2020-04-17,2026-11-30,5305.38,AUD,Semi-Annual,BR0132,002,TX-C004-0000459,2026-11-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-257997,Daniel,Singh,Whole Life,Surrendered,2025-07-20,2026-11-30,1273.85,AUD,Annual,BR0006,019,TX-C004-0000460,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-969449,Amara,Taylor,Term Life,In Force,2024-07-02,2026-11-30,8385.41,AUD,Annual,BR0053,036,TX-C004-0000461,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-503676,Ethan,Singh,Universal Life,Paid Up,2013-04-30,2026-11-30,2263.75,AUD,Monthly,BR0091,022,TX-C004-0000462,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-966877,Ethan,Adams,Whole Life,Active,2022-07-05,2026-11-30,4014.68,AUD,Annual,BR0142,013,TX-C004-0000463,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-504018,Aarav,Clark,Whole Life,Paid Up,2017-02-21,2026-11-30,3814.80,AUD,Semi-Annual,BR0122,012,TX-C004-0000464,2026-10-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-693889,Isla,Martin,Credit Life,Active,2014-06-16,2026-11-30,,AUD,Annual,BR0058,010,TX-C004-0000465,2026-10-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-718341,Priya,Jones,Universal Life,Active,2021-09-09,2026-11-30,5361.26,AUD,Semi-Annual,BR0038,001,TX-C004-0000466,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-761832,Noah,Chen,Group Life,Active,2023-10-16,2026-11-30,7159.64,AUD,Annual,BR0056,001,TX-C004-0000467,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-270951,Aisha,Adams,Whole Life,Surrendered,2014-12-24,2026-11-30,4287.30,AUD,Semi-Annual,BR0096,039,TX-C004-0000468,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-403612,Grace,Smith,Universal Life,Active,2020-09-09,2026-11-30,7061.11,AUD,Annual,BR0057,019,TX-C004-0000469,2026-11-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-758291,Isla,Clark,Universal Life,Active,2010-05-26,2026-11-30,756.24,AUD,Semi-Annual,BR0027,038,TX-C004-0000470,2026-11-24,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-844614,Daniel,Singh,Credit Life,Lapsed,2011-08-05,2026-11-30,2013.77,AUD,Quarterly,BR0092,019,TX-C004-0000471,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-224854,Liam,Adams,Universal Life,Active,2025-01-09,2026-11-30,3755.46,AUD,Monthly,BR0117,021,TX-C004-0000472,2026-10-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-698139,Amara,Brown,Credit Life,Active,2015-05-06,2026-11-30,2760.33,AUD,Monthly,BR0039,012,TX-C004-0000473,2026-10-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-296972,Priya,Khan,Universal Life,Active,2024-08-01,2026-11-30,3464.98,AUD,Monthly,BR0122,010,TX-C004-0000474,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-186621,Liam,Naidoo,Credit Life,Active,2010-08-03,2026-11-30,2641.70,AUD,Monthly,BR0102,011,TX-C004-0000475,2026-10-21,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-907061,Ethan,Pillay,Credit Life,In Force,2017-08-08,2026-11-30,1145.13,AUD,Semi-Annual,BR0018,022,TX-C004-0000476,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-442743,Amara,Pillay,Whole Life,Active,2025-06-02,2026-11-30,1619.49,AUD,Semi-Annual,BR0021,040,TX-C004-0000477,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-283143,Ethan,Dlamini,Term Life,Paid Up,2016-08-28,2026-11-30,5796.12,AUD,Quarterly,BR0136,005,TX-C004-0000478,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-950401,Noah,Khan,Endowment,Active,2018-02-21,2026-11-30,5521.22,AUD,Annual,BR0085,038,TX-C004-0000479,2026-11-11,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-222665,Priya,Jones,Credit Life,Active,2013-03-18,2026-11-30,1398.79,AUD,Monthly,BR0040,008,TX-C004-0000480,2026-10-19,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-157946,Ethan,Smith,Whole Life,Lapsed,2011-07-02,2026-11-30,945.78,AUD,Annual,BR0023,023,TX-C004-0000481,2026-11-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-592895,Ethan,Martin,Endowment,Paid Up,2012-05-19,2026-11-30,4274.05,AUD,Quarterly,BR0113,027,TX-C004-0000482,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-720398,Amara,Chen,Term Life,In Force,2023-01-25,2026-11-30,5080.85,AUD,Semi-Annual,BR0020,028,TX-C004-0000483,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-227329,Lucas,Wilson,Credit Life,Pending,2021-11-30,2026-11-30,8114.32,AUD,Annual,BR0097,040,TX-C004-0000484,2026-11-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-473296,Mia,Singh,Whole Life,Active,2011-10-22,2026-11-30,5251.58,AUD,Semi-Annual,BR0146,019,TX-C004-0000485,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-584170,Aarav,Martin,Endowment,Pending,2014-02-27,2026-11-30,993.57,AUD,Annual,BR0111,031,TX-C004-0000486,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-528733,Mia,Chen,Universal Life,Active,2020-03-21,2026-11-30,3406.70,AUD,Monthly,BR0141,031,TX-C004-0000487,2026-10-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-308750,Aisha,Taylor,Group Life,Active,2013-03-29,2026-11-30,4763.95,AUD,Semi-Annual,BR0016,002,TX-C004-0000488,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-285420,Grace,Khan,Group Life,Active,2025-11-13,2026-11-30,6139.85,AUD,Monthly,BR0120,033,TX-C004-0000489,2026-10-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-396702,Noah,Dlamini,Credit Life,Active,2016-10-29,2026-11-30,2015.96,AUD,Quarterly,BR0029,009,TX-C004-0000490,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-566772,Lucas,Smith,Whole Life,Pending,2025-12-28,2026-11-30,7969.45,AUD,Quarterly,BR0054,011,TX-C004-0000491,2026-11-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-638013,Aisha,Jones,Term Life,In Force,2025-03-09,2026-11-30,3664.83,AUD,Annual,BR0010,031,TX-C004-0000492,2026-10-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-686881,Ethan,Singh,Term Life,Active,2024-06-08,2026-11-30,327.76,AUD,Semi-Annual,BR0119,022,TX-C004-0000493,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-660359,Aarav,Clark,Group Life,Active,2021-01-25,2026-11-30,3731.25,AUD,Annual,BR0028,039,TX-C004-0000494,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-764608,Aisha,Wilson,Credit Life,Paid Up,2019-10-06,2026-11-30,1337.46,AUD,Annual,BR0125,024,TX-C004-0000495,2026-11-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-911491,Amara,Martin,Whole Life,Active,2010-05-22,2026-11-30,7227.05,AUD,Monthly,BR0070,019,TX-C004-0000496,2026-10-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-558873,Amara,Khan,Universal Life,Active,2022-08-12,2026-11-30,1962.89,AUD,Quarterly,BR0043,008,TX-C004-0000497,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-992936,Noah,Chen,Credit Life,Active,2011-11-09,2026-11-30,1419.28,AUD,Quarterly,BR0035,031,TX-C004-0000498,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-103309,Amara,Clark,Group Life,Active,12/12/2019,2026-11-30,1927.26,AUD,Monthly,BR0104,006,TX-C004-0000499,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-255745,Noah,Dlamini,Group Life,Active,2011-04-28,2026-11-30,4605.79,AUD,Semi-Annual,BR0052,009,TX-C004-0000500,2026-10-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-153484,Daniel,Pillay,Whole Life,Surrendered,2024-09-09,2026-11-30,8185.39,AUD,Semi-Annual,BR0105,026,TX-C004-0000501,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-110947,Liam,Patel,Endowment,Active,2019-07-19,2026-11-30,3158.04,AUD,Annual,BR0051,001,TX-C004-0000502,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377073,Arjun,Clark,Group Life,Active,2012-09-19,2026-11-30,727.89,AUD,Annual,BR0021,003,TX-C004-0000503,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-762736,Thandi,Patel,Endowment,Lapsed,2021-05-29,2026-11-30,8331.23,AUD,Annual,BR0065, 021,TX-C004-0000504,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-698527,Noah,Smith,Endowment,In Force,2010-12-29,2026-11-30,2492.75,AUD,Annual,BR0140,007,TX-C004-0000505,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-846790,Ethan,Chen,Endowment,Paid Up,2020-04-08,2026-11-30,1318.08,AUD,Monthly,BR0106,026,TX-C004-0000506,2026-11-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-126947,Aisha,Brown,Universal Life,Active,2023-09-25,2026-11-30,2413.14,AUD,Semi-Annual,BR0043,002,TX-C004-0000507,2026-11-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-700870,Isla,Chen,Credit Life,Pending,2010-06-25,2026-11-30,6859.79,AUD,Quarterly,BR0003,028,TX-C004-0000508,2026-11-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-334687,Mia,Taylor,Term Life,In Force,2025-09-16,2026-11-30,5891.10,AUD,Monthly,BR0037,032,TX-C004-0000509,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-109652,Amara,Smith,Term Life,Active,2022-04-16,2026-11-30,5345.53,AUD,Monthly,BR0147,009,TX-C004-0000510,2026-10-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-441810,Amara,Chen,Whole Life,Paid Up,2016-02-03,2026-11-30,3278.21,AUD,Monthly,BR0033,009,TX-C004-0000511,2026-11-15,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-312339,Isla,Mokoena,Whole Life,Active,31/13/2024,2026-11-30,7185.17,AUD,Semi-Annual,BR0007,029,TX-C004-0000512,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-103166,Aisha,Singh,Credit Life,Active,2024-03-06,2026-11-30,5015.93,AUD,Quarterly,BR0070,033,TX-C004-0000513,2026-10-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-282887,Liam,Mokoena,Credit Life,Active,2017-12-10,2026-11-30,4939.13,AUD,Annual,BR0013,009,TX-C004-0000514,2026-10-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-130721,Thandi,Smith,Credit Life,Active,2020-05-30,2026-11-30,8482.10,AUD,Semi-Annual,BR0026,044,TX-C004-0000515,2026-10-01,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-326352,Daniel,Patel,Term Life,Active,2020-12-23,2026-11-30,5352.69,AUD,Quarterly,BR0084,038,TX-C004-0000516,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-454716,Grace,Taylor,Credit Life,Active,2018-06-02,2026-11-30,,AUD,Quarterly,BR0061,004,TX-C004-0000517,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-790244,Daniel,Naidoo,Universal Life,Surrendered,2013-08-28,2026-11-30,4768.21,AUD,Annual,BR0103,028,TX-C004-0000518,2026-10-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-604838,Lucas,Khan,Term Life,Paid Up,31/13/2024,2026-11-30,5980.73,AUD,Quarterly,BR0069,035,TX-C004-0000519,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-208137,Liam,Smith,Whole Life,Active,2015-02-19,2026-11-30,1285.76,AUD,Annual,BR0093,013,TX-C004-0000520,2026-11-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-698258,Liam,Naidoo,Term Life,In Force,2020-02-26,2026-11-30,5784.07,AUD,Semi-Annual,BR0053,004,TX-C004-0000521,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-792511,Thandi,Singh,Endowment,In Force,2011-05-18,2026-11-30,8345.45,AUD,Semi-Annual,BR0091,043,TX-C004-0000522,2026-11-03,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-630213,Grace,Khan,Term Life,Lapsed,2018-09-03,2026-11-30,3756.08,AUD,Semi-Annual,BR0017,029,TX-C004-0000523,2026-11-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-582788,Aarav,Dlamini,Credit Life,Active,2025-12-31,2026-11-30,7065.34,AUD,Annual,BR0100, 004,TX-C004-0000524,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-353851,Aisha,Patel,Term Life,Active,2019-07-12,2026-11-30,1889.25,AUD,Annual,BR0017,038,TX-C004-0000525,2026-10-05,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-806823,Aisha,Brown,Universal Life,Active,2011-09-28,2026-11-30,1421.63,AUD,Semi-Annual,BR0042,005,TX-C004-0000526,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-858409,Aisha,Khan,Group Life,Active,2013-04-17,2026-11-30,8131.29,AUD,Quarterly,BR0143,040,TX-C004-0000527,2026-11-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-484344,Amara,Mokoena,Group Life,Pending,2019-08-18,2026-11-30,3983.27,AUD,Annual,BR0038,016,TX-C004-0000528,2026-11-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-778524,Daniel,Adams,Universal Life,Active,2019-05-08,2026-11-30,2173.25,AUD,Semi-Annual,BR0036,003,TX-C004-0000529,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-489832,Arjun,Naidoo,Endowment,Active,2021-04-24,2026-11-30,8261.99,AUD,Semi-Annual,BR0127,001,TX-C004-0000530,2026-10-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-103827,Arjun,Patel,Term Life,In Force,31/13/2024,2026-11-30,285.95,AUD,Quarterly,BR0007,016,TX-C004-0000531,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-119340,Noah,Martin,Universal Life,Active,2025-07-18,2026-11-30,386.19,AUD,Semi-Annual,BR0074,005,TX-C004-0000532,2026-10-26,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-350884,Daniel,Smith,Universal Life,Active,2016-07-31,2026-11-30,4495.45,AUD,Quarterly,BR0094,044,TX-C004-0000533,2026-10-01,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-369550,Arjun,Brown,Term Life,Pending,2011-10-01,2026-11-30,7304.88,AUD,Quarterly,BR0001,007,TX-C004-0000534,2026-10-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-345878,Zara,Adams,Credit Life,In Force,2023-01-02,2026-11-30,4348.66,AUD,Semi-Annual,BR0106,015,TX-C004-0000535,2026-10-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-641629,Noah,Martin,Group Life,Active,2013-07-30,2026-11-30,699.59,AUD,Annual,BR0100,040,TX-C004-0000536,2026-11-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-939594,Noah,Khan,Group Life,Active,2014-09-25,2026-11-30,409.45,AUD,Semi-Annual,BR0013,029,TX-C004-0000537,2026-11-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-880163,Thandi,Chen,Credit Life,In Force,2020-04-05,2026-11-30,3900.43,AUD,Quarterly,BR0069,013,TX-C004-0000538,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-492844,Daniel,Clark,Credit Life,In Force,2019-12-30,2026-11-30,"7,584.38",AUD,Annual,BR0017,003,TX-C004-0000539,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-580316,Aarav,Dlamini,Term Life,Lapsed,2013-01-12,2026-11-30,8335.12,AUD,Monthly,BR0108,037,TX-C004-0000540,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-554506,Aisha,Wilson,Group Life,Active,2017-01-07,2026-11-30,528.80,AUD,Annual,BR0087,030,TX-C004-0000541,2026-10-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-865994,Zara,Pillay,Term Life,Active,2018-04-14,2026-11-30,5144.86,AUD,Semi-Annual,BR0111,020,TX-C004-0000542,2026-10-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-331376,Ethan,Patel,Universal Life,Paid Up,2013-08-30,2026-11-30,4167.93,AUD,Monthly,BR0026,004,TX-C004-0000543,2026-10-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-877960,Zara,Dlamini,Term Life,Paid Up,2020-12-13,2026-11-30,6496.17,AUD,Annual,BR0080,021,TX-C004-0000544,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-424225,Oliver,Mokoena,Whole Life,Pending,2023-07-04,2026-11-30,,AUD,Monthly,BR0093,010,TX-C004-0000545,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-884316,Lucas,Taylor,Group Life,Active,2014-05-01,2026-11-30,5854.92,AUD,Semi-Annual,BR0144,018,TX-C004-0000546,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-459729,Aisha,Smith,Whole Life,Active,2019-02-02,2026-11-30,7343.77,AUD,Annual,BR0050,037,TX-C004-0000547,2026-11-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-134102,Priya,Brown,Endowment,Lapsed,2013-12-13,2026-11-30,1092.24,AUD,Semi-Annual,BR0133,026,TX-C004-0000548,2026-10-31,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-458846,Thandi,Brown,Credit Life,Active,2019-09-20,2026-11-30,5262.78,AUD,Annual,BR0108,015,TX-C004-0000549,2026-10-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-786580,Thandi,Clark,Credit Life,Actve,2020-09-30,2026-11-30,3691.55,AUD,Semi-Annual,BR0140,023,TX-C004-0000550,2026-10-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-207914,Priya,Brown,Term Life,Active,2014-03-21,2026-11-30,5656.94,AUD,Monthly,BR0118,003,TX-C004-0000551,2026-11-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-912076,Aarav,Mokoena,Credit Life,Pending,2014-07-11,2026-11-30,1804.52,AUD,Semi-Annual,BR0138, 031,TX-C004-0000552,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-331761,Priya,Naidoo,Credit Life,Surrendered,2011-08-05,2026-11-30,1956.75,AUD,Monthly,BR0082,007,TX-C004-0000553,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-122087,Thandi,Dlamini,Group Life,Pending,2021-06-21,2026-11-30,510.73,AUD,Semi-Annual,BR0105,024,TX-C004-0000554,2026-10-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-495822,Daniel,Chen,Term Life,Active,2010-11-16,2026-11-30,,AUD,Semi-Annual,BR0082,027,TX-C004-0000555,2026-10-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-573790,Liam,Taylor,Term Life,Active,2014-11-26,2026-11-30,8112.25,AUD,Monthly,BR0129,023,TX-C004-0000556,2026-10-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-107925,Priya,Wilson,Group Life,Active,2018-02-09,2026-11-30,6362.39,AUD,Annual,BR0088,019,TX-C004-0000557,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-581708,Priya,Naidoo,Credit Life,Lapsed,2018-11-05,2026-11-30,6459.07,AUD,Annual,BR0004,008,TX-C004-0000558,2026-10-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-279853,Aisha,Martin,Group Life,Active,2016-05-20,2026-11-30,2882.38,AUD,Annual,BR0076,002,TX-C004-0000559,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-399496,Ethan,Dlamini,Group Life,Lapsed,2015-03-11,2026-11-30,3387.55,AUD,Semi-Annual,BR0121,040,TX-C004-0000560,2026-11-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-427084,Noah,Smith,Endowment,Pending,2018-08-09,2026-11-30,326.56,AUD,Annual,BR0086,028,TX-C004-0000561,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-987063,Aisha,Singh,Whole Life,Active,2014-05-30,2026-11-30,2711.45,AUD,Semi-Annual,BR0086,027,TX-C004-0000562,2026-11-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-809157,Priya,Brown,Term Life,Paid Up,2011-10-13,2026-11-30,4104.60,AUD,Quarterly,BR0016,011,TX-C004-0000563,2026-11-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-168549,Arjun,Naidoo,Term Life,Surrendered,2012-02-15,2026-11-30,2027.62,AUD,Monthly,BR0135,038,TX-C004-0000564,2026-10-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-992216,Arjun,Smith,Credit Life,Lapsed,2013-04-29,2026-11-30,4882.08,AUD,Annual,BR0091,015,TX-C004-0000565,2026-11-03,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-281888,Grace,Wilson,Group Life,Active,2016-12-16,2026-11-30,5676.16,AUD,Quarterly,BR0015,029,TX-C004-0000566,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-350589,Lucas,Brown,Credit Life,Lapsed,2016-02-13,2026-11-30,1415.43,AUD,Semi-Annual,BR0057,016,TX-C004-0000567,2026-10-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-804018,Grace,Clark,Universal Life,Active,2015-04-24,2026-11-30,2605.44,AUD,Monthly,BR0032,029,TX-C004-0000568,2026-11-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-357043,Ethan,Clark,Whole Life,Active,2024-06-06,2026-11-30,7929.97,AUD,Quarterly,BR0080,037,TX-C004-0000569,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-198491,Priya,Pillay,Universal Life,Active,2019-08-21,2026-11-30,2026.69,AUD,Quarterly,BR0021,004,TX-C004-0000570,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-638220,Noah,Chen,Term Life,Lapsed,2010-12-05,2026-11-30,7274.47,AUD,Annual,BR0007,033,TX-C004-0000571,2026-10-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-120698,Thandi,Khan,Credit Life,Active,2011-02-08,2026-11-30,,AUD,Semi-Annual,BR0056,031,TX-C004-0000572,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-524271,Isla,Pillay,Credit Life,Active,2014-08-09,2026-11-30,5130.60,AUD,Monthly,BR0062,031,TX-C004-0000573,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-338579,Liam,Naidoo,Whole Life,Active,2017-06-02,2026-11-30,2238.78,AUD,Semi-Annual,BR0030,002,TX-C004-0000574,2026-10-14,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life, C004-942174 ,Thandi,Khan,Endowment,Active,2025-06-28,2026-11-30,6250.92,AUD,Annual,BR0105,005,TX-C004-0000575,2026-11-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-958797,Noah,Jones,Credit Life,In Force,2020-01-18,2026-11-30,3280.92,AUD,Semi-Annual,BR0119,009,TX-C004-0000576,2026-11-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-606228,Thandi,Naidoo,Endowment,Lapsed,2011-04-04,2026-11-30,5053.00,AUD,Annual,BR0012,006,TX-C004-0000577,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-850290,Arjun,Pillay,Group Life,In Force,2021-07-24,2026-11-30,2489.57,AUD,Annual,BR0096,017,TX-C004-0000578,2026-10-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-405902,Oliver,Khan,Universal Life,Active,2025-08-08,2026-11-30,8369.64,AUD,Quarterly,BR0040,011,TX-C004-0000579,2026-10-31,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-200079,Lucas,Patel,Group Life,Active,2025-03-02,2026-11-30,2924.61,AUD,Annual,BR0101,005,TX-C004-0000580,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-576761,Priya,Clark,Term Life,Active,2016-05-11,2026-11-30,5654.21,AUD,Quarterly,BR0003,036,TX-C004-0000581,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-995148,Amara,Chen,Credit Life,In Force,2013-11-17,2026-11-30,2294.38,AUD,Annual,BR0048,039,TX-C004-0000582,2026-11-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-123908,Oliver,Jones,Credit Life,Lapsed,2022-06-18,2026-11-30,1079.60,AUD,Annual,BR0056,036,TX-C004-0000583,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-930018,Lucas,Smith,Whole Life,Active,2023-05-29,2026-11-30,1094.11,AUD,Monthly,BR0130,020,TX-C004-0000584,2026-11-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-395606,Isla,Pillay,Endowment,Pending,2024-09-26,2026-11-30,402.32,AUD,Monthly,BR0022,024,TX-C004-0000585,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-430159,Lucas,Dlamini,Group Life,Paid Up,2020-05-16,2026-11-30,6340.36,AUD,Quarterly,BR0086,018,TX-C004-0000586,2026-10-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-790316,Priya,Chen,Group Life,Paid Up,2013-11-30,2026-11-30,1938.52,AUD,Monthly,BR0105,023,TX-C004-0000587,2026-11-28,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-588809,Isla,Smith,Endowment,Active,2021-12-01,2026-11-30,2755.21,AUD,Quarterly,BR0021,040,TX-C004-0000588,2026-10-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-286800,Zara,Smith,Universal Life,Pending,2022-07-19,2026-11-30,6757.65,AUD,Annual,BR0003,007,TX-C004-0000589,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-422675,Arjun,Smith,Term Life,In Force,2018-09-18,2026-11-30,7221.58,AUD,Annual,BR0107,028,TX-C004-0000590,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-315405,Aarav,Dlamini,Credit Life,Active,2025-05-25,2026-11-30,8032.08,AUD,Quarterly,BR0048,043,TX-C004-0000591,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-239627,Isla,Patel,Endowment,Active,2020-04-08,2026-11-30,5482.89,AUD,Semi-Annual,BR0010,026,TX-C004-0000592,2026-11-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-656608,Priya,Pillay,Group Life,Active,31/13/2024,2026-11-30,6328.33,AUD,Quarterly,BR0046,024,TX-C004-0000593,2026-10-12,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-265846,Lucas,Singh,Group Life,Active,2010-08-02,2026-11-30,,AUD,Quarterly,BR0110,043,TX-C004-0000594,2026-10-15,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-867926,Priya,Mokoena,Credit Life,Active,2024-11-13,2026-11-30,1957.32,AUD,Monthly,BR0146,002,TX-C004-0000595,2026-10-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-829738,Aarav,Taylor,Endowment,Active,2018-05-18,2026-11-30,7484.53,AUD,Semi-Annual,BR0062,007,TX-C004-0000596,2026-11-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-515170,Grace,Khan,Universal Life,In Force,2023-11-04,2026-11-30,7347.44,AUD,Monthly,BR0098,010,TX-C004-0000597,2026-11-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-741677,Liam,Dlamini,Universal Life,Active,2015-10-24,2026-11-30,5441.62,AUD,Annual,BR0072,016,TX-C004-0000598,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-252079,Grace,Chen,Term Life,Paid Up,2022-04-25,2026-11-30,5332.07,AUD,Monthly,BR0131,025,TX-C004-0000599,2026-11-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-593576,Thandi,Mokoena,Group Life,In Force,2015-07-31,2026-11-30,1889.53,AUD,Monthly,BR0036,017,TX-C004-0000600,2026-10-20,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-573481,Daniel,Adams,Term Life,Active,2015-09-25,2026-11-30,4187.12,AUD,Monthly,BR0105,005,TX-C004-0000601,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-309129,Aisha,Wilson,Universal Life,Lapsed,2025-05-25,2026-11-30,7797.68,AUD,Monthly,BR0027,010,TX-C004-0000602,2026-11-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-706297,Liam,Martin,Credit Life,Active,2019-10-29,2026-11-30,1785.75,AUD,Quarterly,BR0027,035,TX-C004-0000603,2026-11-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-897881,Noah,Jones,Term Life,Pending,2019-08-29,2026-11-30,2045.35,AUD,Semi-Annual,BR0081,031,TX-C004-0000604,2026-10-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-975528,Amara,Patel,Whole Life,Pending,2011-10-28,2026-11-30,5960.77,AUD,Annual,BR0075,038,TX-C004-0000605,2026-11-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-684249,Mia,Pillay,Group Life,Active,2025-07-02,2026-11-30,1549.10,AUD,Annual,BR0136,030,TX-C004-0000606,2026-10-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-558279,Priya,Dlamini,Endowment,Lapsed,2015-09-28,2026-11-30,7464.17,AUD,Semi-Annual,BR0117, 003,TX-C004-0000607,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-209485,Lucas,Chen,Universal Life,Active,2012-12-30,2026-11-30,2287.76,AUD,Monthly,BR0068,005,TX-C004-0000608,2026-11-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-195897,Thandi,Pillay,Term Life,Paid Up,2025-04-14,2026-11-30,7751.17,AUD,Annual,BR0123,009,TX-C004-0000609,2026-11-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-177758,Arjun,Pillay,Universal Life,Active,2016-12-11,2026-11-30,7328.93,AUD,Quarterly,BR0056,025,TX-C004-0000610,2026-11-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-975334,Thandi,Martin,Whole Life,In Force,2012-04-11,2026-11-30,5708.42,AUD,Annual,BR0071,022,TX-C004-0000611,2026-10-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-978467,Lucas,Martin,Credit Life,In Force,2012-04-18,2026-11-30,1365.46,AUD,Semi-Annual,BR0031,037,TX-C004-0000612,2026-11-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-392382,Aarav,Chen,Universal Life,Active,2023-03-12,2026-11-30,7155.30,AUD,Annual,BR0139,031,TX-C004-0000613,2026-11-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-674097,Priya,Patel,Universal Life,Active,2024-07-29,2026-11-30,3040.37,AUD,Monthly,BR0086,031,TX-C004-0000614,2026-10-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-778442,Arjun,Pillay,Universal Life,Active,2023-07-11,2026-11-30,1177.51,AUD,Monthly,BR0074,014,TX-C004-0000615,2026-11-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-439244,Zara,Chen,Endowment,Active,2013-09-09,2026-11-30,1754.71,AUD,Quarterly,BR0021,040,TX-C004-0000616,2026-10-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-294854,Grace,Mokoena,Universal Life,Active,2021-11-24,2026-11-30,8385.69,AUD,Quarterly,BR0021,045,TX-C004-0000617,2026-11-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-642607,Amara,Adams,Endowment,Active,2025-01-23,2026-11-30,4958.53,AUD,Semi-Annual,BR0085,037,TX-C004-0000618,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-802812,Aarav,Singh,Universal Life,Active,2014-02-26,2026-11-30,3197.31,AUD,Monthly,BR0113,028,TX-C004-0000619,2026-10-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-578364,Aarav,Brown,Whole Life,Lapsed,2020-05-19,2026-11-30,851.17,AUD,Semi-Annual,BR0126,024,TX-C004-0000620,2026-11-16,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-730491,Oliver,Mokoena,Credit Life,Pending,2024-01-11,2026-11-30,4194.00,AUD,Monthly,BR0075,029,TX-C004-0000621,2026-10-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-942186,Aisha,Wilson,Universal Life,Lapsed,2014-01-01,2026-11-30,5910.79,AUD,Monthly,BR0081,003,TX-C004-0000622,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-239124,Noah,Khan,Universal Life,Active,2016-12-17,2026-11-30,944.56,AUD,Quarterly,BR0025,035,TX-C004-0000623,2026-10-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-927638,Aisha,Jones,Credit Life,Pending,2019-07-15,2026-11-30,6111.98,AUD,Semi-Annual,BR0133,029,TX-C004-0000624,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-905315,Lucas,Adams,Universal Life,Active,2021-12-31,2026-11-30,4557.60,AUD,Quarterly,BR0018,027,TX-C004-0000625,2026-10-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-367405,Amara,Clark,Credit Life,Active,2010-03-04,2026-11-30,5521.71,AUD,Quarterly,BR0108,032,TX-C004-0000626,2026-10-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-407424,Daniel,Clark,Term Life,Pending,2011-10-17,2026-11-30,3174.83,AUD,Monthly,BR0057,035,TX-C004-0000627,2026-11-25,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-134429,Daniel,Khan,Credit Life,Active,2014-12-27,2026-11-30,4076.93,AUD,Semi-Annual,BR0140,042,TX-C004-0000628,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-989458,Thandi,Singh,Endowment,Active,2013-03-04,2026-11-30,2503.54,AUD,Annual,BR0116,017,TX-C004-0000629,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-439306,Noah,Mokoena,Endowment,Active,14/12/2018,2026-11-30,6759.38,AUD,Annual,BR0131,006,TX-C004-0000630,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-961672,Thandi,Patel,Universal Life,Active,2016-05-22,2026-11-30,2376.44,AUD,Quarterly,BR0097,018,TX-C004-0000631,2026-11-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-756957,Daniel,Adams,Group Life,Active,2014-03-02,2026-11-30,957.98,AUD,Quarterly,BR0030,017,TX-C004-0000632,2026-10-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-164085,Mia,Pillay,Whole Life,Pending,2023-09-16,2026-11-30,1463.92,AUD,Monthly,BR0093,017,TX-C004-0000633,2026-11-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-190955,Grace,Pillay,Whole Life,Active,2017-04-07,2026-11-30,605.40,AUD,Semi-Annual,BR0147, 024,TX-C004-0000634,2026-10-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-477792,Lucas,Jones,Whole Life,Active,2019-09-10,2026-11-30,8438.92,AUD,Semi-Annual,BR0132,001,TX-C004-0000635,2026-11-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-610800,Oliver,Dlamini,Credit Life,Lapsed,2014-10-22,2026-11-30,5621.94,AUD,Quarterly,BR0070, 037,TX-C004-0000636,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-657242,Mia,Adams,Group Life,Active,2019-10-12,2026-11-30,2851.20,AUD,Semi-Annual,BR0121,022,TX-C004-0000637,2026-11-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-756355,Lucas,Brown,Whole Life,In Force,2014-08-05,2026-11-30,7091.55,AUD,Monthly,BR0056,006,TX-C004-0000638,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-547611,Arjun,Smith,Group Life,Active,2017-06-08,2026-11-30,3107.29,AUD,Quarterly,BR0134,010,TX-C004-0000639,2026-10-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-537289,Liam,Khan,Universal Life,Active,2018-03-08,2026-11-30,442.36,AUD,Monthly,BR0022,033,TX-C004-0000640,2026-10-28,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-630300,Amara,Singh,Credit Life,Lapsed,2022-05-20,2026-11-30,1316.04,AUD,Semi-Annual,BR0118,021,TX-C004-0000641,2026-11-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310065,Lucas,Brown,Universal Life,Active,2017-11-01,2026-11-30,1853.29,AUD,Quarterly,BR0055,025,TX-C004-0000642,2026-10-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-743689,Arjun,Dlamini,Endowment,Active,2021-09-23,2026-11-30,6398.15,AUD,Monthly,BR0136,045,TX-C004-0000643,2026-11-13,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-176603,Lucas,Jones,Universal Life,Lapsed,2020-05-16,2026-11-30,1931.69,AUD,Annual,BR0066,007,TX-C004-0000644,2026-11-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-128379,Lucas,Khan,Group Life,Active,2011-01-25,2026-11-30,4656.81,AUD,Annual,BR0011,017,TX-C004-0000645,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-316342,Mia,Jones,Universal Life,Paid Up,2018-03-10,2026-11-30,4936.65,AUD,Annual,BR0121,028,TX-C004-0000646,2026-10-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-394671,Isla,Chen,Group Life,Active,2025-12-26,2026-11-30,7738.45,AUD,Semi-Annual,BR0038,004,TX-C004-0000647,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-293236,Aisha,Naidoo,Universal Life,Active,2013-07-19,2026-11-30,5601.25,AUD,Monthly,BR0104,029,TX-C004-0000648,2026-10-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-952326,Lucas,Naidoo,Endowment,Active,2010-11-15,2026-11-30,2448.97,AUD,Annual,BR0142,008,TX-C004-0000649,2026-11-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-572412,Lucas,Jones,Credit Life,Active,2012-12-07,2026-11-30,4363.96,AUD,Semi-Annual,BR0058,021,TX-C004-0000650,2026-10-08,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-584543,Ethan,Adams,Credit Life,Active,2012-07-16,2026-11-30,5012.15,AUD,Semi-Annual,BR0059,001,TX-C004-0000651,2026-10-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-458382,Isla,Mokoena,Endowment,Active,2021-11-14,2026-11-30,2483.14,AUD,Semi-Annual,BR0113,012,TX-C004-0000652,2026-10-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-753247,Lucas,Dlamini,Universal Life,In Force,2019-02-15,2026-11-30,5174.14,AUD,Annual,BR0109,015,,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-894778,Thandi,Dlamini,Whole Life,Active,19/11/2013,2026-11-30,703.32,AUD,Quarterly,BR0034,013,TX-C004-0000654,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-636028,Mia,Wilson,Whole Life,Active,2011-09-09,2026-11-30,7374.74,AUD,Annual,BR0071,005,TX-C004-0000655,2026-10-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-718818,Zara,Dlamini,Term Life,In Force,2021-04-04,2026-11-30,1753.91,AUD,Monthly,BR0034,005,TX-C004-0000656,2026-11-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-468782,Ethan,Smith,Term Life,Pending,2025-08-19,2026-11-30,658.22,AUD,Semi-Annual,BR0131,020,TX-C004-0000657,2026-10-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-949476,Daniel,Mokoena,Group Life,Active,2012-08-03,2026-11-30,5036.65,AUD,Annual,BR0010,010,TX-C004-0000658,2026-10-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-782365,Daniel,Naidoo,Whole Life,Paid Up,2014-10-15,2026-11-30,2934.79,AUD,Annual,BR0117,030,TX-C004-0000659,2026-10-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-599246,Priya,Martin,Universal Life,Lapsed,2015-09-11,2026-11-30,7315.83,AUD,Monthly,BR0117,044,TX-C004-0000660,2026-11-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-467731,Aarav,Pillay,Credit Life,Active,2019-07-26,2026-11-30,2671.46,AUD,Semi-Annual,BR0032,003,TX-C004-0000661,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-769452,Aisha,Dlamini,Term Life,Paid Up,2013-12-15,2026-11-30,7081.13,AUD,Monthly,BR0017,008,TX-C004-0000662,2026-10-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-298034,Lucas,Jones,Whole Life,In Force,2018-08-09,2026-11-30,5580.47,AUD,Quarterly,BR0006,035,TX-C004-0000663,2026-10-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-651255,Lucas,Taylor,Group Life,Active,2011-08-22,2026-11-30,4103.65,AUD,Semi-Annual,BR0133,012,TX-C004-0000664,2026-10-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-589275,Aarav,Chen,Endowment,Surrendered,2020-01-31,2026-11-30,7960.08,AUD,Annual,BR0127,013,TX-C004-0000665,2026-11-04,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-736256,Aarav,Adams,Group Life,Active,2011-06-20,2026-11-30,5843.56,AUD,Annual,BR0146,041,TX-C004-0000666,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-733365,Oliver,Wilson,Universal Life,In Force,2017-08-16,2026-11-30,6208.77,AUD,Monthly,BR0137,035,TX-C004-0000667,2026-11-20,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-482155,Mia,Martin,Whole Life,Paid Up,2013-03-08,2026-11-30,6709.73,AUD,Monthly,BR0139,011,TX-C004-0000668,2026-10-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-664988,Thandi,Clark,Endowment,Active,2013-12-25,2026-11-30,1873.12,AUD,Semi-Annual,BR0080,045,TX-C004-0000669,2026-10-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-780551,Zara,Khan,Endowment,Paid Up,2014-11-25,2026-11-30,7005.50,AUD,Monthly,BR0017,029,TX-C004-0000670,2026-10-22,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-698668,Mia,Pillay,Endowment,Pending,2015-03-28,2026-11-30,6870.92,AUD,Monthly,BR0146,029,TX-C004-0000671,2026-10-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-300971,Oliver,Taylor,Universal Life,Active,2019-03-01,2026-11-30,5418.45,AUD,Annual,BR0070,017,TX-C004-0000672,2026-11-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-864796,Lucas,Patel,Endowment,Lapsed,14/07/2020,2026-11-30,1898.90,AUD,Quarterly,BR0143,025,TX-C004-0000673,2026-11-05,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-759718,Priya,Chen,Term Life,In Force,2021-02-18,2026-11-30,5139.52,AUD,Quarterly,BR0103,017,TX-C004-0000674,2026-10-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-886235,Ethan,Dlamini,Whole Life,Pending,31/13/2024,2026-11-30,1559.42,AUD,Quarterly,BR0125,040,TX-C004-0000675,2026-10-02,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-135087,Liam,Patel,Term Life,Active,2025-06-22,2026-11-30,6458.42,AUD,Quarterly,BR0107,020,TX-C004-0000676,2026-11-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-784113,Lucas,Dlamini,Whole Life,Active,2019-08-27,2026-11-30,5230.68,AUD,Quarterly,BR0147,018,TX-C004-0000677,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-966659,Oliver,Chen,Credit Life,Active,2010-12-31,2026-11-30,6233.53,AUD,Monthly,BR0019,004,TX-C004-0000678,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-274891,Thandi,Naidoo,Group Life,Paid Up,2017-05-22,2026-11-30,5316.59,AUD,Annual,BR0050,013,TX-C004-0000679,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-682533,Lucas,Dlamini,Universal Life,Actve,2025-10-11,2026-11-30,8008.23,AUD,Quarterly,BR0100,026,TX-C004-0000680,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-221798,Aarav,Smith,Universal Life,Surrendered,2017-08-06,2026-11-30,"AUD 4,378.77",AUD,Annual,BR0068,045,TX-C004-0000681,2026-11-05,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-582419,Amara,Clark,Endowment,Active,2023-02-12,2026-11-30,3076.49,AUD,Semi-Annual,BR0099,028,TX-C004-0000682,2026-10-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-399585,Priya,Martin,Group Life,Active,2014-04-04,2026-11-30,3155.81,AUD,Semi-Annual,BR0010,002,TX-C004-0000683,2026-11-12,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-350582,Arjun,Smith,Universal Life,Active,2021-10-21,2026-11-30,6158.16,AUD,Semi-Annual,BR0073,020,TX-C004-0000684,2026-10-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life, C004-917020 ,Lucas,Mokoena,Credit Life,Lapsed,2021-10-24,2026-11-30,8116.96,AUD,Monthly,BR0125,028,TX-C004-0000685,2026-10-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-203052,Liam,Taylor,Endowment,Active,2023-11-19,2026-11-30,7849.45,AUD,Semi-Annual,BR0079,010,TX-C004-0000686,2026-11-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-297437,Zara,Khan,Endowment,Active,2024-06-23,2026-11-30,6586.08,AUD,Semi-Annual,BR0026,036,TX-C004-0000687,2026-11-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-552098,Ethan,Khan,Credit Life,In Force,2022-11-29,2026-11-30,4968.10,AUD,Semi-Annual,BR0122,017,TX-C004-0000688,2026-10-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-596254,Aarav,Khan,Whole Life,Active,2023-07-10,2026-11-30,5244.40,AUD,Semi-Annual,BR0048,018,TX-C004-0000689,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-911012,Thandi,Khan,Credit Life,Lapsed,2022-10-15,2026-11-30,2115.17,AUD,Annual,BR0145,014,TX-C004-0000690,2026-10-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-307334,Ethan,Jones,Universal Life,Lapsed,2010-03-03,2026-11-30,3572.31,AUD,Monthly,BR0022,005,TX-C004-0000691,2026-10-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-618289,Arjun,Jones,Universal Life,Active,2011-01-06,2026-11-30,8309.18,AUD,Annual,BR0132,043,TX-C004-0000692,2026-10-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-485024,Mia,Brown,Group Life,Active,2017-02-18,2026-11-30,2882.88,AUD,Semi-Annual,BR0108,009,TX-C004-0000693,2026-10-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-738261,Mia,Martin,Whole Life,Active,2019-04-18,2026-11-30,4775.00,AUD,Quarterly,BR0094,005,TX-C004-0000694,2026-10-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-988555,Ethan,Khan,Universal Life,Active,2021-11-14,2026-11-30,,AUD,Annual,BR0086,025,TX-C004-0000695,2026-10-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-313207,Isla,Khan,Whole Life,Active,2013-09-12,2026-11-30,2059.33,AUD,Semi-Annual,BR0113,044,TX-C004-0000696,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-804499,Daniel,Pillay,Credit Life,Lapsed,2022-05-01,2026-11-30,619.45,AUD,Quarterly,BR0124,032,TX-C004-0000697,2026-10-31,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-470922,Zara,Patel,Credit Life,Surrendered,2015-06-15,2026-11-30,1494.68,AUD,Annual,BR0026,038,TX-C004-0000698,2026-10-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-883097,Arjun,Patel,Endowment,Active,2021-05-25,2026-11-30,6181.27,AUD,Annual,BR0136,029,TX-C004-0000699,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-713589,Thandi,Jones,Whole Life,Active,2023-01-22,2026-11-30,7656.81,AUD,Semi-Annual,BR0054,016,TX-C004-0000700,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-606524,Arjun,Taylor,Universal Life,Active,2011-12-11,2026-11-30,4932.39,AUD,Annual,BR0112,021,TX-C004-0000701,2026-10-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-512476,Daniel,Wilson,Group Life,Lapsed,2013-11-22,2026-11-30,6549.23,AUD,Quarterly,BR0150,034,TX-C004-0000702,2026-10-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-502662,Daniel,Taylor,Endowment,Active,2021-08-23,2026-11-30,2513.08,AUD,Annual,BR0122,017,TX-C004-0000703,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-416591,Thandi,Singh,Whole Life,Active,2023-07-18,2026-11-30,1722.76,AUD,Annual,BR0105, 028,TX-C004-0000704,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-484306,Oliver,Patel,Universal Life,Active,2024-11-13,2026-11-30,6485.00,AUD,Semi-Annual,BR0123,033,TX-C004-0000705,2026-11-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-951949,Arjun,Patel,Endowment,Active,2024-03-09,2026-11-30,4413.05,AUD,Semi-Annual,BR0052,019,TX-C004-0000706,2026-10-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-458576,Aisha,Adams,Endowment,In Force,2025-07-14,2026-11-30,1976.87,AUD,Quarterly,BR0107,040,TX-C004-0000707,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-124924,Oliver,Mokoena,Group Life,Active,2022-03-13,2026-11-30,8196.59,AUD,Quarterly,BR0028,035,TX-C004-0000708,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-580770,Liam,Smith,Universal Life,Pending,2011-02-26,2026-11-30,304.54,AUD,Monthly,BR0092,040,TX-C004-0000709,2026-10-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-729558,Aisha,Dlamini,Credit Life,Active,2020-12-18,2026-11-30,3430.75,AUD,Quarterly,BR0008,012,TX-C004-0000710,2026-11-29,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-706696,Oliver,Mokoena,Universal Life,Active,2012-02-24,2026-11-30,3717.65,AUD,Annual,BR0100,030,TX-C004-0000711,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-901963,Lucas,Khan,Universal Life,Paid Up,2016-12-25,2026-11-30,4845.70,AUD,Annual,BR0070,025,TX-C004-0000712,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-139031,Aisha,Khan,Whole Life,Active,2025-12-20,2026-11-30,1785.24,AUD,Annual,BR0050,023,TX-C004-0000713,2026-10-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-356008,Grace,Brown,Credit Life,Active,2014-04-11,2026-11-30,5718.72,AUD,Monthly,BR0150,042,TX-C004-0000714,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-603784,Noah,Singh,Whole Life,Active,2014-09-20,2026-11-30,3383.82,AUD,Semi-Annual,BR0075,011,TX-C004-0000715,2026-11-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-580665,Amara,Brown,Endowment,Active,2013-03-11,2026-11-30,5655.06,AUD,Quarterly,BR0077,009,TX-C004-0000716,2026-11-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-812983,Thandi,Mokoena,Whole Life,Actve,2011-02-16,2026-11-30,4072.13,AUD,Monthly,BR0087,028,TX-C004-0000717,2026-10-21,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-571373,Oliver,Jones,Credit Life,Paid Up,2025-05-11,2026-11-30,3507.62,AUD,Annual,BR0105,026,TX-C004-0000718,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-318027,Arjun,Smith,Endowment,Active,2015-02-07,2026-11-30,6520.62,AUD,Semi-Annual,BR0089,022,TX-C004-0000719,2026-10-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-225958,Ethan,Jones,Whole Life,Active,2011-05-04,2026-11-30,7728.22,AUD,Annual,BR0084,020,TX-C004-0000720,2026-10-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-304757,Daniel,Khan,Credit Life,Active,2018-12-07,2026-11-30,3013.66,AUD,Quarterly,BR0104,017,TX-C004-0000721,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-122112,Thandi,Brown,Term Life,Active,2010-07-11,2026-11-30,8002.81,AUD,Monthly,BR0113,002,TX-C004-0000722,2026-10-31,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-591115,Oliver,Clark,Endowment,Active,2021-09-01,2026-11-30,3799.21,AUD,Annual,BR0106,027,TX-C004-0000723,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-981115,Isla,Singh,Term Life,Pending,2010-09-10,2026-11-30,4612.48,AUD,Monthly,BR0136,030,TX-C004-0000724,2026-11-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-735973,Mia,Patel,Term Life,Paid Up,2010-11-08,2026-11-30,6937.78,AUD,Semi-Annual,BR0145,005,TX-C004-0000725,2026-10-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-778248,Arjun,Clark,Whole Life,In Force,2013-03-03,2026-11-30,"AUD 4,512.05",AUD,Annual,BR0041,040,TX-C004-0000726,2026-11-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-234122,Arjun,Naidoo,Term Life,Surrendered,2018-09-06,2026-11-30,5230.72,AUD,Monthly,BR0034,018,TX-C004-0000727,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-117603,Zara,Naidoo,Credit Life,Paid Up,2019-05-18,2026-11-30,6477.26,AUD,Semi-Annual,BR0046,036,TX-C004-0000728,2026-11-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-897359,Daniel,Naidoo,Endowment,Active,2020-06-30,2026-11-30,8052.85,AUD,Annual,BR0119,041,TX-C004-0000729,2026-11-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-150743,Noah,Dlamini,Credit Life,Active,2019-06-05,2026-11-30,6992.56,AUD,Monthly,BR0021,003,TX-C004-0000730,2026-10-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-280455,Aarav,Khan,Credit Life,In Force,2019-08-05,2026-11-30,1222.24,AUD,Quarterly,BR0019,004,TX-C004-0000731,2026-10-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-394140,Thandi,Taylor,Group Life,Lapsed,2010-02-25,2026-11-30,680.76,AUD,Quarterly,BR0068,032,TX-C004-0000732,2026-11-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-260899,Aarav,Singh,Credit Life,Active,2020-02-04,2026-11-30,1590.66,AUD,Monthly,BR0128,025,TX-C004-0000733,2026-11-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-592787,Daniel,Smith,Term Life,Lapsed,2013-08-19,2026-11-30,2107.35,AUD,Monthly,BR0009,011,TX-C004-0000734,2026-10-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-497926,Liam,Smith,Term Life,Pending,2015-08-01,2026-11-30,3637.86,AUD,Quarterly,BR0114,008,TX-C004-0000735,2026-11-01,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-484641,Aarav,Patel,Credit Life,Active,2018-07-09,2026-11-30,4833.88,AUD,Semi-Annual,BR0088,043,TX-C004-0000736,2026-10-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-562037,Daniel,Martin,Group Life,Lapsed,2024-09-28,2026-11-30,2625.80,AUD,Quarterly,BR0054,024,TX-C004-0000737,2026-11-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-835299,Lucas,Brown,Term Life,Active,2016-09-05,2026-11-30,3225.98,AUD,Quarterly,BR0136,010,TX-C004-0000738,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-593058,Amara,Dlamini,Group Life,Active,2025-09-22,2026-11-30,7084.49,AUD,Semi-Annual,BR0031,039,TX-C004-0000739,2026-10-09,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-235987,Priya,Smith,Universal Life,Active,2011-02-12,2026-11-30,4668.16,AUD,Quarterly,BR0105,020,TX-C004-0000740,2026-11-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-715153,Aarav,Clark,Whole Life,Active,2011-08-23,2026-11-30,2322.10,AUD,Monthly,BR0018,038,TX-C004-0000741,2026-11-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-800848,Lucas,Jones,Term Life,Active,2019-12-12,2026-11-30,4888.85,AUD,Semi-Annual,BR0142,023,TX-C004-0000742,2026-10-14,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-221319,Zara,Mokoena,Term Life,In Force,2015-04-12,2026-11-30,1625.78,AUD,Monthly,BR0126,044,TX-C004-0000743,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-531759,Amara,Chen,Term Life,Active,2023-12-03,2026-11-30,4632.16,AUD,Monthly,BR0015,026,TX-C004-0000744,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-358036,Isla,Patel,Universal Life,Active,2018-01-27,2026-11-30,3717.89,AUD,Annual,BR0114,009,TX-C004-0000745,2026-11-11,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-478182,Aisha,Dlamini,Universal Life,Lapsed,2024-08-17,2026-11-30,8365.17,AUD,Annual,BR0118,005,TX-C004-0000746,2026-10-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-392289,Grace,Khan,Universal Life,In Force,2022-10-07,2026-11-30,3547.01,AUD,Monthly,BR0015,007,TX-C004-0000747,2026-11-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-870387,Noah,Chen,Credit Life,Paid Up,2022-02-11,2026-11-30,3402.98,AUD,Annual,BR0082,030,TX-C004-0000748,2026-10-15,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-558848,Aisha,Pillay,Endowment,Pending,2014-11-29,2026-11-30,4552.55,AUD,Monthly,BR0109,025,TX-C004-0000749,2026-11-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-411557,Mia,Wilson,Term Life,Active,2011-01-09,2026-11-30,2683.24,AUD,Semi-Annual,BR0096,009,TX-C004-0000750,2026-11-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-240542,Arjun,Dlamini,Endowment,Active,2010-05-29,2026-11-30,7782.09,AUD,Semi-Annual,BR0076,044,TX-C004-0000751,2026-11-04,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-409257,Grace,Singh,Credit Life,Active,2017-06-26,2026-11-30,2802.88,AUD,Semi-Annual,BR0079,031,TX-C004-0000752,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-436095,Amara,Singh,Credit Life,Active,2022-08-07,2026-11-30,8047.77,AUD,Annual,BR0005,026,TX-C004-0000753,2026-10-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-968782,Zara,Dlamini,Term Life,Active,2016-03-31,2026-11-30,2057.17,AUD,Annual,BR0012,037,TX-C004-0000754,2026-10-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-316735,Priya,Martin,Whole Life,Active,2023-05-19,2026-11-30,552.35,AUD,Annual,BR0122,031,TX-C004-0000755,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-134990,Liam,Martin,Endowment,Surrendered,2012-08-23,2026-11-30,5402.64,AUD,Semi-Annual,BR0020,028,TX-C004-0000756,2026-11-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-338887,Mia,Smith,Term Life,Actve,2021-10-03,2026-11-30,8351.70,AUD,Quarterly,BR0062,043,TX-C004-0000757,2026-11-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-861968,Arjun,Martin,Credit Life,Active,2014-05-31,2026-11-30,5637.83,AUD,Monthly,BR0139,023,TX-C004-0000758,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-398750,Ethan,Wilson,Endowment,In Force,2025-03-25,2026-11-30,1440.06,AUD,Monthly,BR0030,013,TX-C004-0000759,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-813504,Amara,Patel,Endowment,Active,2022-01-10,2026-11-30,7840.73,AUD,Monthly,BR0087,027,TX-C004-0000760,2026-10-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-707366,Thandi,Singh,Credit Life,Active,2012-01-23,2026-11-30,6816.57,AUD,Quarterly,BR0141,029,TX-C004-0000761,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-783346,Noah,Singh,Whole Life,Pending,2024-01-24,2026-11-30,2764.33,AUD,Semi-Annual,BR0130,026,TX-C004-0000762,2026-10-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-767505,Priya,Patel,Credit Life,Lapsed,31/13/2024,2026-11-30,3663.56,AUD,Annual,BR0028,011,TX-C004-0000763,2026-11-19,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-767470,Priya,Jones,Credit Life,Active,2014-12-20,2026-11-30,4476.16,AUD,Annual,BR0043,023,TX-C004-0000764,2026-10-24,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-664747,Oliver,Smith,Group Life,Active,2025-12-13,2026-11-30,855.91,AUD,Semi-Annual,BR0033,022,TX-C004-0000765,2026-10-28,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-942505,Isla,Jones,Whole Life,Paid Up,2022-09-09,2026-11-30,5547.33,AUD,Semi-Annual,BR0131,039,TX-C004-0000766,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-484260,Lucas,Naidoo,Endowment,In Force,2023-02-15,2026-11-30,5215.40,AUD,Monthly,BR0116,007,TX-C004-0000767,2026-11-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-702857,Ethan,Wilson,Universal Life,Active,2015-02-14,2026-11-30,7265.75,AUD,Quarterly,BR0065,027,TX-C004-0000768,2026-10-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-432572,Aisha,Brown,Term Life,In Force,2016-08-20,2026-11-30,4939.20,AUD,Annual,BR0037,041,TX-C004-0000769,2026-10-31,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-917345,Isla,Naidoo,Endowment,Paid Up,2024-04-21,2026-11-30,6395.09,AUD,Monthly,BR0119,015,TX-C004-0000770,2026-11-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-929054,Ethan,Clark,Whole Life,In Force,2016-02-02,2026-11-30,436.00,AUD,Annual,BR0011,043,TX-C004-0000771,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-750805,Thandi,Martin,Endowment,In Force,2011-11-28,2026-11-30,5776.59,AUD,Monthly,BR0123,003,TX-C004-0000772,2026-10-30,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-620960,Mia,Pillay,Endowment,In Force,2020-08-22,2026-11-30,6867.93,AUD,Quarterly,BR0112,032,TX-C004-0000773,2026-11-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-277796,Aarav,Chen,Group Life,Active,2017-12-09,2026-11-30,2189.81,AUD,Quarterly,BR0118,011,TX-C004-0000774,2026-11-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-964658,Priya,Clark,Term Life,Active,2025-02-28,2026-11-30,3617.18,AUD,Quarterly,BR0122,043,TX-C004-0000775,2026-11-27,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-636659,Priya,Smith,Credit Life,Active,2023-12-30,2026-11-30,7746.96,AUD,Annual,BR0039,013,TX-C004-0000776,2026-10-05,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-849546,Daniel,Brown,Credit Life,Active,2023-08-23,2026-11-30,5203.90,AUD,Semi-Annual,BR0124,008,TX-C004-0000777,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-713211,Arjun,Chen,Credit Life,Active,2018-11-26,2026-11-30,5796.96,AUD,Annual,BR0147,014,TX-C004-0000778,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-533705,Amara,Jones,Credit Life,Actve,2017-04-17,2026-11-30,7707.48,AUD,Semi-Annual,BR0051,003,TX-C004-0000779,2026-11-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-997774,Grace,Singh,Term Life,Paid Up,2024-07-09,2026-11-30,2919.30,AUD,Monthly,BR0006,008,TX-C004-0000780,2026-10-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-341742,Zara,Dlamini,Endowment,Pending,2011-09-09,2026-11-30,1313.41,AUD,Monthly,BR0098,003,TX-C004-0000781,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-478849,Daniel,Pillay,Whole Life,Active,2020-02-18,2026-11-30,1739.77,AUD,Quarterly,BR0083,020,TX-C004-0000782,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-771369,Isla,Khan,Credit Life,Active,2016-03-07,2026-11-30,6185.84,AUD,Monthly,BR0039,006,TX-C004-0000783,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-396342,Grace,Clark,Credit Life,Active,31/13/2024,2026-11-30,2116.13,AUD,Semi-Annual,BR0136,035,TX-C004-0000784,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-821139,Noah,Singh,Term Life,Paid Up,2015-07-27,2026-11-30,8494.24,AUD,Quarterly,BR0131,017,TX-C004-0000785,2026-11-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-641856,Grace,Brown,Whole Life,Active,2013-03-14,2026-11-30,5219.44,AUD,Annual,BR0126,039,TX-C004-0000786,2026-11-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-677380,Aisha,Pillay,Universal Life,Pending,2016-08-26,2026-11-30,6971.66,AUD,Annual,BR0088,027,TX-C004-0000787,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-204140,Amara,Jones,Term Life,Active,2025-09-30,2026-11-30,7932.34,AUD,Semi-Annual,BR0042,044,TX-C004-0000788,2026-11-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-512570,Thandi,Pillay,Endowment,Active,2011-10-28,2026-11-30,5860.10,AUD,Annual,BR0087,014,TX-C004-0000789,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310861,Zara,Brown,Endowment,Surrendered,2024-02-06,2026-11-30,3389.06,AUD,Monthly,BR0065,043,TX-C004-0000790,2026-10-31,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-493271,Ethan,Pillay,Universal Life,Pending,2020-06-14,2026-11-30,2564.57,AUD,Semi-Annual,BR0096,025,TX-C004-0000791,2026-11-10,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-578148,Arjun,Martin,Term Life,Active,2012-02-28,2026-11-30,4332.67,AUD,Semi-Annual,BR0138,017,TX-C004-0000792,2026-11-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-684076,Oliver,Taylor,Universal Life,Active,2014-11-24,2026-11-30,8222.74,AUD,Monthly,BR0096,024,TX-C004-0000793,2026-11-07,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-794328,Oliver,Dlamini,Universal Life,Active,2010-09-21,2026-11-30,1119.17,AUD,Monthly,BR0018,040,TX-C004-0000794,2026-10-31,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-868982,Zara,Taylor,Group Life,Active,2010-12-27,2026-11-30,6247.86,AUD,Annual,BR0083,004,TX-C004-0000795,2026-10-08,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-490227,Grace,Dlamini,Term Life,In Force,2024-02-25,2026-11-30,1658.31,AUD,Annual,BR0004,012,TX-C004-0000796,2026-11-08,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-686443,Isla,Pillay,Credit Life,Active,2021-05-09,2026-11-30,3699.67,AUD,Monthly,BR0040,019,TX-C004-0000797,2026-11-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-495617,Aisha,Khan,Whole Life,Active,2023-07-07,2026-11-30,6077.15,AUD,Semi-Annual,BR0002,039,TX-C004-0000798,2026-10-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-186415,Grace,Pillay,Credit Life,Active,2018-10-23,2026-11-30,6459.65,AUD,Quarterly,BR0004,023,TX-C004-0000799,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-286752,Arjun,,Endowment,Lapsed,2021-11-23,2026-11-30,4232.65,AUD,Monthly,BR0068,034,TX-C004-0000800,2026-11-19,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-392104,Arjun,Mokoena,Whole Life,Lapsed,2018-03-18,2026-11-30,5329.05,AUD,Monthly,BR0045,035,TX-C004-0000801,2026-11-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-202000,Ethan,Jones,Universal Life,Paid Up,2014-11-23,2026-11-30,313.76,AUD,Quarterly,BR0149,031,TX-C004-0000802,2026-10-25,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-328271,Isla,Dlamini,Term Life,Paid Up,2014-04-23,2026-11-30,3268.05,AUD,Quarterly,BR0075,003,TX-C004-0000803,2026-11-13,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-428623,Daniel,Naidoo,Term Life,Active,2023-05-01,2026-11-30,4262.93,AUD,Monthly,BR0072,025,TX-C004-0000804,2026-11-04,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-665158,Noah,Smith,Endowment,Active,2017-12-04,2026-11-30,3073.16,AUD,Monthly,BR0002,044,TX-C004-0000805,2026-11-03,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-570677,Isla,Patel,Group Life,Active,2023-03-19,2026-11-30,6840.69,AUD,Monthly,BR0098,032,TX-C004-0000806,2026-11-24,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-620183,Amara,Martin,Universal Life,Active,2021-06-13,2026-11-30,4575.91,AUD,Monthly,BR0132,007,TX-C004-0000807,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-987081,Ethan,Patel,Term Life,Surrendered,2011-04-23,2026-11-30,3615.92,AUD,Semi-Annual,BR0070,036,TX-C004-0000808,2026-10-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-231554,Daniel,Pillay,Credit Life,Actve,2025-07-22,2026-11-30,6214.62,AUD,Semi-Annual,BR0019,022,TX-C004-0000809,2026-10-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-314494,Ethan,Mokoena,Credit Life,Active,2015-02-04,2026-11-30,3595.33,AUD,Quarterly,BR0141,031,TX-C004-0000810,2026-10-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-570458,Liam,Khan,Credit Life,In Force,2011-03-22,2026-11-30,,AUD,Semi-Annual,BR0102,008,TX-C004-0000811,2026-11-28,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-925019,Ethan,Dlamini,Endowment,Active,2017-07-03,2026-11-30,3243.93,AUD,Quarterly,BR0138,016,TX-C004-0000812,2026-10-18,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-879172,Aisha,Adams,Whole Life,Active,2012-06-10,2026-11-30,4678.54,AUD,Monthly,BR0096,029,TX-C004-0000813,2026-10-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-210164,Mia,Pillay,Endowment,Active,2022-01-21,2026-11-30,6857.31,AUD,Monthly,BR0098,035,TX-C004-0000814,2026-10-06,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-362790,Oliver,Khan,Universal Life,Active,2013-02-04,2026-11-30,3987.48,AUD,Monthly,BR0013,014,TX-C004-0000815,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-522848,Grace,,Endowment,Pending,2019-11-09,2026-11-30,1003.55,AUD,Annual,BR0022,026,TX-C004-0000816,2026-11-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-772279,Aisha,Pillay,Whole Life,Surrendered,2013-07-22,2026-11-30,670.05,AUD,Quarterly,BR0002,004,TX-C004-0000817,2026-10-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-219381,Mia,Pillay,Group Life,Active,2012-09-03,2026-11-30,2359.33,AUD,Semi-Annual,BR0047,008,TX-C004-0000818,2026-11-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-871290,Mia,Mokoena,Group Life,Paid Up,2019-04-25,2026-11-30,5310.05,AUD,Monthly,BR0120,025,TX-C004-0000819,2026-10-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-130325,Aisha,Pillay,Universal Life,Surrendered,2022-05-07,2026-11-30,1754.87,AUD,Semi-Annual,BR0114,037,TX-C004-0000820,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-230579,Arjun,Pillay,Credit Life,Active,2011-06-29,2026-11-30,5486.30,AUD,Semi-Annual,BR0086,002,TX-C004-0000821,2026-10-14,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-857055,Thandi,Patel,Universal Life,Active,2010-03-27,2026-11-30,5787.47,AUD,Monthly,BR0032,024,TX-C004-0000822,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-409253,Grace,Khan,Credit Life,Active,2019-10-17,2026-11-30,5566.07,AUD,Semi-Annual,BR0095,043,TX-C004-0000823,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-926835,Isla,Chen,Whole Life,Active,2013-12-29,2026-11-30,1191.82,AUD,Quarterly,BR0087,024,TX-C004-0000824,2026-11-15,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-697941,Aisha,Pillay,Credit Life,In Force,2023-04-09,2026-11-30,6618.50,AUD,Semi-Annual,BR0067,045,TX-C004-0000825,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-776679,Noah,Dlamini,Whole Life,Active,2022-11-24,2026-11-30,7435.29,AUD,Semi-Annual,BR0052,036,TX-C004-0000826,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-530288,Liam,Patel,Endowment,Active,2018-05-11,2026-11-30,5828.44,AUD,Annual,BR0064,045,TX-C004-0000827,2026-10-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-850451,Oliver,Clark,Whole Life,In Force,2020-10-17,2026-11-30,744.47,AUD,Semi-Annual,BR0088, 015,TX-C004-0000828,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-942614,Priya,Wilson,Group Life,Active,2013-08-20,2026-11-30,7120.91,AUD,Annual,BR0066,018,TX-C004-0000829,2026-11-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-329392,Lucas,Pillay,Group Life,Active,2024-06-10,2026-11-30,8237.90,AUD,Annual,BR0041,008,TX-C004-0000830,2026-11-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-429400,Noah,Adams,Credit Life,Active,2011-05-03,2026-11-30,8119.70,AUD,Semi-Annual,BR0071,040,TX-C004-0000831,2026-10-30,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-843257,Amara,Adams,Whole Life,Active,2017-11-12,2026-11-30,7821.17,AUD,Semi-Annual,BR0074,034,TX-C004-0000832,2026-10-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-982949,Noah,Patel,Group Life,Active,2024-04-10,2026-11-30,1249.98,AUD,Monthly,BR0117,006,TX-C004-0000833,2026-10-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-862222,Aisha,Brown,Whole Life,Active,2025-05-20,2026-11-30,1104.37,AUD,Annual,BR0083,025,TX-C004-0000834,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-919077,Noah,Mokoena,Whole Life,Surrendered,2023-07-30,2026-11-30,866.32,AUD,Monthly,BR0042,032,TX-C004-0000835,2026-10-31,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-861876,Amara,Naidoo,Group Life,Active,2018-06-03,2026-11-30,3711.56,AUD,Annual,BR0045,002,TX-C004-0000836,2026-11-13,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-647203,Priya,Martin,Endowment,Pending,2024-09-19,2026-11-30,5778.40,AUD,Monthly,BR0123,019,TX-C004-0000837,2026-10-15,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-318012,Aarav,Khan,Group Life,Surrendered,2020-03-23,2026-11-30,3005.45,AUD,Quarterly,BR0019,016,TX-C004-0000838,2026-11-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-615954,Oliver,Pillay,Credit Life,Active,2022-02-08,2026-11-30,1827.80,AUD,Semi-Annual,BR0058,002,TX-C004-0000839,2026-10-20,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-754326,Aisha,Taylor,Whole Life,Surrendered,2022-09-26,2026-11-30,7791.02,AUD,Monthly,BR0143,008,TX-C004-0000840,2026-11-03,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-982012,Daniel,Singh,Group Life,Active,2011-04-13,2026-11-30,6265.64,AUD,Semi-Annual,BR0105,021,TX-C004-0000841,2026-10-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-339304,Lucas,Naidoo,Endowment,Active,2015-03-27,2026-11-30,3271.39,AUD,Semi-Annual,BR0040,031,TX-C004-0000842,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-509409,Liam,Singh,Term Life,In Force,2024-09-22,2026-11-30,1712.25,AUD,Semi-Annual,BR0134,004,TX-C004-0000843,2026-10-19,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-808150,Zara,Smith,Whole Life,Active,2023-09-27,2026-11-30,3705.92,AUD,Annual,BR0016,040,TX-C004-0000844,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-914277,Thandi,Dlamini,Term Life,Active,2015-06-18,2026-11-30,7120.19,AUD,Quarterly,BR0072,033,TX-C004-0000845,2026-10-04,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-782672,Noah,Martin,Credit Life,Lapsed,2012-08-10,2026-11-30,5152.71,AUD,Quarterly,BR0059,011,TX-C004-0000846,2026-11-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-349074,Aarav,Chen,Universal Life,Active,2022-11-06,2026-11-30,4675.77,AUD,Quarterly,BR0149,009,TX-C004-0000847,2026-10-20,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-206918,Ethan,Singh,Group Life,Lapsed,2021-09-09,2026-11-30,2883.23,AUD,Annual,BR0060,001,TX-C004-0000848,2026-10-28,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-597788,Lucas,Singh,Whole Life,Active,2010-09-02,2026-11-30,5996.51,AUD,Monthly,BR0121,002,TX-C004-0000849,2026-11-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-569223,Arjun,Jones,Group Life,Active,2024-11-09,2026-11-30,4072.87,AUD,Annual,BR0139,039,TX-C004-0000850,2026-11-24,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-655836,Arjun,Brown,Credit Life,Lapsed,2025-05-22,2026-11-30,2255.06,AUD,Semi-Annual,BR0140,014,TX-C004-0000851,2026-10-27,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-368684,Arjun,Clark,Endowment,Active,2018-12-05,2026-11-30,2030.09,AUD,Monthly,BR0082,010,TX-C004-0000852,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-223554,Arjun,Singh,Credit Life,In Force,2014-05-15,2026-11-30,4691.01,AUD,Quarterly,BR0023,040,TX-C004-0000853,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-758083,Thandi,Chen,Group Life,Active,2011-03-05,2026-11-30,2627.23,AUD,Monthly,BR0051,035,TX-C004-0000854,2026-10-18,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-980340,Oliver,Naidoo,Credit Life,Active,2010-09-09,2026-11-30,3504.33,AUD,Semi-Annual,BR0110,016,TX-C004-0000855,2026-11-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-300287,Noah,Mokoena,Universal Life,In Force,2011-02-23,2026-11-30,4522.19,AUD,Semi-Annual,BR0019,004,TX-C004-0000856,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-165306,Aisha,Adams,Endowment,Active,2011-07-07,2026-11-30,5799.10,AUD,Semi-Annual,BR0052,017,TX-C004-0000857,2026-10-21,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-391541,Daniel,Chen,Endowment,Pending,2019-10-02,2026-11-30,2965.84,AUD,Annual,BR0069,012,TX-C004-0000858,2026-10-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-542011,Ethan,Naidoo,Term Life,Lapsed,2012-04-09,2026-11-30,7285.20,AUD,Annual,BR0002,021,TX-C004-0000859,2026-11-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-432480,Isla,Wilson,Endowment,Active,2020-08-01,2026-11-30,6586.92,AUD,Annual,BR0094,037,TX-C004-0000860,2026-11-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-750552,Amara,Clark,Endowment,Lapsed,2017-09-27,2026-11-30,7058.82,AUD,Annual,BR0102,017,TX-C004-0000861,2026-10-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-768289,Noah,Chen,Universal Life,Active,2022-08-25,2026-11-30,2747.51,AUD,Annual,BR0063,010,TX-C004-0000862,2026-11-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-253389,Arjun,Taylor,Group Life,Active,2018-07-16,2026-11-30,2270.83,AUD,Quarterly,BR0123,016,TX-C004-0000863,2026-11-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-669538,Isla,Wilson,Whole Life,Pending,2013-12-04,2026-11-30,1189.46,AUD,Monthly,BR0126,013,TX-C004-0000864,2026-11-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-581502,Oliver,Dlamini,Group Life,Pending,2019-12-14,2026-11-30,1054.84,AUD,Monthly,BR0055,014,TX-C004-0000865,2026-10-26,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-832904,Arjun,Smith,Universal Life,In Force,2018-02-13,2026-11-30,3713.03,AUD,Quarterly,BR0022,040,TX-C004-0000866,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-295474,Amara,Dlamini,Credit Life,Active,2012-03-02,2026-11-30,4019.29,AUD,Monthly,BR0150,023,TX-C004-0000867,2026-10-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-719887,Zara,Chen,Credit Life,Active,2012-01-10,2026-11-30,3759.64,AUD,Monthly,BR0087,038,TX-C004-0000868,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-237119,Amara,Smith,Group Life,Active,2025-01-02,2026-11-30,4210.94,AUD,Annual,BR0018,003,TX-C004-0000869,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-978616,Oliver,Brown,Whole Life,Active,2022-05-15,2026-11-30,5838.99,AUD,Annual,BR0150,034,TX-C004-0000870,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-434977,Oliver,Wilson,Term Life,Lapsed,2015-06-10,2026-11-30,4244.02,AUD,Annual,BR0022,008,TX-C004-0000871,2026-11-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-952719,Priya,Adams,Credit Life,Surrendered,2019-12-15,2026-11-30,2604.35,AUD,Semi-Annual,BR0080,011,TX-C004-0000872,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-102163,Oliver,Singh,Term Life,Active,2023-10-02,2026-11-30,2048.35,AUD,Quarterly,BR0040,018,TX-C004-0000873,2026-11-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-190496,Aarav,Clark,Universal Life,Active,2015-01-21,2026-11-30,6698.50,AUD,Quarterly,BR0148,029,TX-C004-0000874,2026-11-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-241617,Ethan,Dlamini,Credit Life,Active,2018-03-24,2026-11-30,5975.74,AUD,Monthly,BR0074,026,TX-C004-0000875,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-247957,Thandi,Clark,Group Life,Pending,2010-03-01,2026-11-30,6196.42,AUD,Annual,BR0077,002,TX-C004-0000876,2026-10-09,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-353439,Daniel,Jones,Universal Life,Active,2023-07-27,2026-11-30,1123.51,AUD,Monthly,BR0080,021,TX-C004-0000877,2026-11-18,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-750527,Ethan,Khan,Group Life,Pending,2024-06-08,2026-11-30,7562.40,AUD,Quarterly,BR0069,019,TX-C004-0000878,2026-10-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-695679,Liam,Martin,Term Life,Active,2013-09-19,2026-11-30,4627.28,AUD,Monthly,BR0017,029,TX-C004-0000879,2026-10-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-238154,Amara,Chen,Group Life,Active,2022-10-25,2026-11-30,5372.52,AUD,Quarterly,BR0051,017,TX-C004-0000880,2026-11-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-275893,Lucas,Mokoena,Term Life,Lapsed,2022-07-29,2026-11-30,1455.90,AUD,Semi-Annual,BR0010,005,TX-C004-0000881,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-449343,Thandi,Singh,Credit Life,Active,2015-03-12,2026-11-30,4294.51,AUD,Semi-Annual,BR0089,044,TX-C004-0000882,2026-11-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-534640,Oliver,Pillay,Group Life,Lapsed,2023-07-19,2026-11-30,3706.02,AUD,Monthly,BR0048,041,TX-C004-0000883,2026-10-22,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-469895,Grace,Chen,Endowment,Active,2020-11-07,2026-11-30,5380.90,AUD,Semi-Annual,BR0117,012,TX-C004-0000884,2026-10-31,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-626930,Mia,Mokoena,Whole Life,Active,2023-06-29,2026-11-30,5026.58,AUD,Annual,BR0148,002,TX-C004-0000885,2026-10-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-167154,Noah,Pillay,Credit Life,Active,2016-07-20,2026-11-30,6622.06,AUD,Annual,BR0090,026,TX-C004-0000886,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-449697,Oliver,Smith,Credit Life,Active,2013-01-11,2026-11-30,6815.17,AUD,Annual,BR0027, 019,TX-C004-0000887,2026-11-13,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-798715,Zara,Mokoena,Whole Life,Pending,2018-01-24,2026-11-30,4407.33,AUD,Monthly,BR0013,029,TX-C004-0000888,2026-11-24,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-776039,Arjun,Adams,Endowment,Active,2010-04-19,2026-11-30,7772.67,AUD,Monthly,BR0089,024,TX-C004-0000889,2026-11-17,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-590811,Mia,Jones,Credit Life,Active,2025-06-26,2026-11-30,287.68,AUD,Semi-Annual,BR0141,009,TX-C004-0000890,2026-11-28,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-733130,Oliver,Naidoo,Credit Life,Paid Up,2023-07-17,2026-11-30,,AUD,Monthly,BR0024,034,TX-C004-0000891,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-780711,Lucas,Dlamini,Credit Life,Paid Up,2015-01-22,2026-11-30,8199.51,AUD,Quarterly,BR0036,033,TX-C004-0000892,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-565690,Isla,Clark,Universal Life,In Force,2016-09-27,2026-11-30,3976.57,AUD,Semi-Annual,BR0032,020,TX-C004-0000893,2026-11-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-929299,Lucas,Smith,Universal Life,In Force,2023-07-16,2026-11-30,7248.21,AUD,Semi-Annual,BR0069,015,TX-C004-0000894,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-746479,Oliver,Dlamini,Credit Life,Active,2023-11-12,2026-11-30,5333.65,AUD,Monthly,BR0132,023,TX-C004-0000895,2026-11-16,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-331585,Liam,Smith,Universal Life,Paid Up,2024-02-16,2026-11-30,7613.74,AUD,Semi-Annual,BR0002,039,,2026-11-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-519764,Daniel,Martin,Endowment,Active,2011-08-23,2026-11-30,,AUD,Annual,BR0132,042,TX-C004-0000897,2026-10-01,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-927004,Liam,Jones,Credit Life,In Force,2022-06-20,2026-11-30,6623.77,AUD,Annual,BR0085,024,TX-C004-0000898,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-488170,Oliver,Martin,Universal Life,Active,2017-09-04,2026-11-30,6768.16,AUD,Monthly,BR0072,036,TX-C004-0000899,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-310864,Ethan,Smith,Universal Life,Lapsed,2024-01-08,2026-11-30,3352.15,AUD,Annual,BR0001,037,TX-C004-0000900,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-181434,Zara,Martin,Credit Life,Active,2013-07-31,2026-11-30,8138.25,AUD,Annual,BR0130,016,TX-C004-0000901,2026-11-22,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-948060,Ethan,Jones,Whole Life,Active,2025-05-23,2026-11-30,8004.60,AUD,Quarterly,BR0010, 044,TX-C004-0000902,2026-11-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-844200,Isla,Wilson,Term Life,Active,2023-10-20,2026-11-30,702.51,AUD,Monthly,BR0004,025,TX-C004-0000903,2026-11-06,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-981907,Priya,Singh,Group Life,Surrendered,2023-09-06,2026-11-30,3174.40,AUD,Monthly,BR0108,030,TX-C004-0000904,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-933369,Arjun,Naidoo,Credit Life,In Force,2025-01-13,2026-11-30,6745.60,AUD,Annual,BR0142,014,TX-C004-0000905,2026-11-08,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-484429,Lucas,Naidoo,Term Life,Active,2012-11-17,2026-11-30,297.29,AUD,Annual,BR0136,034,TX-C004-0000906,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-250932,Grace,Wilson,Universal Life,Active,2020-09-21,2026-11-30,3215.58,AUD,Monthly,BR0062,042,TX-C004-0000907,2026-10-01,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-101624,Aarav,Smith,Credit Life,Active,2020-07-31,2026-11-30,2495.86,AUD,Annual,BR0060,028,TX-C004-0000908,2026-11-16,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-128398,Arjun,Khan,Credit Life,Active,2023-03-15,2026-11-30,7944.52,AUD,Semi-Annual,BR0065,033,TX-C004-0000909,2026-11-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-422623,Thandi,Taylor,Group Life,Active,2020-01-24,2026-11-30,7495.28,AUD,Semi-Annual,BR0134,008,TX-C004-0000910,2026-10-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-664259,Zara,Mokoena,Credit Life,Paid Up,2016-06-26,2026-11-30,2814.51,AUD,Quarterly,BR0065,015,TX-C004-0000911,2026-11-29,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-416449,Thandi,Smith,Whole Life,Active,2013-12-03,2026-11-30,4721.17,AUD,Semi-Annual,BR0147,038,TX-C004-0000912,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-245972,Ethan,Taylor,Group Life,In Force,2020-05-04,2026-11-30,3352.12,AUD,Annual,BR0102,007,TX-C004-0000913,2026-10-13,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-752510,Aisha,Naidoo,Group Life,Lapsed,2015-05-02,2026-11-30,1580.80,AUD,Annual,BR0004,037,TX-C004-0000914,2026-11-06,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-505699,Grace,Pillay,Endowment,Active,2022-01-01,2026-11-30,6752.10,AUD,Monthly,BR0111,032,TX-C004-0000915,2026-10-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-804798,Grace,Singh,Whole Life,Surrendered,2011-04-14,2026-11-30,8478.68,AUD,Semi-Annual,BR0128,045,TX-C004-0000916,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-709109,Lucas,Adams,Universal Life,Active,2017-07-26,2026-11-30,2846.04,AUD,Monthly,BR0108,033,TX-C004-0000917,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-156618,Thandi,Chen,Universal Life,In Force,2019-05-13,2026-11-30,8445.03,AUD,Semi-Annual,BR0132,024,TX-C004-0000918,2026-11-10,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-390376,Amara,Mokoena,Endowment,Active,2016-06-26,2026-11-30,6870.15,AUD,Quarterly,BR0021,043,TX-C004-0000919,2026-10-20,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-935836,Liam,Naidoo,Credit Life,Active,2015-09-13,2026-11-30,3477.53,AUD,Monthly,BR0003,027,TX-C004-0000920,2026-10-22,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-453018,Liam,Brown,Endowment,Active,2011-07-30,2026-11-30,3001.28,AUD,Quarterly,BR0033,044,TX-C004-0000921,2026-11-11,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-638132,Priya,Chen,Universal Life,Active,2012-11-11,2026-11-30,3942.01,AUD,Monthly,BR0116,024,TX-C004-0000922,2026-10-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-135888,Priya,Adams,Universal Life,Active,2010-05-06,2026-11-30,3396.27,AUD,Quarterly,BR0150,007,TX-C004-0000923,2026-11-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-762948,Noah,Pillay,Credit Life,Active,2010-12-06,2026-11-30,3058.59,AUD,Annual,BR0145,029,TX-C004-0000924,2026-11-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-634107,Aisha,Smith,Group Life,Surrendered,2010-05-28,2026-11-30,,AUD,Semi-Annual,BR0065,013,TX-C004-0000925,2026-11-29,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-837656,Lucas,Dlamini,Endowment,Active,2023-03-15,2026-11-30,"AUD 8,068.78",AUD,Annual,BR0031,010,TX-C004-0000926,2026-10-24,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-337701,Zara,Brown,Credit Life,Paid Up,2013-07-10,2026-11-30,4761.85,AUD,Monthly,BR0073,004,TX-C004-0000927,2026-11-30,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-301322,Noah,Pillay,Universal Life,Actve,2021-12-01,2026-11-30,"AUD 8,162.50",AUD,Monthly,BR0092,031,TX-C004-0000928,2026-11-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-746667,Arjun,Clark,Credit Life,Active,2016-12-11,2026-11-30,5220.25,AUD,Annual,BR0070,042,TX-C004-0000929,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-898334,Noah,Adams,Credit Life,Pending,2016-05-27,2026-11-30,6661.99,AUD,Monthly,BR0117,015,TX-C004-0000930,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-550456,Noah,Dlamini,Term Life,Active,2025-05-22,2026-11-30,,AUD,Annual,BR0142,025,TX-C004-0000931,2026-10-31,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-431629,Arjun,Taylor,Whole Life,Active,2017-12-26,2026-11-30,7436.53,AUD,Quarterly,BR0103,021,TX-C004-0000932,2026-11-17,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-682361,Zara,Dlamini,Credit Life,Surrendered,2023-01-26,2026-11-30,1786.09,AUD,Quarterly,BR0073,016,TX-C004-0000933,2026-10-11,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-750509,Daniel,Chen,Credit Life,Active,2021-08-17,2026-11-30,6725.53,AUD,Semi-Annual,BR0087,040,TX-C004-0000934,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-770929,Oliver,Brown,Term Life,Actve,31/13/2024,2026-11-30,6846.58,AUD,Semi-Annual,BR0115,002,TX-C004-0000935,2026-10-21,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-191840,Aisha,Smith,Credit Life,Active,2012-10-17,2026-11-30,3106.71,AUD,Quarterly,BR0083,008,TX-C004-0000936,2026-11-15,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-903424,Lucas,Singh,Whole Life,Active,2021-01-15,2026-11-30,5203.09,AUD,Monthly,BR0109,039,TX-C004-0000937,2026-10-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-687846,Noah,Brown,Credit Life,Surrendered,2023-03-23,2026-11-30,6210.51,AUD,Quarterly,BR0088,026,TX-C004-0000938,2026-11-10,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-158394,Arjun,Mokoena,Universal Life,In Force,2011-02-12,2026-11-30,7089.48,AUD,Semi-Annual,BR0090,043,TX-C004-0000939,2026-11-14,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-122869,Mia,Adams,Term Life,Active,2023-02-06,2026-11-30,1714.57,AUD,Semi-Annual,BR0042,004,TX-C004-0000940,2026-11-18,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-377529,Thandi,Khan,Group Life,Active,2013-06-20,2026-11-30,1854.79,AUD,Monthly,BR0086,007,TX-C004-0000941,2026-11-02,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-722016,Noah,Martin,Group Life,Active,2014-03-20,2026-11-30,1082.06,AUD,Monthly,BR0090,018,TX-C004-0000942,2026-10-05,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-338442,Noah,Naidoo,Credit Life,In Force,2015-07-15,2026-11-30,2936.20,AUD,Quarterly,BR0049,020,TX-C004-0000943,2026-11-06,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-806167,Liam,Mokoena,Whole Life,Pending,2013-01-01,2026-11-30,2545.63,AUD,Annual,BR0067,011,TX-C004-0000944,2026-10-03,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-768271,Mia,Taylor,Universal Life,Active,2012-08-18,2026-11-30,6118.16,AUD,Semi-Annual,BR0070,036,TX-C004-0000945,2026-11-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-756579,Amara,Pillay,Whole Life,Paid Up,31/13/2024,2026-11-30,3766.52,AUD,Monthly,BR0023,006,TX-C004-0000946,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-434299,Noah,Clark,Group Life,Active,2015-02-22,2026-11-30,1529.24,AUD,Monthly,BR0036,012,TX-C004-0000947,2026-11-12,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-258984,Daniel,Taylor,Universal Life,Surrendered,2017-06-20,2026-11-30,3171.60,AUD,Monthly,BR0142,038,TX-C004-0000948,2026-11-26,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-501175,Liam,Dlamini,Whole Life,Active,2025-02-08,2026-11-30,5630.19,AUD,Semi-Annual,BR0103,024,TX-C004-0000949,2026-11-07,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-170795,Noah,Dlamini,Endowment,Pending,2014-05-03,2026-11-30,723.32,AUD,Monthly,BR0117,005,TX-C004-0000950,2026-11-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-333015,Grace,Khan,Group Life,In Force,2025-06-22,2026-11-30,2090.66,AUD,Quarterly,BR0052,016,TX-C004-0000951,2026-11-12,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-733700,Zara,Chen,Group Life,Pending,2010-03-15,2026-11-30,6235.84,AUD,Monthly,BR0018,036,TX-C004-0000952,2026-10-27,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-186220,Daniel,Naidoo,Universal Life,Surrendered,2024-11-07,2026-11-30,5940.72,AUD,Monthly,BR0078,006,TX-C004-0000953,2026-10-08,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-562561,Arjun,Khan,Group Life,Lapsed,2018-01-22,2026-11-30,7423.39,AUD,Semi-Annual,BR0017,044,TX-C004-0000954,2026-10-26,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-697806,Ethan,Chen,Whole Life,Active,2014-08-07,2026-11-30,7064.73,AUD,Semi-Annual,BR0064,038,TX-C004-0000955,2026-11-27,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-859470,Mia,Patel,Whole Life,Active,2017-01-17,2026-11-30,5721.79,AUD,Annual,BR0034,021,TX-C004-0000956,2026-10-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-348061,Arjun,Chen,Whole Life,Active,2014-11-27,2026-11-30,6922.74,AUD,Monthly,BR0025,012,TX-C004-0000957,2026-10-31,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-826051,Noah,Jones,Group Life,Active,2013-12-03,2026-11-30,6169.66,AUD,Monthly,BR0021,035,TX-C004-0000958,2026-10-21,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-136446,Arjun,Patel,Whole Life,Active,2011-08-28,2026-11-30,7398.04,AUD,Monthly,BR0046,036,TX-C004-0000959,2026-11-25,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-226934,Daniel,Jones,Whole Life,Active,2018-05-17,2026-11-30,1877.30,AUD,Quarterly,BR0036,003,TX-C004-0000960,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-823585,Priya,Chen,Universal Life,In Force,2014-02-16,2026-11-30,5232.59,AUD,Quarterly,BR0050,013,TX-C004-0000961,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-523636,Daniel,Naidoo,Group Life,Paid Up,2010-06-02,2026-11-30,2529.67,AUD,Quarterly,BR0093,044,TX-C004-0000962,2026-10-09,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-195760,Oliver,Naidoo,Universal Life,In Force,2024-03-10,2026-11-30,6381.84,AUD,Monthly,BR0041,009,TX-C004-0000963,2026-11-23,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-811547,Aisha,Patel,Group Life,Active,2013-12-28,2026-11-30,8030.66,AUD,Annual,BR0068,018,TX-C004-0000964,2026-11-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-565645,Priya,Dlamini,Whole Life,Active,2024-09-05,2026-11-30,5167.45,AUD,Monthly,BR0051,035,TX-C004-0000965,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-741340,Aarav,Pillay,Term Life,Active,2018-05-13,2026-11-30,1003.09,AUD,Quarterly,BR0109,001,TX-C004-0000966,2026-10-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-437174,Ethan,Singh,Whole Life,Active,2010-07-14,2026-11-30,7635.64,AUD,Semi-Annual,BR0059,031,TX-C004-0000967,2026-10-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-877100,Liam,Khan,Credit Life,Active,2011-11-08,2026-11-30,6133.06,AUD,Monthly,BR0134,036,TX-C004-0000968,2026-10-07,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-727583,Arjun,Taylor,Group Life,Active,2024-03-24,2026-11-30,5234.44,AUD,Quarterly,BR0069,020,TX-C004-0000969,2026-10-14,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-163339,Aisha,Adams,Group Life,Active,2020-04-16,2026-11-30,5614.72,AUD,Quarterly,BR0087,035,TX-C004-0000970,2026-11-10,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-459537,Oliver,Pillay,Credit Life,Active,2016-07-22,2026-11-30,520.09,AUD,Quarterly,BR0097,007,TX-C004-0000971,2026-11-26,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-358614,Arjun,Mokoena,Universal Life,Surrendered,2019-09-11,2026-11-30,3325.14,AUD,Annual,BR0082,036,TX-C004-0000972,2026-11-29,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-526094,Oliver,Martin,Group Life,Active,2023-03-23,2026-11-30,6943.86,AUD,Quarterly,BR0104,039,TX-C004-0000973,2026-11-12,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-919206,Noah,Taylor,Credit Life,Active,2025-02-03,2026-11-30,7711.18,AUD,Monthly,BR0101,035,TX-C004-0000974,2026-11-25,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-525862,Isla,Jones,Universal Life,Active,2013-10-19,2026-11-30,4290.20,AUD,Semi-Annual,BR0026,015,TX-C004-0000975,2026-11-23,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-993898,Mia,Pillay,Term Life,Active,2019-10-17,2026-11-30,5368.85,AUD,Annual,BR0112,012,TX-C004-0000976,2026-11-16,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-340228,Lucas,Adams,Group Life,Pending,2023-12-24,2026-11-30,7303.01,AUD,Semi-Annual,BR0104,017,TX-C004-0000977,2026-10-17,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-701691,Mia,Martin,Group Life,Active,2020-04-02,2026-11-30,2600.35,AUD,Monthly,BR0095,025,TX-C004-0000978,2026-11-30,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-298218,Lucas,Mokoena,Group Life,In Force,2013-07-18,2026-11-30,8304.98,AUD,Annual,BR0039,031,TX-C004-0000979,2026-10-31,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-665709,Mia,Khan,Universal Life,Actve,2012-03-22,2026-11-30,5531.42,AUD,Quarterly,BR0034,030,TX-C004-0000980,2026-10-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-789406,Liam,Chen,Whole Life,Surrendered,2022-04-27,2026-11-30,4398.74,AUD,Semi-Annual,BR0016,011,TX-C004-0000981,2026-11-02,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-827629,Arjun,Chen,Whole Life,Pending,2023-10-09,2026-11-30,517.25,AUD,Monthly,BR0089,041,TX-C004-0000982,2026-11-24,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-491775,Priya,Khan,Endowment,Surrendered,2017-06-02,2026-11-30,5968.68,AUD,Quarterly,BR0124,003,TX-C004-0000983,2026-11-28,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-752893,Noah,Dlamini,Endowment,Lapsed,2010-11-16,2026-11-30,5980.72,AUD,Semi-Annual,BR0100,029,TX-C004-0000984,2026-10-26,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-720120,Oliver,Adams,Whole Life,Active,2025-11-16,2026-11-30,5562.66,AUD,Quarterly,BR0075,015,TX-C004-0000985,2026-11-09,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-704588,Aarav,Singh,Term Life,Active,2018-06-19,2026-11-30,1863.10,AUD,Monthly,BR0051,032,TX-C004-0000986,2026-10-31,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-131292,Lucas,Pillay,Group Life,Active,2025-01-03,2026-11-30,4336.06,AUD,Semi-Annual,BR0149,004,TX-C004-0000987,2026-10-03,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-670637,Zara,Naidoo,Credit Life,Active,2016-07-26,2026-11-30,2314.01,AUD,Monthly,BR0144,033,TX-C004-0000988,2026-10-11,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-879413,Isla,Clark,Credit Life,Pending,31/13/2024,2026-11-30,7176.50,AUD,Monthly,BR0125,022,TX-C004-0000989,2026-11-23,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-836057,Aarav,Mokoena,Universal Life,Active,2018-04-18,2026-11-30,2624.54,AUD,Monthly,BR0027,040,TX-C004-0000990,2026-10-21,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-167599,Oliver,,Whole Life,In Force,2025-04-14,2026-11-30,6401.99,AUD,Quarterly,BR0042,022,TX-C004-0000991,2026-11-13,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-344758,Zara,Dlamini,Whole Life,Actve,2018-10-19,2026-11-30,5417.47,AUD,Monthly,BR0057,039,TX-C004-0000992,2026-10-01,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-390427,Grace,Mokoena,Term Life,Active,2024-03-29,2026-11-30,6044.69,AUD,Quarterly,BR0064,040,TX-C004-0000993,2026-11-05,ClientExtract,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-937705,Noah,Dlamini,Endowment,Pending,2019-12-11,2026-11-30,2947.64,AUD,Monthly,BR0040,034,TX-C004-0000994,2026-11-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-977949,Aarav,Naidoo,Universal Life,Active,2018-05-17,2026-11-30,6505.34,AUD,Quarterly,BR0079, 031,TX-C004-0000995,2026-10-07,PolicyAdmin,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-641940,Amara,Wilson,Universal Life,Active,2011-04-28,2026-11-30,7212.59,AUD,Semi-Annual,BR0056,023,TX-C004-0000996,2026-10-05,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-394664,Daniel,Chen,Credit Life,Active,2014-05-26,2026-11-30,1065.89,AUD,Quarterly,BR0119,012,TX-C004-0000997,2026-10-23,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-958369,Mia,Clark,Group Life,Paid Up,2020-09-10,2026-11-30,3210.22,AUD,Monthly,BR0097,038,TX-C004-0000998,2026-11-04,BrokerPortal,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-199433,Liam,Chen,Term Life,Active,2023-06-12,2026-11-30,7387.43,AUD,Monthly,BR0133,027,TX-C004-0000999,2026-11-17,LegacyLife,C004_PolicyMovements_2026-11
+C004,Delta Shield Life,C004-354773,Aisha,Wilson,Credit Life,Active,2013-03-28,2026-11-30,1436.54,AUD,Annual,BR0140,018,TX-C004-0001000,2026-10-06,PolicyAdmin,C004_PolicyMovements_2026-11

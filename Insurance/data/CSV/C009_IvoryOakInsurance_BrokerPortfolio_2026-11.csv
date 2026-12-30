@@ -1,0 +1,1001 @@
+﻿ClientCode,ClientName,PolicyNumber,InsuredFirstName,InsuredLastName,ProductType,PolicyStatus,InceptionDate,ReportDate,PremiumAmount,Currency,PaymentFrequency,BrokerCode,BranchCode,TransactionReference,TransactionDate,SourceSystem,SourceFile
+C009,IvoryOak Insurance,C009-409555,Zara,Patel,Whole Life,In Force,2017-05-20,2026-11-30,5682.27,USD,Quarterly,BR0121,024,TX-C009-0000001,2026-11-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-883717,Mia,Adams,Whole Life,Actve,2023-11-10,2026-11-30,2047.97,USD,Semi-Annual,BR0008,033,TX-C009-0000002,2026-11-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-942673,Arjun,Singh,Credit Life,Active,2020-02-17,2026-11-30,5902.04,USD,Semi-Annual,BR0114,036,TX-C009-0000003,2026-11-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-705719,Grace,Patel,Universal Life,Active,2017-10-22,2026-11-30,7311.35,USD,Monthly,BR0141,001,TX-C009-0000004,2026-11-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-627208,Amara,Dlamini,Term Life,Active,2010-05-29,2026-11-30,2945.52,USD,Monthly,BR0015,012,TX-C009-0000005,2026-11-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-534760,Thandi,Naidoo,Universal Life,Pending,2020-05-27,2026-11-30,3902.02,USD,Annual,BR0091,028,TX-C009-0000006,2026-10-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-646076,Ethan,Mokoena,Endowment,Active,2020-11-06,2026-11-30,6537.56,USD,Monthly,BR0055,024,TX-C009-0000007,2026-11-15,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-234257,Thandi,Martin,Universal Life,Active,2010-07-13,2026-11-30,3528.72,USD,Annual,BR0070,025,TX-C009-0000008,2026-10-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-676695,Zara,Singh,Universal Life,Pending,2012-07-07,2026-11-30,1547.63,USD,Monthly,BR0143,001,TX-C009-0000009,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-113075,Noah,Smith,Universal Life,In Force,2016-08-20,2026-11-30,5970.45,USD,Quarterly,BR0007,029,TX-C009-0000010,2026-11-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-714293,Thandi,Patel,Term Life,Active,2021-12-07,2026-11-30,1418.65,USD,Monthly,BR0108,024,TX-C009-0000011,2026-10-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-471858,Amara,Pillay,Term Life,Active,2020-07-18,2026-11-30,6813.99,USD,Annual,BR0126,019,TX-C009-0000012,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-978136,Daniel,Wilson,Whole Life,Lapsed,2016-10-14,2026-11-30,1199.01,USD,Annual,BR0096,019,TX-C009-0000013,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-518232,Isla,Dlamini,Group Life,Active,2017-02-25,2026-11-30,1098.86,USD,Annual,BR0026, 006,TX-C009-0000014,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-302987,Liam,Martin,Universal Life,Active,2016-08-17,2026-11-30,6649.64,USD,Quarterly,BR0031,031,TX-C009-0000015,2026-10-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-174228,Oliver,Clark,Endowment,Active,2018-08-11,2026-11-30,3597.85,USD,Monthly,BR0053,003,TX-C009-0000016,2026-10-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-466006,Arjun,Patel,Endowment,Paid Up,2020-12-13,2026-11-30,703.02,USD,Annual,BR0113,015,TX-C009-0000017,2026-10-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-659458,Mia,Naidoo,Credit Life,Surrendered,2015-03-09,2026-11-30,5457.34,USD,Quarterly,BR0020,025,TX-C009-0000018,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-259630,Aarav,Brown,Endowment,Active,2011-06-29,2026-11-30,6874.23,USD,Monthly,BR0021,010,TX-C009-0000019,2026-11-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-137722,Grace,Martin,Whole Life,Paid Up,2022-11-28,2026-11-30,5215.71,USD,Semi-Annual,BR0144,008,TX-C009-0000020,2026-11-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-842274,Lucas,Singh,Universal Life,Active,2023-11-22,2026-11-30,5649.10,USD,Quarterly,BR0101,039,TX-C009-0000021,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-904387,Arjun,Chen,Whole Life,Active,2012-02-17,2026-11-30,5820.34,USD,Semi-Annual,BR0046,016,TX-C009-0000022,2026-11-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-676120,Mia,Jones,Credit Life,Lapsed,2011-10-20,2026-11-30,7139.20,USD,Semi-Annual,BR0023,015,TX-C009-0000023,2026-10-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-410741,Noah,Khan,Endowment,Surrendered,2015-11-28,2026-11-30,4552.91,USD,Quarterly,BR0001,038,TX-C009-0000024,2026-11-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-275403,Aisha,Mokoena,Whole Life,Lapsed,2012-11-06,2026-11-30,4822.36,USD,Semi-Annual,BR0142,035,TX-C009-0000025,2026-11-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-721460,Mia,Brown,Universal Life,In Force,2017-10-10,2026-11-30,5933.78,USD,Semi-Annual,BR0049,006,TX-C009-0000026,2026-10-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-106838,Noah,Brown,Endowment,Active,2018-06-14,2026-11-30,6776.79,USD,Quarterly,BR0066,045,TX-C009-0000027,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-411377,Noah,Singh,Universal Life,Active,2014-01-16,2026-11-30,1184.51,USD,Semi-Annual,BR0094,014,TX-C009-0000028,2026-11-02,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-160441,Noah,Pillay,Group Life,In Force,2022-08-24,2026-11-30,5655.52,USD,Annual,BR0010,009,TX-C009-0000029,2026-11-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-365538,Aisha,Jones,Credit Life,Lapsed,2015-07-27,2026-11-30,6613.26,USD,Annual,BR0050,037,TX-C009-0000030,2026-11-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-967209,Aarav,Chen,Whole Life,Active,2015-10-17,2026-11-30,8085.08,USD,Quarterly,BR0059,040,TX-C009-0000031,2026-11-03,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-515613,Grace,Mokoena,Group Life,In Force,2013-07-29,2026-11-30,499.72,USD,Monthly,BR0007,015,TX-C009-0000032,2026-10-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566894,Grace,Taylor,Group Life,Pending,2014-12-20,2026-11-30,8339.09,USD,Monthly,BR0054,037,TX-C009-0000033,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-467293,Priya,Adams,Endowment,Active,2025-05-18,2026-11-30,3467.78,USD,Semi-Annual,BR0062,027,TX-C009-0000034,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-917924,Oliver,Clark,Group Life,Paid Up,2019-12-28,2026-11-30,2826.04,USD,Annual,BR0102,012,TX-C009-0000035,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-798435,Ethan,Adams,Universal Life,Active,2023-09-27,2026-11-30,8294.59,USD,Semi-Annual,BR0011,023,TX-C009-0000036,2026-11-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-377352,Isla,Clark,Universal Life,In Force,2010-04-15,2026-11-30,1978.34,USD,Annual,BR0137,008,TX-C009-0000037,2026-11-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-727047,Grace,Naidoo,Endowment,Actve,2020-08-14,2026-11-30,1138.50,USD,Semi-Annual,BR0080,043,TX-C009-0000038,2026-11-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-247015,Arjun,Adams,Universal Life,Active,2025-05-28,2026-11-30,5654.76,USD,Monthly,BR0129,006,TX-C009-0000039,2026-10-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-579101,Amara,Mokoena,Credit Life,Active,2023-11-19,2026-11-30,3236.95,USD,Quarterly,BR0017,026,TX-C009-0000040,2026-11-02,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-194226,Mia,Smith,Credit Life,Active,2022-03-09,2026-11-30,3917.09,USD,Semi-Annual,BR0150,031,TX-C009-0000041,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-656671,Amara,Martin,Whole Life,Active,2018-12-26,2026-11-30,2189.97,USD,Quarterly,BR0135,034,TX-C009-0000042,2026-11-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-780782,Daniel,Martin,Universal Life,Active,2016-08-31,2026-11-30,4022.88,USD,Quarterly,BR0021,044,TX-C009-0000043,2026-11-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-156595,Arjun,Chen,Group Life,Active,2018-07-29,2026-11-30,1646.67,USD,Quarterly,BR0014,004,TX-C009-0000044,2026-10-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-212894,Liam,Mokoena,Whole Life,In Force,2013-08-12,2026-11-30,7238.20,USD,Semi-Annual,BR0068,016,TX-C009-0000045,2026-11-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-262121,Aarav,Khan,Endowment,Paid Up,2023-03-09,2026-11-30,6644.98,USD,Annual,BR0035,020,TX-C009-0000046,2026-11-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-721541,Priya,Patel,Credit Life,In Force,2017-05-05,2026-11-30,1248.04,USD,Monthly,BR0079,012,TX-C009-0000047,2026-10-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-645373,Amara,Adams,Term Life,Active,2025-05-19,2026-11-30,1246.53,USD,Monthly,BR0110,008,TX-C009-0000048,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-356970,Ethan,Khan,Whole Life,Active,2022-10-06,2026-11-30,4520.41,USD,Semi-Annual,BR0123,011,TX-C009-0000049,2026-10-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-757559,Daniel,Clark,Universal Life,Active,2024-05-03,2026-11-30,626.03,USD,Monthly,BR0127,011,TX-C009-0000050,2026-11-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320762,Arjun,Adams,Credit Life,Active,2011-07-10,2026-11-30,1689.14,USD,Annual,BR0073,008,TX-C009-0000051,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-471246,Zara,Brown,Universal Life,Active,2020-11-28,2026-11-30,3807.82,USD,Quarterly,BR0037,015,TX-C009-0000052,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-679464,Daniel,Martin,Group Life,Active,2011-06-11,2026-11-30,3252.62,USD,Quarterly,BR0107,017,TX-C009-0000053,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-729020,Liam,Khan,Group Life,Active,2024-02-14,2026-11-30,1616.65,USD,Monthly,BR0018,029,TX-C009-0000054,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-906571,Oliver,Taylor,Credit Life,Active,2015-02-25,2026-11-30,3736.47,USD,Annual,BR0136, 008,TX-C009-0000055,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-483743,Arjun,Adams,Group Life,Active,2018-01-08,2026-11-30,7843.55,USD,Quarterly,BR0090,022,TX-C009-0000056,2026-10-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-754513,Oliver,,Endowment,Paid Up,2014-01-09,2026-11-30,8455.02,USD,Monthly,BR0114,038,TX-C009-0000057,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-436862,Aarav,Pillay,Group Life,Active,2014-08-31,2026-11-30,6998.62,USD,Semi-Annual,BR0022,038,TX-C009-0000058,2026-10-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-984833,Ethan,Adams,Group Life,Lapsed,2016-08-24,2026-11-30,6976.79,USD,Quarterly,BR0117,011,TX-C009-0000059,2026-11-10,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-443078,Aisha,Adams,Endowment,Active,2013-11-13,2026-11-30,4057.45,USD,Quarterly,BR0097,014,TX-C009-0000060,2026-10-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-275541,Liam,Mokoena,Endowment,Active,2016-01-20,2026-11-30,2181.56,USD,Annual,BR0113, 004,TX-C009-0000061,2026-11-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320202,Thandi,Chen,Group Life,Active,2023-12-22,2026-11-30,8415.46,USD,Semi-Annual,BR0078,024,TX-C009-0000062,2026-11-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-654524,Aarav,Clark,Universal Life,In Force,2010-07-27,2026-11-30,2653.42,USD,Monthly,BR0083,041,TX-C009-0000063,2026-10-31,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-336231,Amara,Clark,Whole Life,Active,2018-05-11,2026-11-30,1888.89,USD,Monthly,BR0047,038,TX-C009-0000064,2026-11-14,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-918967,Oliver,Khan,Universal Life,Paid Up,2021-04-18,2026-11-30,5300.16,USD,Monthly,BR0051,003,TX-C009-0000065,2026-11-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-219259,Amara,Clark,Credit Life,Active,2019-08-23,2026-11-30,4293.81,USD,Monthly,BR0052,022,TX-C009-0000066,2026-10-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-552907,Isla,Smith,Credit Life,Lapsed,2020-07-23,2026-11-30,1274.06,USD,Quarterly,BR0102,045,TX-C009-0000067,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-482925,Isla,Clark,Credit Life,In Force,08/01/2016,2026-11-30,7585.24,USD,Quarterly,BR0049,045,TX-C009-0000068,2026-11-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-745812,Lucas,Singh,Whole Life,Active,2011-02-19,2026-11-30,7742.99,USD,Quarterly,BR0066,014,TX-C009-0000069,2026-10-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-954638,Lucas,Clark,Whole Life,Active,2024-04-10,2026-11-30,3296.03,USD,Semi-Annual,BR0053,032,TX-C009-0000070,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-920296,Aisha,Clark,Endowment,Active,2021-11-25,2026-11-30,4168.36,USD,Semi-Annual,BR0073,020,TX-C009-0000071,2026-11-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-842982,Isla,Khan,Term Life,Active,2013-07-04,2026-11-30,3881.47,USD,Semi-Annual,BR0041,038,TX-C009-0000072,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-470398,Aarav,Adams,Group Life,Paid Up,2023-04-07,2026-11-30,6985.17,USD,Semi-Annual,BR0053,030,TX-C009-0000073,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-980145,Zara,Dlamini,Endowment,Active,2025-03-19,2026-11-30,2417.20,USD,Semi-Annual,BR0022,005,TX-C009-0000074,2026-10-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-252391,Noah,Singh,Universal Life,In Force,2010-11-13,2026-11-30,3012.23,USD,Annual,BR0084,025,TX-C009-0000075,2026-10-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-178952,Oliver,Khan,Whole Life,Lapsed,2020-10-23,2026-11-30,4779.63,USD,Semi-Annual,BR0136,017,TX-C009-0000076,2026-10-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-636658,Lucas,Martin,Endowment,Pending,2021-04-05,2026-11-30,4370.47,USD,Annual,BR0150,009,TX-C009-0000077,2026-10-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-392027,Arjun,Dlamini,Group Life,Active,2011-06-06,2026-11-30,3650.16,USD,Semi-Annual,BR0112,027,TX-C009-0000078,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-842453,Noah,Pillay,Term Life,Surrendered,2023-12-14,2026-11-30,4762.88,USD,Monthly,BR0108,043,TX-C009-0000079,2026-11-17,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-302344,Oliver,Mokoena,Universal Life,Active,2025-04-05,2026-11-30,975.30,USD,Monthly,BR0088,013,TX-C009-0000080,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-274743,Thandi,Chen,Term Life,Surrendered,2025-06-29,2026-11-30,8161.40,USD,Monthly,BR0143,016,TX-C009-0000081,2026-11-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-703803,Aarav,Dlamini,Credit Life,Active,2023-06-25,2026-11-30,330.34,USD,Annual,BR0090,013,TX-C009-0000082,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-410672,Liam,Chen,Group Life,Surrendered,2021-12-10,2026-11-30,2164.27,USD,Quarterly,BR0117,035,TX-C009-0000083,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-347130,Amara,Taylor,Group Life,Active,2023-10-06,2026-11-30,4235.74,USD,Semi-Annual,BR0146,007,TX-C009-0000084,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-485672,Priya,Dlamini,Group Life,Active,2017-04-25,2026-11-30,5922.76,USD,Monthly,BR0081,004,TX-C009-0000085,2026-11-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-774397,Thandi,Brown,Universal Life,Active,2020-01-01,2026-11-30,2822.22,USD,Quarterly,BR0138,029,TX-C009-0000086,2026-11-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-934098,Liam,Wilson,Whole Life,Active,2018-01-19,2026-11-30,7173.71,USD,Annual,BR0082,016,TX-C009-0000087,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-800123,Noah,Chen,Group Life,Active,2018-02-19,2026-11-30,6065.18,USD,Quarterly,BR0044,040,TX-C009-0000088,2026-10-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-234573,Priya,Singh,Whole Life,Pending,2024-12-18,2026-11-30,4466.57,USD,Monthly,BR0118,025,TX-C009-0000089,2026-10-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-796340,Priya,Wilson,Credit Life,Active,2017-07-01,2026-11-30,5736.27,USD,Monthly,BR0020,024,TX-C009-0000090,2026-10-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-216073,Noah,Khan,Endowment,Active,2011-05-26,2026-11-30,637.58,USD,Monthly,BR0056,029,TX-C009-0000091,2026-11-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-429508,Thandi,Wilson,Group Life,Active,2015-01-16,2026-11-30,4342.98,USD,Semi-Annual,BR0111,022,TX-C009-0000092,2026-10-15,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-870581,Aarav,Khan,Credit Life,Pending,2020-02-12,2026-11-30,6908.06,USD,Quarterly,BR0002,015,TX-C009-0000093,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-760473,Grace,Clark,Term Life,Active,2020-07-12,2026-11-30,"USD 4,737.49",USD,Semi-Annual,BR0090,015,TX-C009-0000094,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-354225,Amara,Adams,Endowment,Paid Up,2022-05-09,2026-11-30,4165.20,USD,Annual,BR0059,014,TX-C009-0000095,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-583672,Oliver,Patel,Universal Life,Active,31/13/2024,2026-11-30,980.31,USD,Quarterly,BR0124,027,TX-C009-0000096,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-160558,Oliver,Martin,Credit Life,Active,2024-03-12,2026-11-30,1588.22,USD,Quarterly,BR0065,028,TX-C009-0000097,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-528419,Amara,Naidoo,Group Life,Active,2017-07-24,2026-11-30,1215.86,USD,Monthly,BR0070,001,TX-C009-0000098,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-787693,Aarav,Martin,Group Life,Paid Up,2010-11-19,2026-11-30,6544.45,USD,Quarterly,BR0120,013,TX-C009-0000099,2026-10-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-824545,Lucas,Chen,Group Life,Paid Up,2019-11-08,2026-11-30,5203.72,USD,Quarterly,BR0132,042,TX-C009-0000100,2026-11-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-366253,Lucas,Naidoo,Credit Life,In Force,2024-03-30,2026-11-30,6735.55,USD,Quarterly,BR0102,032,TX-C009-0000101,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-851968,Liam,Adams,Endowment,Active,2012-01-31,2026-11-30,1468.04,USD,Annual,BR0019,034,TX-C009-0000102,2026-11-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-398265,Mia,Singh,Credit Life,Active,2023-05-29,2026-11-30,480.48,USD,Annual,BR0112,002,TX-C009-0000103,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-920103,Amara,Dlamini,Group Life,Pending,2024-01-20,2026-11-30,8138.87,USD,Quarterly,BR0083,028,TX-C009-0000104,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-514555,Thandi,Taylor,Whole Life,Active,2016-07-10,2026-11-30,5219.10,USD,Monthly,BR0008,022,TX-C009-0000105,2026-11-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-146018,Noah,Taylor,Endowment,Active,2012-05-07,2026-11-30,1876.08,USD,Semi-Annual,BR0110,035,TX-C009-0000106,2026-11-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-928414,Amara,Singh,Whole Life,Active,2018-07-08,2026-11-30,7604.48,USD,Quarterly,BR0147,036,TX-C009-0000107,2026-10-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-166317,Arjun,Singh,Endowment,Lapsed,2016-03-28,2026-11-30,3874.92,USD,Annual,BR0103,024,TX-C009-0000108,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-520576,Isla,Adams,Term Life,Active,2023-12-13,2026-11-30,7557.91,USD,Semi-Annual,BR0045,022,TX-C009-0000109,2026-10-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-648128,Amara,Taylor,Endowment,Active,2020-02-25,2026-11-30,3923.38,USD,Semi-Annual,BR0010,011,TX-C009-0000110,2026-10-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-333405,Isla,Mokoena,Endowment,Lapsed,2018-03-23,2026-11-30,4277.32,USD,Annual,BR0013,021,TX-C009-0000111,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-549306,Amara,Smith,Term Life,Active,2025-05-27,2026-11-30,7314.65,USD,Monthly,BR0116,041,TX-C009-0000112,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-991532,Priya,Wilson,Universal Life,Active,2013-08-07,2026-11-30,7138.32,USD,Monthly,BR0096, 005,TX-C009-0000113,2026-10-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-223274,Ethan,Wilson,Credit Life,Paid Up,2024-02-05,2026-11-30,4956.17,USD,Semi-Annual,BR0115,023,TX-C009-0000114,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-173394,Lucas,Jones,Endowment,Active,2022-07-04,2026-11-30,7520.31,USD,Monthly,BR0075,032,TX-C009-0000115,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-718557,Ethan,Naidoo,Term Life,Active,2017-10-20,2026-11-30,"6,363.22",USD,Annual,BR0148,041,TX-C009-0000116,2026-11-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-486688,Zara,Patel,Universal Life,Surrendered,2023-06-08,2026-11-30,6022.75,USD,Quarterly,BR0136,014,TX-C009-0000117,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-950010,Aarav,Khan,Credit Life,Pending,2013-07-06,2026-11-30,3875.40,USD,Annual,BR0100,009,TX-C009-0000118,2026-10-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-748395,Liam,Khan,Universal Life,Active,2025-07-25,2026-11-30,7076.15,USD,Quarterly,BR0050,026,TX-C009-0000119,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-420288,Mia,Brown,Term Life,Paid Up,2017-06-25,2026-11-30,4914.64,USD,Annual,BR0110,026,TX-C009-0000120,2026-11-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-300386,Thandi,Patel,Endowment,Active,2021-12-10,2026-11-30,6788.20,USD,Annual,BR0102,014,TX-C009-0000121,2026-11-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-795916,Aarav,Naidoo,Endowment,Active,2011-01-11,2026-11-30,790.96,USD,Monthly,BR0068,009,TX-C009-0000122,2026-10-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-399316,Priya,Singh,Group Life,Active,2015-07-21,2026-11-30,6208.24,USD,Semi-Annual,BR0083,045,TX-C009-0000123,2026-11-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-556499,Liam,Patel,Group Life,Active,2014-09-11,2026-11-30,3149.02,USD,Monthly,BR0112,041,TX-C009-0000124,2026-11-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-695598,Aarav,Martin,Whole Life,Active,2017-11-15,2026-11-30,7276.74,USD,Monthly,BR0148,038,TX-C009-0000125,2026-11-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-223182,Grace,Khan,Credit Life,Active,2015-12-05,2026-11-30,6465.31,USD,Semi-Annual,BR0107,023,TX-C009-0000126,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-595293,Liam,Naidoo,Endowment,Active,2014-03-17,2026-11-30,5062.47,USD,Semi-Annual,BR0085,005,TX-C009-0000127,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-754519,Aisha,Pillay,Endowment,Active,2023-01-24,2026-11-30,1846.02,USD,Quarterly,BR0008,043,TX-C009-0000128,2026-11-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-740030,Grace,Khan,Credit Life,Active,2020-12-09,2026-11-30,2979.82,USD,Annual,BR0106,003,TX-C009-0000129,2026-11-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-492348,Mia,Chen,Term Life,Active,2012-03-14,2026-11-30,5117.59,USD,Monthly,BR0002,014,TX-C009-0000130,2026-11-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-570223,Ethan,Martin,Group Life,In Force,2011-09-15,2026-11-30,7374.04,USD,Annual,BR0123,009,TX-C009-0000131,2026-10-31,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-392348,Aarav,Chen,Whole Life,Active,2012-01-15,2026-11-30,5643.91,USD,Quarterly,BR0041,020,TX-C009-0000132,2026-10-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-717541,Aisha,Khan,Credit Life,Active,2010-03-23,2026-11-30,1281.70,USD,Monthly,BR0056,041,TX-C009-0000133,2026-10-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-394530,Noah,Singh,Group Life,Lapsed,2011-05-07,2026-11-30,7667.72,USD,Monthly,BR0003,021,TX-C009-0000134,2026-10-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-279023,Daniel,Mokoena,Whole Life,Active,2013-10-19,2026-11-30,7388.40,USD,Annual,BR0022,007,TX-C009-0000135,2026-11-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-711661,Oliver,Dlamini,Whole Life,Active,2025-02-10,2026-11-30,2633.41,USD,Annual,BR0024,015,TX-C009-0000136,2026-11-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-163489,Amara,,Term Life,Active,2025-11-27,2026-11-30,5533.30,USD,Quarterly,BR0096,027,TX-C009-0000137,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-833967,Thandi,Brown,Group Life,Paid Up,2019-03-30,2026-11-30,2942.74,USD,Annual,BR0150,045,TX-C009-0000138,2026-10-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-627328,Daniel,Naidoo,Endowment,Paid Up,2024-08-13,2026-11-30,4858.10,USD,Monthly,BR0013,011,TX-C009-0000139,2026-10-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance, C009-970673 ,Lucas,Adams,Universal Life,Active,2025-09-13,2026-11-30,7663.32,USD,Monthly,BR0030,007,TX-C009-0000140,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-847686,Mia,Clark,Credit Life,Paid Up,2015-01-15,2026-11-30,6816.42,USD,Annual,BR0119,026,TX-C009-0000141,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-919272,Liam,Martin,Term Life,Pending,2024-04-27,2026-11-30,5765.78,USD,Annual,BR0074,014,TX-C009-0000142,2026-11-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-289236,Daniel,Pillay,Term Life,Active,2022-03-09,2026-11-30,5156.73,USD,Semi-Annual,BR0069,029,TX-C009-0000143,2026-11-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-497532,Noah,Chen,Whole Life,Lapsed,2019-01-02,2026-11-30,2039.73,USD,Quarterly,BR0045,027,TX-C009-0000144,2026-10-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-620695,Priya,Adams,Term Life,Pending,2020-09-13,2026-11-30,4969.06,USD,Quarterly,BR0119,032,TX-C009-0000145,2026-10-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-528882,Aarav,Clark,Group Life,Active,2012-06-06,2026-11-30,7493.87,USD,Quarterly,BR0049,016,TX-C009-0000146,2026-11-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-810832,Noah,Adams,Credit Life,Lapsed,2015-02-23,2026-11-30,4151.22,USD,Annual,BR0098,039,TX-C009-0000147,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-719778,Zara,Smith,Endowment,In Force,2010-08-10,2026-11-30,3258.97,USD,Monthly,BR0135,031,TX-C009-0000148,2026-10-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-215294,Noah,Jones,Universal Life,Active,2012-08-10,2026-11-30,5495.53,USD,Annual,BR0071,001,TX-C009-0000149,2026-10-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-156478,Lucas,Smith,Credit Life,In Force,2010-07-15,2026-11-30,2481.68,USD,Monthly,BR0059,032,TX-C009-0000150,2026-11-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-310813,Aarav,Martin,Group Life,Active,2015-07-25,2026-11-30,1904.74,USD,Semi-Annual,BR0123,024,TX-C009-0000151,2026-11-15,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-812337,Ethan,Clark,Endowment,Active,2010-10-06,2026-11-30,4962.67,USD,Monthly,BR0009, 009,TX-C009-0000152,2026-11-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-601272,Priya,Wilson,Credit Life,Active,2010-11-10,2026-11-30,4030.84,USD,Quarterly,BR0020,002,TX-C009-0000153,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-407215,Liam,Smith,Credit Life,Active,2011-06-13,2026-11-30,3224.92,USD,Monthly,BR0120,041,TX-C009-0000154,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-484248,Mia,Naidoo,Credit Life,Active,2021-09-03,2026-11-30,4438.13,USD,Quarterly,BR0115,035,TX-C009-0000155,2026-11-01,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-554944,Oliver,Brown,Credit Life,Active,2010-01-25,2026-11-30,7680.74,USD,Quarterly,BR0075,022,TX-C009-0000156,2026-11-19,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-494922,Zara,Mokoena,Credit Life,Active,2016-05-22,2026-11-30,6822.44,USD,Quarterly,BR0010,007,TX-C009-0000157,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-985248,Daniel,Singh,Endowment,In Force,2022-03-13,2026-11-30,5674.00,USD,Semi-Annual,BR0072,028,TX-C009-0000158,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-104467,Amara,Taylor,Term Life,Active,2011-01-26,2026-11-30,5041.73,USD,Annual,BR0118,015,TX-C009-0000159,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-249271,Priya,Mokoena,Term Life,Active,2015-01-26,2026-11-30,7887.86,USD,Semi-Annual,BR0133,035,TX-C009-0000160,2026-11-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-136528,Zara,Mokoena,Endowment,Active,2012-09-08,2026-11-30,2432.08,USD,Quarterly,BR0047,016,TX-C009-0000161,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-797999,Daniel,Khan,Endowment,Active,2022-04-12,2026-11-30,5427.29,USD,Monthly,BR0026,007,TX-C009-0000162,2026-11-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-309131,Aarav,Naidoo,Group Life,Surrendered,2018-09-14,2026-11-30,5388.34,USD,Monthly,BR0085,034,TX-C009-0000163,2026-11-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-730319,Aisha,Brown,Whole Life,Active,2022-09-05,2026-11-30,3115.14,USD,Annual,BR0129,022,TX-C009-0000164,2026-10-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-436013,Noah,Singh,Group Life,Lapsed,2024-07-13,2026-11-30,5791.63,USD,Semi-Annual,BR0013,011,TX-C009-0000165,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-696774,Priya,Clark,Credit Life,Lapsed,2013-12-06,2026-11-30,6456.67,USD,Quarterly,BR0097, 037,TX-C009-0000166,2026-11-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-277857,Aisha,Adams,Whole Life,Active,2016-08-28,2026-11-30,2217.68,USD,Quarterly,BR0127,028,TX-C009-0000167,2026-11-17,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-784023,Grace,Chen,Credit Life,In Force,2014-09-29,2026-11-30,4182.72,USD,Quarterly,BR0056,037,TX-C009-0000168,2026-11-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-731604,Mia,Pillay,Group Life,Active,2017-11-15,2026-11-30,722.45,USD,Monthly,BR0093,016,TX-C009-0000169,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-879785,Amara,Patel,Credit Life,Active,2017-10-18,2026-11-30,6143.12,USD,Annual,BR0123,004,TX-C009-0000170,2026-11-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-191121,Mia,Singh,Universal Life,Active,2015-09-17,2026-11-30,4772.02,USD,Annual,BR0054,005,TX-C009-0000171,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-805878,Isla,Khan,Whole Life,In Force,2020-07-07,2026-11-30,1287.12,USD,Semi-Annual,BR0037,026,TX-C009-0000172,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-504617,Lucas,Wilson,Term Life,Lapsed,2024-09-03,2026-11-30,2315.56,USD,Quarterly,BR0017,033,TX-C009-0000173,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-357373,Amara,Brown,Group Life,In Force,2022-03-27,2026-11-30,681.43,USD,Monthly,BR0083,039,TX-C009-0000174,2026-11-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-668314,Mia,Brown,Group Life,Lapsed,2012-04-05,2026-11-30,6110.48,USD,Annual,BR0129,040,TX-C009-0000175,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-376469,Grace,Dlamini,Whole Life,Lapsed,2017-10-30,2026-11-30,3732.46,USD,Annual,BR0027, 010,TX-C009-0000176,2026-11-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-871158,Isla,Smith,Credit Life,Lapsed,2016-11-24,2026-11-30,6042.55,USD,Monthly,BR0098,011,TX-C009-0000177,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-703799,Zara,Chen,Whole Life,Lapsed,2022-04-09,2026-11-30,2286.32,USD,Annual,BR0122,024,TX-C009-0000178,2026-10-01,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-364199,Noah,Patel,Whole Life,Actve,2023-03-28,2026-11-30,4319.77,USD,Semi-Annual,BR0080,013,TX-C009-0000179,2026-11-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-792945,Aarav,Taylor,Whole Life,Active,2015-07-13,2026-11-30,2862.95,USD,Annual,BR0032,025,TX-C009-0000180,2026-11-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-146531,Grace,Naidoo,Credit Life,Active,2010-03-25,2026-11-30,4365.66,USD,Quarterly,BR0040,011,TX-C009-0000181,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-496668,Daniel,Taylor,Whole Life,Lapsed,2015-05-08,2026-11-30,8076.69,USD,Monthly,BR0131,007,TX-C009-0000182,2026-10-31,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-800169,Oliver,Pillay,Group Life,Active,2013-06-09,2026-11-30,8236.34,USD,Quarterly,BR0096,013,TX-C009-0000183,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-478452,Oliver,Naidoo,Universal Life,Active,2023-06-05,2026-11-30,2258.46,USD,Quarterly,BR0026,023,TX-C009-0000184,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-581283,Mia,Smith,Group Life,Actve,2016-12-15,2026-11-30,8103.76,USD,Monthly,BR0092,017,TX-C009-0000185,2026-11-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-906607,Zara,Chen,Endowment,Active,2024-08-13,2026-11-30,8396.93,USD,Quarterly,BR0101,029,TX-C009-0000186,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-445120,Noah,Pillay,Whole Life,Active,2016-04-15,2026-11-30,2952.23,USD,Monthly,BR0145,002,TX-C009-0000187,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-541709,Noah,Wilson,Endowment,Surrendered,2016-09-05,2026-11-30,794.61,USD,Annual,BR0084,030,TX-C009-0000188,2026-11-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-134140,Liam,Smith,Whole Life,Lapsed,2010-05-02,2026-11-30,"USD 6,232.78",USD,Quarterly,BR0127,045,TX-C009-0000189,2026-10-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-884399,Oliver,Taylor,Endowment,Active,2024-02-05,2026-11-30,6569.50,USD,Quarterly,BR0143,003,TX-C009-0000190,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-528366,Mia,Singh,Whole Life,Active,2011-10-18,2026-11-30,7343.00,USD,Quarterly,BR0050,022,TX-C009-0000191,2026-10-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-281637,Lucas,Pillay,Whole Life,Lapsed,2015-03-23,2026-11-30,5693.06,USD,Monthly,BR0033,017,TX-C009-0000192,2026-10-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-112952,Mia,Clark,Group Life,Active,2019-10-06,2026-11-30,4253.64,USD,Annual,BR0076,012,TX-C009-0000193,2026-11-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-534631,Amara,Taylor,Universal Life,Surrendered,2016-11-01,2026-11-30,5737.39,USD,Semi-Annual,BR0106,015,TX-C009-0000194,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-572963,Liam,Brown,Group Life,Pending,2018-09-12,2026-11-30,3931.78,USD,Semi-Annual,BR0082,021,TX-C009-0000195,2026-11-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-346274,Lucas,Smith,Term Life,Paid Up,2013-05-27,2026-11-30,6677.14,USD,Semi-Annual,BR0055,030,TX-C009-0000196,2026-10-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-166168,Lucas,Smith,Universal Life,Active,2022-09-25,2026-11-30,4380.56,USD,Quarterly,BR0005, 002,TX-C009-0000197,2026-11-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-176301,Lucas,Clark,Group Life,Active,2010-12-19,2026-11-30,5678.93,USD,Monthly,BR0141,031,TX-C009-0000198,2026-11-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-366386,Isla,Martin,Whole Life,Active,2014-07-17,2026-11-30,4966.91,USD,Monthly,BR0001,013,TX-C009-0000199,2026-11-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-739841,Zara,Brown,Term Life,Paid Up,2014-05-28,2026-11-30,4844.49,USD,Monthly,BR0043,025,TX-C009-0000200,2026-11-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-655201,Arjun,Jones,Whole Life,Active,2014-09-02,2026-11-30,1324.33,USD,Semi-Annual,BR0042,016,TX-C009-0000201,2026-10-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-520542,Arjun,Jones,Group Life,Active,2019-10-16,2026-11-30,3935.57,USD,Annual,BR0070,022,TX-C009-0000202,2026-11-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-372835,Ethan,Patel,Universal Life,Active,2012-09-18,2026-11-30,4158.53,USD,Annual,BR0140,038,TX-C009-0000203,2026-11-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566528,Aisha,Clark,Term Life,Paid Up,2014-02-25,2026-11-30,2599.88,USD,Monthly,BR0057,013,TX-C009-0000204,2026-11-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-535994,Priya,Taylor,Universal Life,Active,2013-12-09,2026-11-30,1793.15,USD,Quarterly,BR0130,034,TX-C009-0000205,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-465331,Thandi,Patel,Group Life,Pending,2016-01-08,2026-11-30,6983.54,USD,Monthly,BR0126,010,TX-C009-0000206,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-331686,Liam,Brown,Universal Life,Active,2021-02-23,2026-11-30,7856.20,USD,Quarterly,BR0137,040,TX-C009-0000207,2026-11-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-275907,Isla,Patel,Group Life,Active,2014-05-05,2026-11-30,8124.10,USD,Semi-Annual,BR0118,009,TX-C009-0000208,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-327212,Oliver,Clark,Term Life,Active,2023-08-24,2026-11-30,6097.05,USD,Annual,BR0081,029,TX-C009-0000209,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-972389,Zara,Brown,Group Life,Lapsed,2025-08-28,2026-11-30,5044.10,USD,Semi-Annual,BR0086,003,TX-C009-0000210,2026-11-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-727139,Grace,Naidoo,Universal Life,Pending,2024-10-18,2026-11-30,983.68,USD,Monthly,BR0005,011,TX-C009-0000211,2026-11-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-578652,Noah,Naidoo,Endowment,Pending,2017-10-26,2026-11-30,3779.84,USD,Semi-Annual,BR0051,020,TX-C009-0000212,2026-11-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-120190,Aarav,Adams,Endowment,Active,2025-05-29,2026-11-30,3650.21,USD,Monthly,BR0064,018,TX-C009-0000213,2026-11-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-332628,Mia,Jones,Term Life,Active,2013-02-28,2026-11-30,7569.22,USD,Monthly,BR0012,034,TX-C009-0000214,2026-11-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-489276,Daniel,Singh,Universal Life,Active,2016-02-06,2026-11-30,8202.76,USD,Monthly,BR0058,029,TX-C009-0000215,2026-10-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-645425,Mia,Martin,Credit Life,Active,2025-03-02,2026-11-30,2597.28,USD,Annual,BR0056,039,TX-C009-0000216,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-711738,Mia,Singh,Universal Life,Paid Up,2014-01-24,2026-11-30,8197.04,USD,Annual,BR0018,038,TX-C009-0000217,2026-10-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-488578,Isla,Naidoo,Credit Life,Paid Up,2012-08-25,2026-11-30,2060.95,USD,Quarterly,BR0138,010,TX-C009-0000218,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-216819,Daniel,Martin,Universal Life,In Force,2021-09-23,2026-11-30,3785.74,USD,Monthly,BR0047, 004,TX-C009-0000219,2026-11-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-847222,Noah,Brown,Endowment,In Force,2018-03-13,2026-11-30,6979.01,USD,Annual,BR0129,025,TX-C009-0000220,2026-10-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-555037,Aisha,Brown,Group Life,Surrendered,2016-04-05,2026-11-30,7123.31,USD,Semi-Annual,BR0114,001,TX-C009-0000221,2026-10-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-215659,Zara,Smith,Group Life,Paid Up,2025-05-24,2026-11-30,2784.91,USD,Quarterly,BR0097,010,TX-C009-0000222,2026-10-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-260431,Mia,Martin,Group Life,Lapsed,2022-11-15,2026-11-30,1107.80,USD,Monthly,BR0072,043,TX-C009-0000223,2026-10-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-840929,Daniel,Singh,Term Life,Active,2020-04-04,2026-11-30,4433.98,USD,Quarterly,BR0143,002,TX-C009-0000224,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-345681,Aisha,Dlamini,Universal Life,Paid Up,2025-02-14,2026-11-30,7573.13,USD,Monthly,BR0033,023,TX-C009-0000225,2026-10-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-950122,Lucas,Khan,Group Life,Active,2021-03-26,2026-11-30,2905.13,USD,Semi-Annual,BR0068,038,TX-C009-0000226,2026-11-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-676621,Priya,Khan,Whole Life,Lapsed,2012-06-15,2026-11-30,6664.02,USD,Monthly,BR0045,028,TX-C009-0000227,2026-10-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-431163,Ethan,Brown,Group Life,Active,2015-12-27,2026-11-30,3746.98,USD,Quarterly,BR0034,034,TX-C009-0000228,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-229466,Noah,Patel,Endowment,Pending,2016-08-18,2026-11-30,3571.71,USD,Annual,BR0102,025,TX-C009-0000229,2026-10-19,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-313253,Grace,Clark,Credit Life,Lapsed,2012-07-12,2026-11-30,924.83,USD,Annual,BR0027,006,TX-C009-0000230,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-553699,Isla,Jones,Universal Life,Active,2020-10-08,2026-11-30,7681.90,USD,Monthly,BR0086,005,TX-C009-0000231,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-614244,Daniel,Khan,Credit Life,Active,2019-05-28,2026-11-30,,USD,Semi-Annual,BR0085,026,TX-C009-0000232,2026-10-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-432178,Lucas,Adams,Credit Life,Active,2012-11-10,2026-11-30,2246.23,USD,Monthly,BR0141,015,TX-C009-0000233,2026-11-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-345722,Mia,Adams,Credit Life,Active,2016-08-18,2026-11-30,3817.25,USD,Quarterly,BR0046, 005,TX-C009-0000234,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-461402,Arjun,Patel,Whole Life,In Force,2022-08-15,2026-11-30,7218.98,USD,Semi-Annual,BR0063,025,TX-C009-0000235,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-726587,Noah,Adams,Whole Life,Pending,2021-01-08,2026-11-30,1115.51,USD,Quarterly,BR0119,040,TX-C009-0000236,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-767498,Thandi,Wilson,Endowment,Active,2013-11-10,2026-11-30,8011.16,USD,Semi-Annual,BR0004,039,TX-C009-0000237,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-593670,Oliver,Singh,Universal Life,Lapsed,2024-03-21,2026-11-30,7375.31,USD,Semi-Annual,BR0046,018,TX-C009-0000238,2026-10-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-963739,Oliver,Adams,Group Life,Surrendered,2024-01-19,2026-11-30,2831.95,USD,Quarterly,BR0105,008,TX-C009-0000239,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-250850,Isla,Mokoena,Group Life,Active,2019-03-14,2026-11-30,2405.71,USD,Semi-Annual,BR0011,037,TX-C009-0000240,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-925148,Amara,Mokoena,Whole Life,Active,2021-10-19,2026-11-30,893.13,USD,Monthly,BR0024,029,TX-C009-0000241,2026-10-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-628016,Mia,Singh,Credit Life,Paid Up,2017-12-28,2026-11-30,1165.99,USD,Annual,BR0067, 044,TX-C009-0000242,2026-10-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-692831,Noah,Mokoena,Credit Life,Active,2021-10-12,2026-11-30,4796.03,USD,Semi-Annual,BR0082,038,TX-C009-0000243,2026-11-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-213203,Oliver,Chen,Group Life,Surrendered,2014-07-07,2026-11-30,3908.09,USD,Annual,BR0063,006,TX-C009-0000244,2026-10-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-219112,Daniel,Jones,Whole Life,Paid Up,2010-04-07,2026-11-30,4920.89,USD,Semi-Annual,BR0006,031,TX-C009-0000245,2026-10-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-615768,Mia,Patel,Group Life,Active,2023-06-09,2026-11-30,1559.47,USD,Quarterly,BR0041,029,TX-C009-0000246,2026-11-02,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-904299,Amara,Pillay,Credit Life,Active,2024-06-24,2026-11-30,2788.71,USD,Monthly,BR0081,025,TX-C009-0000247,2026-10-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance, C009-820466 ,Ethan,Khan,Term Life,Active,2021-08-11,2026-11-30,4423.74,USD,Semi-Annual,BR0071,006,TX-C009-0000248,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-706511,Ethan,Singh,Group Life,Active,2012-06-11,2026-11-30,4581.18,USD,Semi-Annual,BR0066,001,TX-C009-0000249,2026-10-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-310249,Aisha,Naidoo,Endowment,In Force,2016-09-14,2026-11-30,7552.27,USD,Monthly,BR0101, 019,TX-C009-0000250,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-173417,Zara,Clark,Endowment,Pending,2023-02-23,2026-11-30,7547.40,USD,Monthly,BR0140,002,TX-C009-0000251,2026-10-14,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-705925,Grace,Singh,Credit Life,Active,2012-02-17,2026-11-30,5805.23,USD,Semi-Annual,BR0122,038,TX-C009-0000252,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-572030,Aarav,Khan,Universal Life,Lapsed,2019-11-21,2026-11-30,1545.95,USD,Annual,BR0145,007,TX-C009-0000253,2026-11-05,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-969477,Daniel,Martin,Universal Life,Active,2025-10-14,2026-11-30,1870.71,USD,Annual,BR0026,012,TX-C009-0000254,2026-10-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-232060,Liam,Chen,Group Life,Lapsed,2013-12-06,2026-11-30,5350.47,USD,Monthly,BR0135,033,TX-C009-0000255,2026-11-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-217105,Mia,Jones,Term Life,Surrendered,2015-01-10,2026-11-30,2663.04,USD,Semi-Annual,BR0047,017,TX-C009-0000256,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-640087,Lucas,Brown,Group Life,Active,2014-03-26,2026-11-30,4739.25,USD,Quarterly,BR0025,017,TX-C009-0000257,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-696876,Aarav,Mokoena,Credit Life,Active,2010-02-19,2026-11-30,7037.72,USD,Monthly,BR0118,011,TX-C009-0000258,2026-10-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-496314,Grace,Patel,Universal Life,Active,2016-09-01,2026-11-30,2749.62,USD,Semi-Annual,BR0045,012,TX-C009-0000259,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-183721,Daniel,Adams,Endowment,Active,2013-01-31,2026-11-30,4265.17,USD,Monthly,BR0064,039,TX-C009-0000260,2026-11-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-688463,Arjun,Smith,Whole Life,Pending,2022-01-29,2026-11-30,361.34,USD,Monthly,BR0052,024,TX-C009-0000261,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-865974,Lucas,Khan,Whole Life,Active,2019-07-27,2026-11-30,2515.90,USD,Quarterly,BR0114,021,TX-C009-0000262,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-517491,Zara,Khan,Endowment,Active,2018-07-21,2026-11-30,3379.75,USD,Annual,BR0010,021,TX-C009-0000263,2026-10-15,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-283683,Noah,Smith,Whole Life,Active,02/01/2023,2026-11-30,2063.41,USD,Monthly,BR0148,002,TX-C009-0000264,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-439207,Priya,Singh,Group Life,Active,2010-10-31,2026-11-30,6728.62,USD,Semi-Annual,BR0040,025,TX-C009-0000265,2026-10-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-765044,Noah,Wilson,Endowment,Lapsed,2024-08-14,2026-11-30,2580.97,USD,Annual,BR0117,021,TX-C009-0000266,2026-11-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-116448,Arjun,Pillay,Term Life,Active,2021-12-23,2026-11-30,8421.54,USD,Quarterly,BR0115,040,TX-C009-0000267,2026-11-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-751095,Aarav,Martin,Group Life,Active,2020-01-08,2026-11-30,5170.10,USD,Monthly,BR0089,003,TX-C009-0000268,2026-11-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-306906,Oliver,Chen,Whole Life,Active,2019-07-15,2026-11-30,288.33,USD,Annual,BR0013,044,TX-C009-0000269,2026-11-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-737908,Isla,Adams,Term Life,Active,2019-05-30,2026-11-30,1895.40,USD,Quarterly,BR0110,013,TX-C009-0000270,2026-11-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-669456,Isla,Clark,Universal Life,Active,2021-10-09,2026-11-30,4847.30,USD,Quarterly,BR0112,011,TX-C009-0000271,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-555038,Arjun,Mokoena,Whole Life,In Force,2010-10-17,2026-11-30,7216.84,USD,Monthly,BR0064,016,TX-C009-0000272,2026-11-28,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-427285,Isla,Khan,Term Life,Active,2014-03-25,2026-11-30,1719.32,USD,Monthly,BR0020,020,TX-C009-0000273,2026-11-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-514278,Daniel,Dlamini,Credit Life,Active,2015-01-15,2026-11-30,924.94,USD,Semi-Annual,BR0087,008,TX-C009-0000274,2026-11-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-466216,Thandi,Pillay,Universal Life,Active,2020-07-14,2026-11-30,3782.57,USD,Annual,BR0032,011,TX-C009-0000275,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-829957,Amara,Wilson,Whole Life,Active,2016-01-24,2026-11-30,7995.79,USD,Monthly,BR0101,015,TX-C009-0000276,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566405,Priya,Jones,Whole Life,Lapsed,2021-01-13,2026-11-30,8080.56,USD,Monthly,BR0112,029,TX-C009-0000277,2026-11-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-483888,Aisha,Mokoena,Whole Life,Active,2015-03-18,2026-11-30,7763.68,USD,Semi-Annual,BR0032,043,TX-C009-0000278,2026-10-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-122743,Zara,Jones,Credit Life,Active,2019-04-02,2026-11-30,4201.72,USD,Quarterly,BR0146,033,TX-C009-0000279,2026-11-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-253676,Aisha,Taylor,Group Life,Active,2011-10-23,2026-11-30,2989.17,USD,Semi-Annual,BR0129,020,TX-C009-0000280,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-952950,Aisha,Khan,Universal Life,Active,2023-03-27,2026-11-30,2280.77,USD,Annual,BR0076,007,TX-C009-0000281,2026-11-15,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-371535,Daniel,Mokoena,Group Life,Active,2025-05-19,2026-11-30,,USD,Annual,BR0112,037,TX-C009-0000282,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-791302,Amara,Clark,Term Life,Active,2023-01-26,2026-11-30,2849.54,USD,Quarterly,BR0127,006,TX-C009-0000283,2026-11-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-720938,Liam,Naidoo,Credit Life,Pending,2010-06-22,2026-11-30,1858.12,USD,Quarterly,BR0073,024,TX-C009-0000284,2026-11-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-165190,Grace,Dlamini,Endowment,Active,2024-03-01,2026-11-30,5408.29,USD,Monthly,BR0045,019,TX-C009-0000285,2026-11-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-729449,Mia,Wilson,Universal Life,Pending,2014-03-10,2026-11-30,427.99,USD,Annual,BR0083,043,TX-C009-0000286,2026-11-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-519815,Thandi,Martin,Group Life,Paid Up,2022-10-04,2026-11-30,5257.64,USD,Semi-Annual,BR0003,008,TX-C009-0000287,2026-10-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-970582,Mia,Singh,Universal Life,Active,2014-10-28,2026-11-30,6844.33,USD,Monthly,BR0079,011,TX-C009-0000288,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-983500,Aisha,Jones,Universal Life,Active,2025-12-25,2026-11-30,2280.80,USD,Quarterly,BR0114,026,TX-C009-0000289,2026-10-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-668812,Mia,,Universal Life,Active,2013-04-24,2026-11-30,8477.18,USD,Annual,BR0050,006,TX-C009-0000290,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-547133,Ethan,Brown,Credit Life,Active,2013-10-15,2026-11-30,2944.56,USD,Monthly,BR0022,033,TX-C009-0000291,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-291279,Arjun,Martin,Term Life,Active,2018-04-01,2026-11-30,7284.55,USD,Semi-Annual,BR0031,007,TX-C009-0000292,2026-11-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-240583,Ethan,Brown,Credit Life,Pending,2013-05-24,2026-11-30,7750.22,USD,Semi-Annual,BR0077,009,TX-C009-0000293,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-688917,Oliver,Jones,Endowment,Paid Up,2023-03-03,2026-11-30,6723.02,USD,Monthly,BR0042,043,TX-C009-0000294,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-887680,Mia,Jones,Whole Life,Active,2023-07-13,2026-11-30,4177.48,USD,Quarterly,BR0020,018,TX-C009-0000295,2026-10-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-962925,Amara,Adams,Credit Life,Active,2019-05-03,2026-11-30,1567.57,USD,Monthly,BR0143,032,TX-C009-0000296,2026-11-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-794350,Arjun,Chen,Credit Life,Active,2022-02-02,2026-11-30,6370.47,USD,Semi-Annual,BR0009,003,TX-C009-0000297,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-168187,Isla,Adams,Term Life,Active,2018-07-22,2026-11-30,1014.00,USD,Annual,BR0138,015,TX-C009-0000298,2026-10-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-129439,Mia,Taylor,Whole Life,Active,2020-01-03,2026-11-30,7751.18,USD,Quarterly,BR0037,027,TX-C009-0000299,2026-11-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-768655,Oliver,Wilson,Group Life,Active,2025-11-20,2026-11-30,387.59,USD,Semi-Annual,BR0077,029,TX-C009-0000300,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-953818,Lucas,Wilson,Credit Life,Active,2021-02-20,2026-11-30,322.97,USD,Semi-Annual,BR0039,043,TX-C009-0000301,2026-11-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-533002,Priya,Taylor,Term Life,Pending,2017-10-21,2026-11-30,8183.12,USD,Annual,BR0035,022,TX-C009-0000302,2026-11-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-228653,Amara,Dlamini,Endowment,Active,2022-05-18,2026-11-30,3073.56,USD,Monthly,BR0129,020,TX-C009-0000303,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-293788,Thandi,Naidoo,Whole Life,Active,2014-06-09,2026-11-30,7841.72,USD,Annual,BR0021,010,TX-C009-0000304,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-100467,Ethan,Patel,Whole Life,Active,2025-04-28,2026-11-30,6444.07,USD,Semi-Annual,BR0061,039,TX-C009-0000305,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-596890,Aarav,Smith,Universal Life,Active,2021-02-11,2026-11-30,6626.60,USD,Semi-Annual,BR0096,017,TX-C009-0000306,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-108519,Noah,Chen,Endowment,In Force,2011-06-14,2026-11-30,5221.05,USD,Semi-Annual,BR0025,035,TX-C009-0000307,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-952946,Aarav,Wilson,Universal Life,Active,2023-08-06,2026-11-30,8340.31,USD,Quarterly,BR0028,015,TX-C009-0000308,2026-10-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-252151,Aisha,Wilson,Universal Life,Active,2020-03-30,2026-11-30,8398.41,USD,Annual,BR0145,045,TX-C009-0000309,2026-10-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-497280,Isla,Patel,Universal Life,Active,2024-05-04,2026-11-30,,USD,Annual,BR0006,034,TX-C009-0000310,2026-11-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-766967,Noah,Wilson,Endowment,Active,2021-12-08,2026-11-30,2485.65,USD,Annual,BR0109,036,TX-C009-0000311,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-365405,Aisha,Patel,Endowment,Active,2013-06-02,2026-11-30,1601.76,USD,Semi-Annual,BR0116,015,TX-C009-0000312,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-561216,Priya,Jones,Term Life,Active,2013-06-15,2026-11-30,6224.07,USD,Semi-Annual,BR0145,042,TX-C009-0000313,2026-11-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-385494,Grace,Martin,Group Life,Active,2024-02-03,2026-11-30,5729.18,USD,Quarterly,BR0073,033,TX-C009-0000314,2026-10-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-905026,Isla,Taylor,Universal Life,Active,2015-03-20,2026-11-30,828.72,USD,Annual,BR0100,024,TX-C009-0000315,2026-10-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-265632,Noah,Jones,Whole Life,Active,2020-09-14,2026-11-30,3650.20,USD,Semi-Annual,BR0124,036,TX-C009-0000316,2026-10-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-684059,Priya,Naidoo,Universal Life,Pending,2017-01-24,2026-11-30,5631.93,USD,Monthly,BR0103,019,TX-C009-0000317,2026-10-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566807,Isla,Chen,Universal Life,Paid Up,2011-11-16,2026-11-30,2639.47,USD,Annual,BR0001,018,TX-C009-0000318,2026-11-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-269333,Noah,Clark,Universal Life,Actve,2020-05-26,2026-11-30,6720.11,USD,Annual,BR0141,008,TX-C009-0000319,2026-10-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-503766,Amara,Mokoena,Group Life,Active,2019-09-01,2026-11-30,3549.47,USD,Annual,BR0024,002,TX-C009-0000320,2026-11-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-918048,Daniel,Patel,Credit Life,Active,2022-03-07,2026-11-30,3361.34,USD,Quarterly,BR0134,028,TX-C009-0000321,2026-11-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-333137,Liam,Clark,Endowment,Surrendered,2020-11-30,2026-11-30,3011.20,USD,Semi-Annual,BR0043,041,TX-C009-0000322,2026-10-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-380991,Liam,Clark,Whole Life,Active,2021-02-02,2026-11-30,1162.00,USD,Monthly,BR0096,014,TX-C009-0000323,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-562694,Noah,Mokoena,Group Life,Active,2012-09-23,2026-11-30,7209.00,USD,Annual,BR0086,006,TX-C009-0000324,2026-10-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-249916,Oliver,Chen,Universal Life,Active,2013-04-29,2026-11-30,7904.79,USD,Semi-Annual,BR0064,040,TX-C009-0000325,2026-11-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-681688,Aisha,Martin,Universal Life,Active,2010-03-22,2026-11-30,4870.62,USD,Monthly,BR0117,036,TX-C009-0000326,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-958355,Thandi,Clark,Universal Life,Active,2015-11-02,2026-11-30,4878.81,USD,Annual,BR0055,017,TX-C009-0000327,2026-11-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-593817,Ethan,Martin,Whole Life,Active,2013-04-19,2026-11-30,4673.36,USD,Annual,BR0108,008,TX-C009-0000328,2026-10-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-522374,Thandi,Patel,Group Life,Paid Up,2012-06-27,2026-11-30,5431.67,USD,Monthly,BR0017,007,TX-C009-0000329,2026-10-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-514235,Isla,Martin,Term Life,Active,2020-05-03,2026-11-30,3575.52,USD,Semi-Annual,BR0054,039,,2026-11-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-704697,Grace,Mokoena,Credit Life,Active,2013-07-18,2026-11-30,8317.68,USD,Monthly,BR0078,016,TX-C009-0000331,2026-11-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-669068,Lucas,Khan,Whole Life,Lapsed,2014-04-19,2026-11-30,3213.63,USD,Annual,BR0086,004,TX-C009-0000332,2026-11-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-712683,Mia,Smith,Credit Life,Active,2019-09-27,2026-11-30,2938.09,USD,Monthly,BR0076,004,TX-C009-0000333,2026-11-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-130452,Thandi,Chen,Credit Life,In Force,2010-02-13,2026-11-30,,USD,Annual,BR0093,039,TX-C009-0000334,2026-10-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-629384,Lucas,Mokoena,Term Life,Lapsed,2016-03-26,2026-11-30,4743.64,USD,Monthly,BR0058,042,TX-C009-0000335,2026-11-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-308735,Ethan,Wilson,Endowment,Active,2016-09-19,2026-11-30,4191.45,USD,Monthly,BR0068,037,TX-C009-0000336,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-716689,Liam,Smith,Universal Life,Active,2013-01-20,2026-11-30,5590.91,USD,Quarterly,BR0025,031,TX-C009-0000337,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-392912,Thandi,Wilson,Universal Life,Active,2015-03-17,2026-11-30,4861.95,USD,Monthly,BR0132,015,TX-C009-0000338,2026-11-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-219839,Amara,Clark,Endowment,Active,2010-05-10,2026-11-30,2149.21,USD,Annual,BR0037,012,TX-C009-0000339,2026-11-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-888624,Liam,Adams,Universal Life,Active,2021-10-13,2026-11-30,8021.52,USD,Semi-Annual,BR0043,001,TX-C009-0000340,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-266090,Zara,Pillay,Endowment,Active,2011-10-03,2026-11-30,3958.50,USD,Annual,BR0099,045,TX-C009-0000341,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-827507,Liam,Taylor,Credit Life,Active,2013-12-07,2026-11-30,2802.52,USD,Monthly,BR0073,026,TX-C009-0000342,2026-11-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-198178,Oliver,Clark,Term Life,Active,2016-07-13,2026-11-30,3683.52,USD,Semi-Annual,BR0044,043,TX-C009-0000343,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-247104,Grace,Jones,Universal Life,Active,2012-01-26,2026-11-30,4082.67,USD,Semi-Annual,BR0031,023,TX-C009-0000344,2026-10-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-746632,Isla,Chen,Credit Life,Paid Up,2010-06-02,2026-11-30,1048.97,USD,Monthly,BR0093,022,TX-C009-0000345,2026-10-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-341124,Aisha,Mokoena,Term Life,Active,2013-08-13,2026-11-30,2969.17,USD,Semi-Annual,BR0074,005,TX-C009-0000346,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-163482,Aisha,Mokoena,Term Life,Pending,15/02/2013,2026-11-30,1732.54,USD,Semi-Annual,BR0110,013,TX-C009-0000347,2026-10-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-183588,Thandi,Taylor,Term Life,Active,2014-08-26,2026-11-30,1993.66,USD,Annual,BR0072,030,TX-C009-0000348,2026-11-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-831514,Mia,Patel,Whole Life,Pending,2014-12-24,2026-11-30,8142.64,USD,Annual,BR0008,011,TX-C009-0000349,2026-10-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-369988,Priya,Brown,Universal Life,Active,2017-05-21,2026-11-30,4420.06,USD,Monthly,BR0041,018,TX-C009-0000350,2026-10-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-904573,Liam,Dlamini,Universal Life,Active,2014-06-08,2026-11-30,5557.34,USD,Semi-Annual,BR0024,023,TX-C009-0000351,2026-10-28,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-739258,Ethan,Chen,Universal Life,Active,2020-01-19,2026-11-30,288.87,USD,Annual,BR0067,010,TX-C009-0000352,2026-10-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-469344,Arjun,Patel,Group Life,Active,2021-11-02,2026-11-30,7518.97,USD,Annual,BR0108,016,TX-C009-0000353,2026-11-25,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-785108,Noah,Pillay,Credit Life,Active,2025-09-17,2026-11-30,1570.90,USD,Annual,BR0021,037,TX-C009-0000354,2026-10-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-916419,Mia,Jones,Term Life,Active,2015-01-27,2026-11-30,7390.86,USD,Semi-Annual,BR0027,036,TX-C009-0000355,2026-10-14,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-414311,Aisha,Khan,Universal Life,Lapsed,2025-08-05,2026-11-30,1353.40,USD,Monthly,BR0086,040,TX-C009-0000356,2026-10-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-853887,Priya,Dlamini,Universal Life,Active,2011-07-23,2026-11-30,3875.92,USD,Annual,BR0099,042,TX-C009-0000357,2026-11-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-650533,Amara,Mokoena,Whole Life,Active,2010-05-16,2026-11-30,793.08,USD,Semi-Annual,BR0092,044,TX-C009-0000358,2026-10-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-344351,Aarav,Pillay,Credit Life,Lapsed,2020-06-25,2026-11-30,,USD,Annual,BR0057,004,TX-C009-0000359,2026-10-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-436750,Oliver,Jones,Term Life,Active,2011-01-17,2026-11-30,3447.76,USD,Monthly,BR0041,036,TX-C009-0000360,2026-11-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-574459,Noah,Adams,Term Life,Active,2013-11-16,2026-11-30,7961.18,USD,Quarterly,BR0064,042,TX-C009-0000361,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-377643,Isla,Chen,Group Life,Active,2014-08-16,2026-11-30,1791.92,USD,Annual,BR0008,015,TX-C009-0000362,2026-11-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-841700,Daniel,Mokoena,Universal Life,Pending,2016-04-22,2026-11-30,4118.25,USD,Annual,BR0092,038,TX-C009-0000363,2026-10-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-679872,Mia,Wilson,Term Life,Pending,2023-05-27,2026-11-30,1914.77,USD,Annual,BR0144,008,TX-C009-0000364,2026-10-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-594732,Grace,Dlamini,Credit Life,Active,2011-07-13,2026-11-30,1948.57,USD,Annual,BR0119,003,TX-C009-0000365,2026-11-19,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-504751,Aisha,Dlamini,Group Life,Lapsed,2019-09-28,2026-11-30,7730.76,USD,Annual,BR0050,043,TX-C009-0000366,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-645835,Ethan,Smith,Whole Life,Active,2021-08-12,2026-11-30,2867.90,USD,Semi-Annual,BR0033,045,TX-C009-0000367,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-109908,Aarav,Dlamini,Universal Life,Lapsed,2021-11-20,2026-11-30,7756.06,USD,Annual,BR0036,043,TX-C009-0000368,2026-11-15,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-579771,Thandi,Adams,Credit Life,Lapsed,2015-08-26,2026-11-30,1588.02,USD,Semi-Annual,BR0139,027,TX-C009-0000369,2026-11-19,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-247147,Ethan,Wilson,Group Life,Active,2024-10-17,2026-11-30,2051.60,USD,Semi-Annual,BR0094,028,TX-C009-0000370,2026-10-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-768078,Arjun,Smith,Endowment,In Force,2010-04-17,2026-11-30,1828.02,USD,Annual,BR0026,015,TX-C009-0000371,2026-11-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-369526,Liam,Wilson,Universal Life,Active,2025-11-13,2026-11-30,5521.12,USD,Monthly,BR0005,038,TX-C009-0000372,2026-11-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-861346,Mia,Taylor,Credit Life,Active,2020-07-20,2026-11-30,2998.54,USD,Annual,BR0089,027,TX-C009-0000373,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-324491,Isla,Pillay,Whole Life,Active,2016-04-05,2026-11-30,5798.91,USD,Monthly,BR0023,014,TX-C009-0000374,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-698473,Mia,Brown,Term Life,Active,2022-08-02,2026-11-30,7136.82,USD,Annual,BR0046,045,TX-C009-0000375,2026-11-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-168672,Aarav,Clark,Whole Life,Active,2021-10-21,2026-11-30,6101.01,USD,Quarterly,BR0142, 037,TX-C009-0000376,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-207903,Thandi,Martin,Credit Life,Lapsed,2023-04-19,2026-11-30,1859.50,USD,Semi-Annual,BR0108,012,TX-C009-0000377,2026-11-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-111542,Isla,Clark,Credit Life,Active,2025-04-06,2026-11-30,934.76,USD,Monthly,BR0022,035,TX-C009-0000378,2026-11-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-684745,Grace,Smith,Term Life,Active,2022-01-05,2026-11-30,4135.02,USD,Quarterly,BR0124,025,TX-C009-0000379,2026-10-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-435359,Amara,Dlamini,Credit Life,Paid Up,2024-11-29,2026-11-30,4490.04,USD,Monthly,BR0038,007,TX-C009-0000380,2026-10-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-392155,Lucas,Taylor,Whole Life,In Force,2020-03-12,2026-11-30,4496.10,USD,Quarterly,BR0038,006,TX-C009-0000381,2026-10-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-549204,Zara,Mokoena,Whole Life,Lapsed,2012-02-27,2026-11-30,4834.22,USD,Monthly,BR0026,029,TX-C009-0000382,2026-11-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-641500,Zara,Singh,Credit Life,Surrendered,2013-11-19,2026-11-30,4757.17,USD,Monthly,BR0082,001,TX-C009-0000383,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-446524,Lucas,Chen,Group Life,Lapsed,2023-12-10,2026-11-30,4964.95,USD,Semi-Annual,BR0065,027,TX-C009-0000384,2026-10-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-513190,Liam,Singh,Credit Life,Active,2011-02-11,2026-11-30,2249.14,USD,Annual,BR0072,034,TX-C009-0000385,2026-10-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-456066,Aisha,Pillay,Endowment,Active,2012-02-23,2026-11-30,336.57,USD,Semi-Annual,BR0108, 028,TX-C009-0000386,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-496090,Aisha,Taylor,Endowment,Active,2012-01-03,2026-11-30,,USD,Monthly,BR0146,007,TX-C009-0000387,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-499535,Aarav,Chen,Whole Life,Lapsed,2013-04-06,2026-11-30,1665.82,USD,Annual,BR0053,036,TX-C009-0000388,2026-10-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-729793,Arjun,Dlamini,Whole Life,In Force,2020-09-28,2026-11-30,2826.96,USD,Annual,BR0068,034,TX-C009-0000389,2026-11-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-316181,Mia,Martin,Whole Life,Active,2022-03-18,2026-11-30,1194.83,USD,Annual,BR0081,020,TX-C009-0000390,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-273909,Zara,Clark,Whole Life,Active,2014-03-01,2026-11-30,5555.58,USD,Quarterly,BR0095,001,TX-C009-0000391,2026-10-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-981822,Ethan,Brown,Endowment,Surrendered,2022-10-04,2026-11-30,3105.82,USD,Monthly,BR0136,035,TX-C009-0000392,2026-11-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-380948,Arjun,,Whole Life,Active,2011-10-29,2026-11-30,4137.67,USD,Monthly,BR0042,042,TX-C009-0000393,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-740787,Lucas,Martin,Term Life,Active,2018-05-14,2026-11-30,7265.84,USD,Annual,BR0067,003,TX-C009-0000394,2026-11-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-958650,Aarav,Taylor,Credit Life,Paid Up,2024-04-01,2026-11-30,5226.29,USD,Monthly,BR0058,022,TX-C009-0000395,2026-10-14,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-750594,Amara,Smith,Credit Life,Active,2025-12-23,2026-11-30,313.50,USD,Semi-Annual,BR0078,038,TX-C009-0000396,2026-11-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-900252,Amara,Jones,Group Life,Active,2023-02-06,2026-11-30,3471.01,USD,Semi-Annual,BR0042,035,TX-C009-0000397,2026-10-19,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-454416,Daniel,Khan,Group Life,Paid Up,2019-08-09,2026-11-30,673.03,USD,Quarterly,BR0084,035,TX-C009-0000398,2026-10-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-732474,Ethan,Khan,Term Life,Active,2022-05-11,2026-11-30,7494.96,USD,Quarterly,BR0146,023,TX-C009-0000399,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-461430,Priya,Taylor,Whole Life,Active,2018-02-14,2026-11-30,2678.71,USD,Monthly,BR0115,016,TX-C009-0000400,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-243504,Isla,Smith,Credit Life,Pending,2020-01-17,2026-11-30,7898.39,USD,Annual,BR0125,014,TX-C009-0000401,2026-10-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-689356,Arjun,Smith,Credit Life,Active,2010-04-04,2026-11-30,1957.03,USD,Annual,BR0140,042,TX-C009-0000402,2026-11-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-376147,Amara,Singh,Group Life,Active,2012-03-26,2026-11-30,4062.57,USD,Monthly,BR0090,017,TX-C009-0000403,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-896713,Amara,Singh,Endowment,Active,2011-12-22,2026-11-30,6034.60,USD,Annual,BR0092,028,TX-C009-0000404,2026-10-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-814459,Oliver,Clark,Group Life,In Force,2023-06-18,2026-11-30,7437.80,USD,Semi-Annual,BR0050,044,TX-C009-0000405,2026-11-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-930695,Noah,Brown,Group Life,Active,2017-09-11,2026-11-30,7426.76,USD,Quarterly,BR0018,011,TX-C009-0000406,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-414679,Daniel,Mokoena,Credit Life,Active,2011-01-05,2026-11-30,7310.71,USD,Quarterly,BR0128,018,TX-C009-0000407,2026-11-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-769159,Priya,Martin,Group Life,Active,2021-11-07,2026-11-30,7339.94,USD,Monthly,BR0127,038,TX-C009-0000408,2026-10-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-822072,Aarav,Smith,Universal Life,Lapsed,2025-02-15,2026-11-30,,USD,Quarterly,BR0028,038,TX-C009-0000409,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-921241,Grace,Wilson,Whole Life,Active,2018-12-12,2026-11-30,8477.57,USD,Semi-Annual,BR0036,032,TX-C009-0000410,2026-11-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-507694,Amara,Chen,Universal Life,Paid Up,2020-03-05,2026-11-30,4533.71,USD,Annual,BR0053,042,TX-C009-0000411,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-733811,Amara,Mokoena,Group Life,Lapsed,2014-02-21,2026-11-30,4074.22,USD,Semi-Annual,BR0046,017,TX-C009-0000412,2026-10-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-985677,Lucas,Jones,Whole Life,Lapsed,2014-12-09,2026-11-30,6000.39,USD,Quarterly,BR0122,017,TX-C009-0000413,2026-11-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320396,Daniel,,Term Life,Active,2022-09-23,2026-11-30,2682.64,USD,Semi-Annual,BR0083,036,TX-C009-0000414,2026-10-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-955317,Priya,Wilson,Whole Life,Surrendered,2025-07-28,2026-11-30,7689.04,USD,Monthly,BR0042, 003,TX-C009-0000415,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-482395,Priya,Patel,Endowment,In Force,2023-05-21,2026-11-30,5995.48,USD,Quarterly,BR0049,006,TX-C009-0000416,2026-11-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-302587,Amara,Khan,Credit Life,Active,2014-07-20,2026-11-30,5192.05,USD,Annual,BR0105,015,TX-C009-0000417,2026-10-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-260938,Arjun,Naidoo,Universal Life,Active,2023-08-23,2026-11-30,8304.09,USD,Semi-Annual,BR0051,009,TX-C009-0000418,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-924711,Isla,Martin,Universal Life,Lapsed,2021-07-27,2026-11-30,3095.26,USD,Annual,BR0147,005,TX-C009-0000419,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-408778,Aisha,Wilson,Credit Life,Active,2013-09-02,2026-11-30,1207.09,USD,Monthly,BR0084,019,TX-C009-0000420,2026-10-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-515158,Oliver,Smith,Endowment,Active,2023-06-07,2026-11-30,4761.33,USD,Annual,BR0026,030,TX-C009-0000421,2026-10-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-811760,Grace,Naidoo,Endowment,Active,2021-12-09,2026-11-30,691.32,USD,Semi-Annual,BR0050,023,TX-C009-0000422,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-901474,Lucas,Mokoena,Endowment,Active,2015-09-04,2026-11-30,2362.81,USD,Semi-Annual,BR0118,013,TX-C009-0000423,2026-11-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-395133,Isla,Jones,Group Life,Active,2013-03-01,2026-11-30,3271.95,USD,Annual,BR0063,035,TX-C009-0000424,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-849782,Oliver,Wilson,Group Life,Active,2012-08-29,2026-11-30,4154.65,USD,Annual,BR0061,016,TX-C009-0000425,2026-10-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-276277,Liam,Patel,Group Life,Active,2011-12-17,2026-11-30,6906.42,USD,Semi-Annual,BR0038,022,TX-C009-0000426,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-871820,Ethan,Chen,Credit Life,Paid Up,20/06/2019,2026-11-30,639.50,USD,Quarterly,BR0013,008,TX-C009-0000427,2026-10-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-305043,Aisha,Patel,Universal Life,In Force,2015-02-28,2026-11-30,8178.90,USD,Quarterly,BR0039,023,TX-C009-0000428,2026-10-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-779890,Zara,Brown,Endowment,Pending,2025-05-11,2026-11-30,2765.76,USD,Semi-Annual,BR0119,025,TX-C009-0000429,2026-10-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-952855,Noah,Adams,Endowment,Active,2021-05-29,2026-11-30,1455.80,USD,Annual,BR0010,022,TX-C009-0000430,2026-11-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-303120,Grace,Chen,Group Life,Active,2014-01-14,2026-11-30,4878.30,USD,Semi-Annual,BR0059,034,TX-C009-0000431,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-648394,Thandi,Jones,Endowment,Active,2018-11-29,2026-11-30,4413.61,USD,Semi-Annual,BR0013,001,TX-C009-0000432,2026-10-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-180926,Aarav,Adams,Group Life,Lapsed,2024-08-03,2026-11-30,"7,393.04",USD,Monthly,BR0079,008,TX-C009-0000433,2026-11-14,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-435825,Noah,Dlamini,Group Life,Paid Up,2011-06-21,2026-11-30,6462.53,USD,Annual,BR0148,045,TX-C009-0000434,2026-11-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-626646,Ethan,Naidoo,Universal Life,Active,2023-06-06,2026-11-30,6869.98,USD,Quarterly,BR0086,013,TX-C009-0000435,2026-11-01,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-497570,Liam,Patel,Universal Life,Paid Up,2017-06-30,2026-11-30,7558.83,USD,Semi-Annual,BR0003,039,TX-C009-0000436,2026-10-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-710515,Aarav,Martin,Universal Life,Lapsed,2023-11-19,2026-11-30,8320.60,USD,Semi-Annual,BR0041,044,TX-C009-0000437,2026-10-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-572451,Thandi,Singh,Term Life,Lapsed,2018-11-30,2026-11-30,5735.38,USD,Monthly,BR0043,014,TX-C009-0000438,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-648453,Isla,Khan,Credit Life,Active,2012-02-15,2026-11-30,2160.57,USD,Semi-Annual,BR0036,027,TX-C009-0000439,2026-11-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-130731,Mia,Smith,Universal Life,Pending,2010-08-04,2026-11-30,2376.39,USD,Semi-Annual,BR0073,032,TX-C009-0000440,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-591094,Liam,Khan,Credit Life,In Force,2013-11-28,2026-11-30,6907.02,USD,Monthly,BR0031,002,TX-C009-0000441,2026-10-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-750050,Aisha,Khan,Endowment,Active,2018-07-11,2026-11-30,3192.76,USD,Annual,BR0067,028,TX-C009-0000442,2026-10-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-749791,Aisha,Mokoena,Endowment,In Force,2016-02-24,2026-11-30,7986.12,USD,Annual,BR0117,026,TX-C009-0000443,2026-10-15,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-909360,Daniel,Patel,Whole Life,Active,2013-10-28,2026-11-30,2660.88,USD,Quarterly,BR0104,030,TX-C009-0000444,2026-11-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-993479,Ethan,Naidoo,Universal Life,Lapsed,2023-07-23,2026-11-30,802.74,USD,Semi-Annual,BR0114,018,TX-C009-0000445,2026-10-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-481039,Isla,Mokoena,Group Life,Active,2010-11-30,2026-11-30,2388.09,USD,Quarterly,BR0039,039,TX-C009-0000446,2026-11-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-647612,Amara,Dlamini,Endowment,Active,2020-09-14,2026-11-30,4734.10,USD,Semi-Annual,BR0107,013,TX-C009-0000447,2026-10-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-778949,Ethan,Adams,Group Life,Pending,2022-10-09,2026-11-30,1555.15,USD,Annual,BR0074,041,TX-C009-0000448,2026-11-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-649360,Aarav,Martin,Whole Life,Active,2010-07-26,2026-11-30,1429.55,USD,Semi-Annual,BR0023,004,TX-C009-0000449,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-784176,Aarav,Pillay,Endowment,Active,2016-08-06,2026-11-30,5176.89,USD,Monthly,BR0126,017,TX-C009-0000450,2026-10-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-664993,Liam,Wilson,Term Life,Lapsed,2018-12-19,2026-11-30,2440.72,USD,Semi-Annual,BR0011,028,TX-C009-0000451,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-929337,Oliver,Pillay,Whole Life,Active,2022-10-14,2026-11-30,,USD,Monthly,BR0087,025,TX-C009-0000452,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-219922,Aarav,Wilson,Term Life,Active,2013-06-29,2026-11-30,967.90,USD,Quarterly,BR0053,019,TX-C009-0000453,2026-10-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-835874,Amara,Chen,Universal Life,Lapsed,2016-01-26,2026-11-30,2244.31,USD,Semi-Annual,BR0018,003,TX-C009-0000454,2026-10-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-477460,Mia,Jones,Group Life,Surrendered,2016-01-30,2026-11-30,779.49,USD,Monthly,BR0029,022,TX-C009-0000455,2026-10-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-369786,Priya,Clark,Whole Life,Active,2024-01-04,2026-11-30,5608.88,USD,Semi-Annual,BR0083,022,TX-C009-0000456,2026-11-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-161411,Grace,Brown,Universal Life,Active,2022-01-21,2026-11-30,6729.62,USD,Semi-Annual,BR0098,040,TX-C009-0000457,2026-10-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-941763,Lucas,Taylor,Term Life,In Force,2024-06-20,2026-11-30,,USD,Quarterly,BR0046,026,TX-C009-0000458,2026-10-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-834392,Thandi,Jones,Term Life,Active,2021-04-09,2026-11-30,4001.63,USD,Annual,BR0122,030,TX-C009-0000459,2026-11-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-183029,Ethan,Jones,Whole Life,Active,2011-01-25,2026-11-30,759.07,USD,Annual,BR0133,005,TX-C009-0000460,2026-11-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-197834,Zara,Chen,Whole Life,Active,2010-10-20,2026-11-30,3209.88,USD,Monthly,BR0094,045,TX-C009-0000461,2026-11-14,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-848953,Mia,Adams,Endowment,Active,2015-12-23,2026-11-30,5083.90,USD,Semi-Annual,BR0095,024,TX-C009-0000462,2026-11-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-697383,Liam,Brown,Credit Life,Lapsed,2012-04-18,2026-11-30,752.36,USD,Annual,BR0128,036,TX-C009-0000463,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-239975,Mia,Naidoo,Term Life,Pending,2025-08-11,2026-11-30,336.93,USD,Monthly,BR0060,001,TX-C009-0000464,2026-10-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-739497,Aisha,Chen,Credit Life,In Force,30/08/2014,2026-11-30,1806.44,USD,Quarterly,BR0109,002,TX-C009-0000465,2026-10-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-286561,Lucas,Clark,Universal Life,Active,2011-08-20,2026-11-30,3719.79,USD,Quarterly,BR0144,024,TX-C009-0000466,2026-11-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-103656,Isla,Patel,Endowment,Lapsed,2017-08-30,2026-11-30,967.73,USD,Annual,BR0129,042,TX-C009-0000467,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320352,Priya,Adams,Universal Life,Lapsed,2010-02-06,2026-11-30,3381.03,USD,Annual,BR0120,023,TX-C009-0000468,2026-11-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-434945,Aarav,Taylor,Group Life,Lapsed,2012-04-15,2026-11-30,367.88,USD,Semi-Annual,BR0053,016,TX-C009-0000469,2026-10-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-951694,Isla,Brown,Endowment,Active,2022-07-30,2026-11-30,5368.64,USD,Quarterly,BR0056,006,TX-C009-0000470,2026-10-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-585862,Isla,Wilson,Term Life,Actve,2017-11-03,2026-11-30,4314.20,USD,Quarterly,BR0084,001,TX-C009-0000471,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-644824,Amara,Naidoo,Term Life,Active,2011-03-17,2026-11-30,687.44,USD,Quarterly,BR0037,043,TX-C009-0000472,2026-10-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320842,Aarav,Dlamini,Whole Life,Active,2010-07-13,2026-11-30,5437.61,USD,Semi-Annual,BR0035,043,TX-C009-0000473,2026-11-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-961135,Zara,Chen,Universal Life,Paid Up,2010-10-06,2026-11-30,2247.73,USD,Annual,BR0122,030,TX-C009-0000474,2026-11-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-680863,Zara,Mokoena,Universal Life,Active,2020-10-18,2026-11-30,3119.30,USD,Semi-Annual,BR0088,042,TX-C009-0000475,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-482331,Grace,Pillay,Universal Life,Active,2011-09-09,2026-11-30,6780.52,USD,Monthly,BR0003,001,TX-C009-0000476,2026-11-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-234426,Aisha,Taylor,Group Life,Active,2023-05-27,2026-11-30,7958.34,USD,Annual,BR0009,012,TX-C009-0000477,2026-10-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-876325,Mia,Singh,Group Life,Lapsed,2010-06-06,2026-11-30,4708.25,USD,Semi-Annual,BR0037,005,TX-C009-0000478,2026-10-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-194631,Zara,Clark,Universal Life,Active,2015-01-28,2026-11-30,7885.49,USD,Annual,BR0033,012,TX-C009-0000479,2026-11-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-550825,Mia,Patel,Universal Life,Active,2012-05-11,2026-11-30,5457.90,USD,Quarterly,BR0150,031,TX-C009-0000480,2026-11-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-929365,Amara,Patel,Endowment,In Force,2021-11-09,2026-11-30,5341.00,USD,Quarterly,BR0042,031,TX-C009-0000481,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-365498,Grace,Chen,Endowment,Surrendered,2018-05-22,2026-11-30,4420.31,USD,Quarterly,BR0020,010,TX-C009-0000482,2026-11-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-631827,Noah,Clark,Term Life,In Force,2018-04-05,2026-11-30,2259.65,USD,Semi-Annual,BR0139,037,TX-C009-0000483,2026-11-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-720946,Oliver,Pillay,Universal Life,Paid Up,2010-02-01,2026-11-30,2850.08,USD,Semi-Annual,BR0036,015,TX-C009-0000484,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-796012,Lucas,Pillay,Whole Life,Active,2016-05-23,2026-11-30,7225.07,USD,Annual,BR0087,015,TX-C009-0000485,2026-11-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-816583,Liam,Dlamini,Credit Life,Active,2020-04-17,2026-11-30,7765.66,USD,Semi-Annual,BR0148,009,TX-C009-0000486,2026-11-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-509611,Aisha,Taylor,Group Life,Paid Up,2012-09-04,2026-11-30,5593.13,USD,Monthly,BR0034,011,TX-C009-0000487,2026-10-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-927708,Liam,Pillay,Whole Life,Paid Up,2012-02-10,2026-11-30,1668.10,USD,Semi-Annual,BR0091,013,TX-C009-0000488,2026-10-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-358389,Liam,Chen,Group Life,Paid Up,2011-07-13,2026-11-30,4049.12,USD,Quarterly,BR0015,031,TX-C009-0000489,2026-11-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-478846,Isla,Naidoo,Endowment,Lapsed,2015-09-26,2026-11-30,7986.62,USD,Annual,BR0062,009,TX-C009-0000490,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-613375,Isla,Chen,Group Life,Surrendered,2017-03-23,2026-11-30,7351.65,USD,Monthly,BR0131,017,TX-C009-0000491,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-918158,Ethan,Adams,Universal Life,Active,2023-09-10,2026-11-30,8062.50,USD,Monthly,BR0037,038,TX-C009-0000492,2026-11-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-769510,Amara,Brown,Whole Life,Active,2021-03-09,2026-11-30,3895.96,USD,Semi-Annual,BR0095,004,TX-C009-0000493,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-320610,Isla,Naidoo,Universal Life,Active,2021-12-26,2026-11-30,7415.82,USD,Semi-Annual,BR0121,030,TX-C009-0000494,2026-10-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-264983,Amara,Khan,Universal Life,Active,2016-02-13,2026-11-30,1390.43,USD,Quarterly,BR0107,007,TX-C009-0000495,2026-10-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-378962,Oliver,Brown,Credit Life,Pending,2024-03-17,2026-11-30,2456.99,USD,Monthly,BR0010,011,TX-C009-0000496,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-655536,Mia,Dlamini,Endowment,Active,2022-05-22,2026-11-30,6187.11,USD,Semi-Annual,BR0088,037,TX-C009-0000497,2026-10-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-904473,Aarav,Dlamini,Term Life,In Force,2017-02-03,2026-11-30,3586.97,USD,Annual,BR0028,039,TX-C009-0000498,2026-10-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-153670,Liam,Brown,Universal Life,Active,2023-10-07,2026-11-30,5278.05,USD,Semi-Annual,BR0014,038,TX-C009-0000499,2026-11-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-924865,Noah,Chen,Term Life,Active,2011-12-27,2026-11-30,8432.93,USD,Annual,BR0089,002,TX-C009-0000500,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-589535,Aisha,Martin,Universal Life,Pending,2023-06-20,2026-11-30,6238.55,USD,Monthly,BR0069,002,TX-C009-0000501,2026-11-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-360014,Aisha,,Credit Life,Active,2019-04-19,2026-11-30,2722.61,USD,Annual,BR0059,022,TX-C009-0000502,2026-11-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-659117,Isla,Naidoo,Group Life,Surrendered,2018-07-10,2026-11-30,6908.52,USD,Annual,BR0040,014,TX-C009-0000503,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-588502,Amara,Adams,Endowment,Paid Up,2016-09-05,2026-11-30,2046.20,USD,Monthly,BR0073,002,TX-C009-0000504,2026-11-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-253884,Aarav,Naidoo,Credit Life,Surrendered,2018-10-28,2026-11-30,6458.90,USD,Annual,BR0093,002,TX-C009-0000505,2026-10-19,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-258859,Noah,Wilson,Universal Life,Lapsed,2010-05-22,2026-11-30,4831.28,USD,Quarterly,BR0041,037,TX-C009-0000506,2026-11-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-649232,Amara,Jones,Term Life,Lapsed,2025-06-09,2026-11-30,6688.04,USD,Quarterly,BR0010, 017,TX-C009-0000507,2026-11-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-733659,Ethan,Pillay,Universal Life,Active,2016-02-05,2026-11-30,2100.22,USD,Semi-Annual,BR0091,012,TX-C009-0000508,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-886164,Noah,Martin,Group Life,Active,2023-06-22,2026-11-30,3061.47,USD,Annual,BR0137,023,TX-C009-0000509,2026-11-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-594227,Priya,Patel,Whole Life,Active,2021-10-21,2026-11-30,7212.55,USD,Quarterly,BR0039,028,TX-C009-0000510,2026-10-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-326709,Amara,Chen,Whole Life,Pending,2013-05-11,2026-11-30,4367.90,USD,Monthly,BR0015,030,TX-C009-0000511,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-595189,Amara,Taylor,Term Life,Surrendered,2015-01-04,2026-11-30,316.41,USD,Annual,BR0003,029,TX-C009-0000512,2026-10-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-250325,Oliver,Adams,Universal Life,Active,2012-12-01,2026-11-30,4778.98,USD,Quarterly,BR0065,035,TX-C009-0000513,2026-11-17,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-729548,Daniel,Pillay,Term Life,Active,2020-07-12,2026-11-30,2503.35,USD,Monthly,BR0035,016,TX-C009-0000514,2026-10-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-521283,Daniel,Jones,Term Life,Active,2011-02-03,2026-11-30,7172.86,USD,Quarterly,BR0110,015,TX-C009-0000515,2026-10-14,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-824342,Mia,Khan,Universal Life,Active,2014-11-15,2026-11-30,2949.70,USD,Annual,BR0126,009,TX-C009-0000516,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-669905,Daniel,Wilson,Whole Life,Active,2023-05-23,2026-11-30,7646.35,USD,Quarterly,BR0086,007,TX-C009-0000517,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-968262,Ethan,Dlamini,Whole Life,Active,2019-07-05,2026-11-30,731.36,USD,Semi-Annual,BR0136,001,TX-C009-0000518,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-256986,Oliver,Chen,Term Life,Paid Up,2017-03-01,2026-11-30,4981.48,USD,Monthly,BR0048,005,TX-C009-0000519,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-380743,Noah,Patel,Group Life,Pending,2011-04-08,2026-11-30,4572.28,USD,Semi-Annual,BR0063,009,TX-C009-0000520,2026-10-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-413925,Arjun,Jones,Universal Life,Lapsed,2021-12-29,2026-11-30,5469.44,USD,Monthly,BR0061,028,TX-C009-0000521,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-772649,Zara,Chen,Endowment,Active,2021-05-19,2026-11-30,4940.58,USD,Quarterly,BR0127,003,TX-C009-0000522,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-374776,Oliver,Clark,Universal Life,Active,2023-10-29,2026-11-30,1353.71,USD,Quarterly,BR0061,044,TX-C009-0000523,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-884916,Amara,Adams,Endowment,Paid Up,2011-03-25,2026-11-30,1586.19,USD,Semi-Annual,BR0148,013,TX-C009-0000524,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-105458,Priya,Mokoena,Whole Life,Active,2021-02-19,2026-11-30,5734.25,USD,Monthly,BR0077,027,TX-C009-0000525,2026-11-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-481091,Daniel,Wilson,Credit Life,Active,2020-10-16,2026-11-30,1654.67,USD,Semi-Annual,BR0054,025,TX-C009-0000526,2026-11-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-928172,Amara,Smith,Whole Life,Active,2022-11-30,2026-11-30,4428.33,USD,Semi-Annual,BR0135,045,TX-C009-0000527,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-942048,Aarav,Clark,Credit Life,Active,2025-01-19,2026-11-30,6115.43,USD,Quarterly,BR0014,037,TX-C009-0000528,2026-10-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-832613,Grace,Wilson,Endowment,Pending,2023-05-24,2026-11-30,3182.44,USD,Semi-Annual,BR0056,031,TX-C009-0000529,2026-10-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-150731,Thandi,Wilson,Endowment,In Force,2013-11-20,2026-11-30,4292.47,USD,Annual,BR0130,038,TX-C009-0000530,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-331298,Grace,Smith,Endowment,Active,2016-06-20,2026-11-30,3075.49,USD,Monthly,BR0113,032,TX-C009-0000531,2026-11-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-789712,Thandi,Smith,Endowment,Active,2018-03-18,2026-11-30,2764.28,USD,Semi-Annual,BR0087,040,TX-C009-0000532,2026-11-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-230857,Isla,Chen,Endowment,Paid Up,2023-09-17,2026-11-30,,USD,Monthly,BR0058,018,TX-C009-0000533,2026-11-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-986637,Oliver,Wilson,Group Life,Lapsed,2010-06-01,2026-11-30,5835.10,USD,Quarterly,BR0124,038,TX-C009-0000534,2026-10-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-752822,Aisha,Clark,Endowment,Active,2023-12-02,2026-11-30,7677.92,USD,Monthly,BR0136,020,TX-C009-0000535,2026-11-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-956352,Grace,Taylor,Group Life,Lapsed,2017-09-16,2026-11-30,268.22,USD,Quarterly,BR0032,004,TX-C009-0000536,2026-11-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-863879,Thandi,Adams,Term Life,Lapsed,2012-01-05,2026-11-30,2637.51,USD,Semi-Annual,BR0092,045,TX-C009-0000537,2026-10-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-469471,Grace,Singh,Term Life,In Force,2016-08-24,2026-11-30,584.36,USD,Monthly,BR0107,018,TX-C009-0000538,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-850637,Oliver,Wilson,Group Life,Active,2024-06-14,2026-11-30,8016.21,USD,Monthly,BR0021,018,TX-C009-0000539,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-402908,Noah,Brown,Term Life,In Force,2025-06-24,2026-11-30,6286.04,USD,Monthly,BR0025,015,TX-C009-0000540,2026-11-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-399106,Isla,Mokoena,Universal Life,In Force,2010-03-07,2026-11-30,1794.19,USD,Annual,BR0079,018,TX-C009-0000541,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-111776,Lucas,Brown,Whole Life,Active,2010-08-22,2026-11-30,7603.68,USD,Semi-Annual,BR0038,013,TX-C009-0000542,2026-11-02,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance, C009-243256 ,Aisha,Pillay,Credit Life,Paid Up,2018-01-18,2026-11-30,1189.06,USD,Semi-Annual,BR0008,008,TX-C009-0000543,2026-11-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-246721,Daniel,Chen,Term Life,Lapsed,2018-06-29,2026-11-30,5894.40,USD,Semi-Annual,BR0029,023,TX-C009-0000544,2026-11-10,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-907168,Ethan,Brown,Whole Life,Active,2019-01-30,2026-11-30,1525.58,USD,Annual,BR0092,019,TX-C009-0000545,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-467741,Lucas,Pillay,Credit Life,Paid Up,2017-08-02,2026-11-30,997.88,USD,Semi-Annual,BR0036,038,TX-C009-0000546,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-735208,Ethan,Chen,Endowment,Active,2014-05-24,2026-11-30,5133.78,USD,Semi-Annual,BR0079,018,TX-C009-0000547,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-706762,Mia,Pillay,Whole Life,Pending,2022-05-23,2026-11-30,5579.56,USD,Monthly,BR0145,012,TX-C009-0000548,2026-10-25,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-674031,Thandi,Dlamini,Whole Life,Active,2018-03-18,2026-11-30,3111.43,USD,Monthly,BR0112,009,TX-C009-0000549,2026-10-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-628372,Aisha,Naidoo,Credit Life,Active,2011-11-15,2026-11-30,8346.26,USD,Monthly,BR0150,007,TX-C009-0000550,2026-11-16,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-725484,Priya,Jones,Credit Life,Lapsed,2020-03-07,2026-11-30,6995.22,USD,Quarterly,BR0100,002,TX-C009-0000551,2026-10-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-392059,Liam,Singh,Universal Life,In Force,2019-03-15,2026-11-30,4868.54,USD,Semi-Annual,BR0148,027,TX-C009-0000552,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-788883,Grace,Dlamini,Whole Life,Active,2019-03-26,2026-11-30,7677.65,USD,Semi-Annual,BR0099,022,TX-C009-0000553,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-481280,Noah,Wilson,Credit Life,Active,2023-04-17,2026-11-30,5779.79,USD,Monthly,BR0030,027,TX-C009-0000554,2026-10-17,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-756682,Oliver,Mokoena,Credit Life,Lapsed,2013-10-11,2026-11-30,7762.30,USD,Monthly,BR0061,035,TX-C009-0000555,2026-11-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-671644,Liam,Martin,Term Life,Active,2020-04-03,2026-11-30,2902.00,USD,Semi-Annual,BR0125,010,TX-C009-0000556,2026-10-28,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-426887,Mia,Brown,Group Life,Pending,2023-09-21,2026-11-30,7126.31,USD,Quarterly,BR0102,007,TX-C009-0000557,2026-10-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-394583,Oliver,Dlamini,Whole Life,Pending,2010-09-28,2026-11-30,4894.36,USD,Monthly,BR0022,025,TX-C009-0000558,2026-10-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-488603,Mia,Patel,Credit Life,Active,2012-10-28,2026-11-30,5851.28,USD,Quarterly,BR0070,022,TX-C009-0000559,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-966605,Lucas,Singh,Group Life,Active,2015-07-31,2026-11-30,970.74,USD,Semi-Annual,BR0129,003,TX-C009-0000560,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-232400,Aisha,Patel,Term Life,Active,2022-02-16,2026-11-30,"3,301.63",USD,Annual,BR0048, 017,TX-C009-0000561,2026-11-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-962595,Grace,Martin,Whole Life,Active,2012-02-26,2026-11-30,3636.70,USD,Quarterly,BR0060,040,TX-C009-0000562,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-803337,Lucas,Adams,Universal Life,Lapsed,2023-09-26,2026-11-30,3450.96,USD,Monthly,BR0020,027,TX-C009-0000563,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-633563,Liam,Martin,Term Life,In Force,2017-09-08,2026-11-30,3279.89,USD,Quarterly,BR0051,013,,2026-11-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-938971,Thandi,Clark,Term Life,Active,2015-06-18,2026-11-30,1492.07,USD,Monthly,BR0094,005,TX-C009-0000565,2026-10-31,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-493949,Daniel,Naidoo,Credit Life,Active,2017-09-09,2026-11-30,8234.08,USD,Monthly,BR0036,027,TX-C009-0000566,2026-11-25,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-902580,Thandi,Khan,Term Life,Active,2023-12-14,2026-11-30,6716.29,USD,Quarterly,BR0089,003,TX-C009-0000567,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-244997,Priya,Adams,Group Life,Active,2013-07-30,2026-11-30,6033.86,USD,Annual,BR0097,022,TX-C009-0000568,2026-11-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-993183,Thandi,Khan,Endowment,Active,2010-12-07,2026-11-30,6252.29,USD,Semi-Annual,BR0102,044,TX-C009-0000569,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-277237,Thandi,Singh,Group Life,Pending,2021-07-01,2026-11-30,"USD 6,776.88",USD,Annual,BR0027,041,TX-C009-0000570,2026-10-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-350555,Aisha,Dlamini,Endowment,Active,2022-10-03,2026-11-30,2332.27,USD,Monthly,BR0016,004,TX-C009-0000571,2026-10-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-634115,Aisha,Mokoena,Endowment,Active,2022-04-14,2026-11-30,880.26,USD,Annual,BR0061,021,TX-C009-0000572,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-123063,Daniel,Singh,Group Life,Active,2018-09-01,2026-11-30,2588.75,USD,Monthly,BR0065,022,TX-C009-0000573,2026-11-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-609382,Arjun,Patel,Endowment,Pending,2025-10-31,2026-11-30,6651.76,USD,Quarterly,BR0062,027,TX-C009-0000574,2026-11-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-247387,Zara,Chen,Endowment,Paid Up,2021-06-08,2026-11-30,725.08,USD,Quarterly,BR0016,030,TX-C009-0000575,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-362964,Aisha,Dlamini,Whole Life,Active,2013-12-25,2026-11-30,8166.37,USD,Semi-Annual,BR0145,016,,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-709814,Aarav,Patel,Whole Life,Active,2019-09-01,2026-11-30,4484.16,USD,Monthly,BR0114,014,TX-C009-0000577,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-270543,Aarav,Jones,Endowment,Lapsed,2023-11-28,2026-11-30,1881.61,USD,Quarterly,BR0034,038,TX-C009-0000578,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-710352,Aisha,Wilson,Whole Life,Active,2015-01-15,2026-11-30,5922.86,USD,Annual,BR0041,041,TX-C009-0000579,2026-10-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-540451,Aisha,Smith,Group Life,Active,2017-01-12,2026-11-30,1799.91,USD,Quarterly,BR0034,019,TX-C009-0000580,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-973456,Arjun,Patel,Group Life,Active,2023-11-28,2026-11-30,2747.71,USD,Annual,BR0105,008,TX-C009-0000581,2026-11-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-400966,Aarav,Taylor,Whole Life,Active,2011-07-10,2026-11-30,3434.58,USD,Semi-Annual,BR0013,044,TX-C009-0000582,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-524615,Oliver,Chen,Whole Life,Lapsed,2022-04-18,2026-11-30,2145.55,USD,Monthly,BR0049,013,TX-C009-0000583,2026-10-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-516915,Oliver,Jones,Endowment,Active,31/13/2024,2026-11-30,2186.07,USD,Monthly,BR0104,031,TX-C009-0000584,2026-11-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-728118,Aisha,Patel,Term Life,Pending,2014-10-13,2026-11-30,5804.49,USD,Annual,BR0116,014,TX-C009-0000585,2026-11-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-886988,Oliver,Chen,Credit Life,Active,2012-09-09,2026-11-30,1569.04,USD,Quarterly,BR0047,028,TX-C009-0000586,2026-10-29,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-619493,Ethan,Clark,Term Life,Surrendered,2020-06-05,2026-11-30,6757.14,USD,Monthly,BR0135,002,TX-C009-0000587,2026-10-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-264970,Zara,Adams,Term Life,Lapsed,2019-03-19,2026-11-30,708.63,USD,Quarterly,BR0101,038,TX-C009-0000588,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-226073,Noah,Singh,Group Life,Lapsed,2017-01-27,2026-11-30,7707.63,USD,Semi-Annual,BR0020,005,TX-C009-0000589,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-988217,Isla,Martin,Group Life,Active,2017-01-16,2026-11-30,3548.55,USD,Monthly,BR0040,031,TX-C009-0000590,2026-10-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-166348,Arjun,Dlamini,Group Life,Lapsed,2013-02-14,2026-11-30,4290.56,USD,Semi-Annual,BR0080,035,TX-C009-0000591,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-980776,Lucas,Taylor,Group Life,Pending,2010-10-26,2026-11-30,8212.07,USD,Semi-Annual,BR0139,026,TX-C009-0000592,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-472849,Arjun,Khan,Group Life,Active,2020-01-17,2026-11-30,8001.18,USD,Semi-Annual,BR0090,012,TX-C009-0000593,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-269719,Ethan,Adams,Endowment,Active,2023-11-02,2026-11-30,4356.64,USD,Semi-Annual,BR0013,010,TX-C009-0000594,2026-10-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-734332,Oliver,Wilson,Term Life,Active,2015-04-24,2026-11-30,7908.46,USD,Monthly,BR0089,008,TX-C009-0000595,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-724942,Noah,Wilson,Whole Life,Active,2014-08-19,2026-11-30,5629.22,USD,Quarterly,BR0061,043,TX-C009-0000596,2026-11-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-817622,Lucas,Smith,Whole Life,Pending,2023-02-10,2026-11-30,2158.43,USD,Annual,BR0146,012,TX-C009-0000597,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-256287,Priya,Singh,Universal Life,Active,2012-04-23,2026-11-30,590.27,USD,Quarterly,BR0026,029,TX-C009-0000598,2026-11-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-723067,Lucas,Martin,Universal Life,Active,2018-05-31,2026-11-30,7700.56,USD,Semi-Annual,BR0071,039,TX-C009-0000599,2026-10-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-562906,Grace,Clark,Whole Life,Surrendered,2017-02-05,2026-11-30,2704.25,USD,Monthly,BR0018,042,TX-C009-0000600,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-653633,Thandi,Chen,Endowment,Surrendered,2018-06-28,2026-11-30,2774.42,USD,Quarterly,BR0100,002,TX-C009-0000601,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-605552,Ethan,Patel,Endowment,Active,2023-07-17,2026-11-30,7068.73,USD,Monthly,BR0008,012,TX-C009-0000602,2026-11-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-228058,Amara,Mokoena,Group Life,Lapsed,2017-08-15,2026-11-30,3036.82,USD,Monthly,BR0139,035,TX-C009-0000603,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-930753,Amara,Dlamini,Whole Life,Paid Up,2014-10-26,2026-11-30,1556.10,USD,Quarterly,BR0066,010,TX-C009-0000604,2026-10-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-156461,Liam,Chen,Whole Life,Active,2015-07-13,2026-11-30,3569.75,USD,Annual,BR0024,007,TX-C009-0000605,2026-10-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-555090,Arjun,Khan,Credit Life,Active,2021-02-25,2026-11-30,7156.61,USD,Annual,BR0021,033,TX-C009-0000606,2026-11-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-889805,Aarav,Mokoena,Whole Life,Active,2021-06-29,2026-11-30,1829.87,USD,Quarterly,BR0130,042,,2026-10-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-263101,Amara,Wilson,Term Life,Active,2020-03-18,2026-11-30,1495.90,USD,Semi-Annual,BR0022,019,TX-C009-0000608,2026-11-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-461451,Arjun,Dlamini,Term Life,Active,2021-06-04,2026-11-30,716.63,USD,Semi-Annual,BR0014,010,TX-C009-0000609,2026-11-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-941788,Mia,Taylor,Whole Life,Active,2011-09-05,2026-11-30,3107.58,USD,Annual,BR0148,035,TX-C009-0000610,2026-11-19,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-487092,Mia,Brown,Universal Life,Active,2016-05-13,2026-11-30,2704.42,USD,Quarterly,BR0140,021,TX-C009-0000611,2026-10-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-545880,Liam,Wilson,Term Life,Active,2014-03-29,2026-11-30,5168.37,USD,Semi-Annual,BR0030,022,TX-C009-0000612,2026-11-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-521200,Lucas,Wilson,Universal Life,Active,2020-09-25,2026-11-30,4186.58,USD,Quarterly,BR0001,007,TX-C009-0000613,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-116282,Zara,Patel,Endowment,Active,2023-12-23,2026-11-30,7891.40,USD,Quarterly,BR0041,007,TX-C009-0000614,2026-11-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-238476,Amara,Khan,Credit Life,In Force,2023-06-01,2026-11-30,4479.99,USD,Semi-Annual,BR0044,021,TX-C009-0000615,2026-10-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-700940,Grace,Martin,Whole Life,Active,2012-03-06,2026-11-30,1656.29,USD,Monthly,BR0091,035,,2026-11-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-869262,Priya,Singh,Term Life,Active,2012-05-03,2026-11-30,6917.46,USD,Monthly,BR0068,025,TX-C009-0000617,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-773953,Zara,Jones,Credit Life,Active,2012-06-07,2026-11-30,4759.22,USD,Quarterly,BR0049,013,TX-C009-0000618,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-140954,Lucas,Brown,Group Life,Active,2019-04-16,2026-11-30,7977.51,USD,Semi-Annual,BR0130,013,TX-C009-0000619,2026-10-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-127227,Ethan,Smith,Universal Life,Active,2017-04-18,2026-11-30,4149.65,USD,Monthly,BR0040,039,TX-C009-0000620,2026-10-11,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-329862,Aarav,Clark,Whole Life,Active,2012-02-14,2026-11-30,6684.81,USD,Annual,BR0010,006,TX-C009-0000621,2026-10-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-837550,Amara,Taylor,Credit Life,Active,2012-12-19,2026-11-30,1335.81,USD,Quarterly,BR0023,043,TX-C009-0000622,2026-10-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-166592,Oliver,Taylor,Group Life,Pending,2024-06-13,2026-11-30,3552.54,USD,Semi-Annual,BR0016,023,TX-C009-0000623,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-677215,Priya,Chen,Term Life,Pending,2012-07-13,2026-11-30,3571.57,USD,Semi-Annual,BR0010,039,TX-C009-0000624,2026-11-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-684098,Mia,Wilson,Group Life,Active,2023-02-16,2026-11-30,3445.46,USD,Semi-Annual,BR0062,013,TX-C009-0000625,2026-10-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-403092,Oliver,Chen,Credit Life,Lapsed,2010-03-11,2026-11-30,4861.92,USD,Monthly,BR0015,021,TX-C009-0000626,2026-11-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-949349,Mia,Pillay,Group Life,In Force,2014-10-23,2026-11-30,1941.12,USD,Quarterly,BR0101,043,TX-C009-0000627,2026-10-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-369154,Ethan,Chen,Term Life,In Force,2024-07-04,2026-11-30,752.90,USD,Monthly,BR0021,020,TX-C009-0000628,2026-10-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-300505,Priya,Taylor,Credit Life,Active,2024-12-26,2026-11-30,4456.05,USD,Quarterly,BR0076,023,TX-C009-0000629,2026-10-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-509788,Amara,Clark,Term Life,Lapsed,2019-12-24,2026-11-30,4323.76,USD,Quarterly,BR0050,022,TX-C009-0000630,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-403939,Liam,Chen,Universal Life,Active,2010-06-04,2026-11-30,8305.57,USD,Semi-Annual,BR0079,009,TX-C009-0000631,2026-11-03,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-178638,Aisha,Martin,Credit Life,Lapsed,2012-03-07,2026-11-30,6358.11,USD,Semi-Annual,BR0057,008,TX-C009-0000632,2026-11-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-623490,Aarav,Singh,Whole Life,Active,2023-07-14,2026-11-30,7708.14,USD,Semi-Annual,BR0012,039,TX-C009-0000633,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-683285,Aisha,Smith,Term Life,In Force,2020-12-30,2026-11-30,2086.15,USD,Annual,BR0103,024,TX-C009-0000634,2026-11-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-475938,Aisha,Mokoena,Whole Life,Lapsed,2020-02-19,2026-11-30,564.11,USD,Semi-Annual,BR0088,022,TX-C009-0000635,2026-10-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-806993,Aisha,Patel,Universal Life,Active,2024-10-29,2026-11-30,5085.58,USD,Monthly,BR0033,025,TX-C009-0000636,2026-10-01,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-527676,Priya,Brown,Whole Life,Surrendered,2024-06-22,2026-11-30,2413.08,USD,Semi-Annual,BR0049,031,TX-C009-0000637,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-971973,Liam,Wilson,Endowment,Active,2014-01-29,2026-11-30,7166.87,USD,Monthly,BR0090,025,TX-C009-0000638,2026-11-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-315890,Aarav,Naidoo,Credit Life,Paid Up,2022-03-04,2026-11-30,718.65,USD,Semi-Annual,BR0024,025,TX-C009-0000639,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-772688,Zara,Jones,Credit Life,Surrendered,2014-05-31,2026-11-30,2720.88,USD,Monthly,BR0097,035,TX-C009-0000640,2026-11-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-925493,Liam,Brown,Whole Life,Pending,2024-06-22,2026-11-30,6079.65,USD,Semi-Annual,BR0114,036,TX-C009-0000641,2026-10-15,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-152177,Grace,Clark,Endowment,Paid Up,2018-10-20,2026-11-30,3671.34,USD,Annual,BR0074,024,TX-C009-0000642,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-906945,Amara,Smith,Group Life,Active,2013-11-22,2026-11-30,6262.03,USD,Monthly,BR0032,029,TX-C009-0000643,2026-11-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-601142,Noah,Singh,Term Life,Active,2012-07-18,2026-11-30,1872.42,USD,Annual,BR0051,032,TX-C009-0000644,2026-11-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-819290,Grace,Pillay,Credit Life,Active,2012-04-03,2026-11-30,2805.29,USD,Quarterly,BR0066,015,TX-C009-0000645,2026-10-31,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-630348,Priya,Dlamini,Universal Life,Active,2025-07-22,2026-11-30,5408.89,USD,Annual,BR0116,023,TX-C009-0000646,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-840700,Amara,Patel,Universal Life,Lapsed,2017-11-15,2026-11-30,7653.13,USD,Annual,BR0107,001,TX-C009-0000647,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-807326,Lucas,Martin,Universal Life,Active,2025-11-26,2026-11-30,2221.41,USD,Quarterly,BR0092,040,TX-C009-0000648,2026-10-31,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-893334,Isla,Singh,Credit Life,In Force,2019-08-10,2026-11-30,2277.38,USD,Quarterly,BR0135,016,TX-C009-0000649,2026-10-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-419210,Mia,Singh,Endowment,Active,2021-08-31,2026-11-30,979.02,USD,Annual,BR0009,023,TX-C009-0000650,2026-10-17,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-258119,Thandi,Dlamini,Credit Life,Active,2011-11-25,2026-11-30,2991.41,USD,Quarterly,BR0053,031,TX-C009-0000651,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-260793,Isla,Clark,Credit Life,In Force,2021-06-20,2026-11-30,3594.71,USD,Semi-Annual,BR0142,008,TX-C009-0000652,2026-10-31,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-725579,Zara,Singh,Universal Life,Paid Up,2017-12-09,2026-11-30,2963.97,USD,Monthly,BR0081,031,TX-C009-0000653,2026-11-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-557815,Noah,Mokoena,Group Life,Pending,2021-02-24,2026-11-30,4797.13,USD,Quarterly,BR0030,037,TX-C009-0000654,2026-11-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-985561,Noah,Chen,Group Life,Active,2017-09-19,2026-11-30,2204.01,USD,Quarterly,BR0011,014,TX-C009-0000655,2026-11-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-872872,Ethan,Khan,Credit Life,Active,2024-09-10,2026-11-30,2322.71,USD,Monthly,BR0078,021,TX-C009-0000656,2026-10-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-941049,Isla,,Universal Life,Active,2022-05-04,2026-11-30,1309.22,USD,Annual,BR0126,033,TX-C009-0000657,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-866282,Ethan,Singh,Universal Life,Active,2013-05-21,2026-11-30,7268.11,USD,Quarterly,BR0044,042,TX-C009-0000658,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-155975,Aisha,Taylor,Credit Life,Pending,2012-06-11,2026-11-30,5144.97,USD,Semi-Annual,BR0117,020,TX-C009-0000659,2026-10-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-130896,Zara,Wilson,Group Life,Lapsed,2015-12-07,2026-11-30,868.31,USD,Quarterly,BR0004,002,TX-C009-0000660,2026-10-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-137214,Daniel,Smith,Group Life,Pending,2018-10-25,2026-11-30,4420.08,USD,Semi-Annual,BR0146,028,TX-C009-0000661,2026-11-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-295984,Liam,Brown,Term Life,Active,2015-02-03,2026-11-30,2902.06,USD,Annual,BR0085,003,TX-C009-0000662,2026-10-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-684684,Ethan,Smith,Term Life,In Force,2012-04-05,2026-11-30,8297.91,USD,Monthly,BR0038,005,TX-C009-0000663,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-738702,Liam,Patel,Whole Life,Active,2013-04-30,2026-11-30,1218.31,USD,Annual,BR0150,041,TX-C009-0000664,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-596133,Arjun,Brown,Term Life,Active,2016-01-21,2026-11-30,5239.97,USD,Annual,BR0118,008,TX-C009-0000665,2026-11-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-177572,Isla,Khan,Endowment,Active,2020-09-16,2026-11-30,3026.78,USD,Annual,BR0094,012,TX-C009-0000666,2026-10-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-613581,Ethan,Khan,Endowment,Pending,2025-01-12,2026-11-30,1976.38,USD,Quarterly,BR0114,041,TX-C009-0000667,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-287710,Priya,Dlamini,Endowment,Lapsed,2021-11-09,2026-11-30,5687.82,USD,Quarterly,BR0118,013,TX-C009-0000668,2026-10-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-602312,Amara,Adams,Group Life,Active,2017-03-05,2026-11-30,3873.64,USD,Monthly,BR0047,030,TX-C009-0000669,2026-11-12,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-909897,Zara,Taylor,Universal Life,In Force,2024-06-25,2026-11-30,1910.12,USD,Quarterly,BR0010,019,TX-C009-0000670,2026-10-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-312408,Zara,Dlamini,Universal Life,Active,2020-08-09,2026-11-30,5042.56,USD,Monthly,BR0111,009,TX-C009-0000671,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-979438,Lucas,Wilson,Group Life,Paid Up,2010-12-03,2026-11-30,1526.01,USD,Semi-Annual,BR0087,023,TX-C009-0000672,2026-11-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-195430,Ethan,Adams,Group Life,Paid Up,2012-07-19,2026-11-30,2175.11,USD,Semi-Annual,BR0063,024,TX-C009-0000673,2026-10-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-958994,Priya,Chen,Universal Life,Lapsed,2012-03-19,2026-11-30,1377.60,USD,Quarterly,BR0104,027,TX-C009-0000674,2026-10-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-506299,Priya,Clark,Term Life,Active,2023-01-05,2026-11-30,7670.44,USD,Monthly,BR0072,005,TX-C009-0000675,2026-11-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-627073,Isla,Adams,Credit Life,In Force,2010-07-08,2026-11-30,1171.47,USD,Quarterly,BR0033,031,TX-C009-0000676,2026-10-15,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-363579,Ethan,Taylor,Credit Life,Active,2013-10-26,2026-11-30,6289.84,USD,Monthly,BR0091,019,TX-C009-0000677,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-450283,Noah,Brown,Whole Life,Pending,2019-12-16,2026-11-30,2664.56,USD,Quarterly,BR0118,032,TX-C009-0000678,2026-11-05,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-530899,Oliver,Naidoo,Endowment,Active,2012-02-19,2026-11-30,1859.33,USD,Monthly,BR0084,045,TX-C009-0000679,2026-11-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-609267,Amara,Chen,Credit Life,Active,2021-09-04,2026-11-30,7566.15,USD,Quarterly,BR0143,019,TX-C009-0000680,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-156214,Grace,Jones,Term Life,Active,2012-03-17,2026-11-30,607.46,USD,Annual,BR0004,044,TX-C009-0000681,2026-11-18,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-640015,Noah,Wilson,Group Life,Lapsed,2012-09-29,2026-11-30,350.06,USD,Monthly,BR0042,026,TX-C009-0000682,2026-10-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-283405,Grace,Clark,Whole Life,In Force,2016-07-22,2026-11-30,8309.38,USD,Monthly,BR0130,032,TX-C009-0000683,2026-10-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-253402,Thandi,Mokoena,Whole Life,Active,2016-07-15,2026-11-30,8090.67,USD,Annual,BR0051,015,TX-C009-0000684,2026-10-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-620545,Lucas,Martin,Universal Life,In Force,2012-08-17,2026-11-30,7420.73,USD,Semi-Annual,BR0141,033,TX-C009-0000685,2026-11-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-568575,Ethan,Taylor,Universal Life,Active,2022-05-04,2026-11-30,1402.66,USD,Monthly,BR0063,015,TX-C009-0000686,2026-11-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-567575,Liam,Naidoo,Endowment,Pending,2024-12-21,2026-11-30,2312.84,USD,Monthly,BR0142,022,TX-C009-0000687,2026-10-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-643206,Grace,Khan,Whole Life,Active,2016-03-10,2026-11-30,732.36,USD,Annual,BR0084,014,TX-C009-0000688,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-781629,Noah,Taylor,Universal Life,In Force,2015-06-30,2026-11-30,2080.99,USD,Monthly,BR0021,024,TX-C009-0000689,2026-10-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-572553,Mia,Patel,Credit Life,Active,2012-12-21,2026-11-30,5324.55,USD,Semi-Annual,BR0031, 003,TX-C009-0000690,2026-11-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-426027,Ethan,Martin,Term Life,Paid Up,2015-11-27,2026-11-30,7206.42,USD,Monthly,BR0106,034,TX-C009-0000691,2026-11-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-568993,Aarav,Pillay,Group Life,Active,2018-12-20,2026-11-30,7074.64,USD,Semi-Annual,BR0147,003,TX-C009-0000692,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-407681,Aarav,Singh,Credit Life,Active,2012-03-17,2026-11-30,7282.87,USD,Annual,BR0020,006,TX-C009-0000693,2026-11-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-573913,Arjun,Jones,Credit Life,Active,2016-10-18,2026-11-30,6310.99,USD,Annual,BR0010, 022,TX-C009-0000694,2026-10-31,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-598374,Thandi,Dlamini,Endowment,Active,2013-08-01,2026-11-30,6175.25,USD,Monthly,BR0018,039,TX-C009-0000695,2026-10-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-663585,Ethan,Naidoo,Credit Life,Active,2023-05-19,2026-11-30,1341.99,USD,Quarterly,BR0081,004,TX-C009-0000696,2026-10-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-748212,Arjun,Mokoena,Endowment,Active,2019-02-04,2026-11-30,2087.17,USD,Annual,BR0121,017,TX-C009-0000697,2026-11-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-625680,Lucas,Smith,Credit Life,Active,2022-03-24,2026-11-30,3279.41,USD,Monthly,BR0046,025,TX-C009-0000698,2026-11-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-437752,Grace,Mokoena,Credit Life,Active,2022-09-30,2026-11-30,7728.10,USD,Semi-Annual,BR0057,034,TX-C009-0000699,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-975701,Lucas,Dlamini,Endowment,In Force,2018-06-03,2026-11-30,8221.53,USD,Quarterly,BR0072,015,TX-C009-0000700,2026-11-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-511746,Daniel,Pillay,Credit Life,Active,2015-02-10,2026-11-30,1973.26,USD,Annual,BR0078,018,TX-C009-0000701,2026-10-16,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-506084,Amara,Smith,Term Life,Active,11/08/2016,2026-11-30,3315.67,USD,Annual,BR0057,013,TX-C009-0000702,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-253315,Oliver,Smith,Universal Life,Active,2019-09-06,2026-11-30,2274.31,USD,Annual,BR0139,028,TX-C009-0000703,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-820585,Liam,Wilson,Group Life,Pending,2020-07-07,2026-11-30,6782.87,USD,Semi-Annual,BR0116,016,TX-C009-0000704,2026-10-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-376236,Arjun,Chen,Term Life,Pending,2024-06-01,2026-11-30,4272.94,USD,Quarterly,BR0142,016,TX-C009-0000705,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-541519,Oliver,Singh,Universal Life,Active,2025-06-02,2026-11-30,,USD,Quarterly,BR0119,043,TX-C009-0000706,2026-11-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-369964,Daniel,Dlamini,Whole Life,Surrendered,2023-10-10,2026-11-30,4458.96,USD,Semi-Annual,BR0033,013,TX-C009-0000707,2026-11-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-183962,Aisha,Naidoo,Credit Life,Active,2024-04-29,2026-11-30,1104.25,USD,Quarterly,BR0099,030,TX-C009-0000708,2026-10-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-359456,Priya,Smith,Group Life,Paid Up,2015-06-08,2026-11-30,7412.55,USD,Quarterly,BR0135,004,TX-C009-0000709,2026-10-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-494526,Amara,Brown,Group Life,Active,2012-02-03,2026-11-30,2772.02,USD,Monthly,BR0084,036,TX-C009-0000710,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-714311,Thandi,Dlamini,Group Life,In Force,2018-11-25,2026-11-30,540.59,USD,Monthly,BR0033,013,TX-C009-0000711,2026-10-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-195485,Aarav,Adams,Group Life,Paid Up,2021-10-17,2026-11-30,6765.66,USD,Monthly,BR0073,038,TX-C009-0000712,2026-10-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-313947,Isla,Singh,Universal Life,Active,2022-01-28,2026-11-30,2220.64,USD,Quarterly,BR0028,023,TX-C009-0000713,2026-11-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-247603,Arjun,Martin,Group Life,Active,2025-10-11,2026-11-30,,USD,Monthly,BR0079,039,TX-C009-0000714,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-250208,Aarav,Wilson,Term Life,Active,2013-06-18,2026-11-30,5431.21,USD,Semi-Annual,BR0147,045,TX-C009-0000715,2026-10-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-140971,Ethan,Brown,Endowment,Pending,2022-11-16,2026-11-30,5185.76,USD,Monthly,BR0103, 013,TX-C009-0000716,2026-10-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-191056,Zara,Martin,Whole Life,Pending,2013-05-06,2026-11-30,1288.74,USD,Semi-Annual,BR0014,028,TX-C009-0000717,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-815214,Amara,Khan,Credit Life,In Force,2012-04-20,2026-11-30,5116.71,USD,Monthly,BR0045,041,TX-C009-0000718,2026-10-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-937657,Grace,Dlamini,Credit Life,Paid Up,2021-10-30,2026-11-30,1851.47,USD,Annual,BR0007,045,TX-C009-0000719,2026-10-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-195004,Ethan,Khan,Term Life,Lapsed,2016-05-03,2026-11-30,672.43,USD,Quarterly,BR0144,038,TX-C009-0000720,2026-11-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-514947,Grace,Dlamini,Term Life,Lapsed,2017-11-19,2026-11-30,6058.53,USD,Annual,BR0073,036,TX-C009-0000721,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-401120,Priya,Martin,Universal Life,Active,2013-01-01,2026-11-30,6423.48,USD,Quarterly,BR0067,034,TX-C009-0000722,2026-11-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-553294,Oliver,Pillay,Term Life,Active,2021-10-06,2026-11-30,1274.85,USD,Quarterly,BR0097,044,TX-C009-0000723,2026-11-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-850884,Aarav,Khan,Universal Life,Active,2010-04-05,2026-11-30,1445.77,USD,Quarterly,BR0091,043,TX-C009-0000724,2026-11-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-857856,Amara,Khan,Universal Life,Active,2016-10-05,2026-11-30,8288.34,USD,Quarterly,BR0074,008,TX-C009-0000725,2026-10-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-766248,Daniel,Singh,Whole Life,Pending,2024-07-21,2026-11-30,7887.94,USD,Annual,BR0014,039,TX-C009-0000726,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-758957,Aisha,Jones,Credit Life,Active,2013-01-07,2026-11-30,3951.81,USD,Quarterly,BR0111,015,TX-C009-0000727,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-617266,Priya,Khan,Whole Life,Lapsed,2015-05-20,2026-11-30,3101.79,USD,Monthly,BR0079,034,TX-C009-0000728,2026-10-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-383397,Amara,Singh,Whole Life,Active,2016-03-01,2026-11-30,8398.68,USD,Monthly,BR0122,034,TX-C009-0000729,2026-10-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-432469,Noah,Pillay,Term Life,Active,2010-05-27,2026-11-30,5814.67,USD,Quarterly,BR0001,001,TX-C009-0000730,2026-11-05,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-574685,Arjun,Singh,Whole Life,Active,2014-03-04,2026-11-30,2546.86,USD,Semi-Annual,BR0104,007,TX-C009-0000731,2026-10-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-854353,Aisha,Brown,Group Life,Active,2021-12-02,2026-11-30,6773.07,USD,Semi-Annual,BR0130,038,TX-C009-0000732,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-617432,Noah,Taylor,Group Life,Active,2023-04-09,2026-11-30,3360.22,USD,Monthly,BR0113,005,TX-C009-0000733,2026-11-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-109271,Liam,Clark,Whole Life,Surrendered,2019-03-06,2026-11-30,6311.44,USD,Quarterly,BR0115,007,TX-C009-0000734,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-377593,Mia,Clark,Term Life,Active,2012-10-15,2026-11-30,4950.91,USD,Quarterly,BR0131,012,TX-C009-0000735,2026-10-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-276538,Mia,Mokoena,Whole Life,In Force,2013-03-11,2026-11-30,6307.74,USD,Quarterly,BR0134,005,TX-C009-0000736,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-288020,Noah,Mokoena,Term Life,Active,2014-10-27,2026-11-30,3756.52,USD,Monthly,BR0053,038,TX-C009-0000737,2026-11-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-584885,Lucas,Taylor,Universal Life,Lapsed,2011-09-20,2026-11-30,2617.09,USD,Semi-Annual,BR0063,012,TX-C009-0000738,2026-10-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-111767,Mia,Jones,Whole Life,Active,2016-11-07,2026-11-30,5801.82,USD,Quarterly,BR0046,037,TX-C009-0000739,2026-11-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-372946,Liam,Mokoena,Term Life,Pending,2011-07-01,2026-11-30,1966.43,USD,Semi-Annual,BR0126,019,TX-C009-0000740,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-892061,Mia,Jones,Group Life,Paid Up,2025-07-25,2026-11-30,7667.23,USD,Annual,BR0024,010,TX-C009-0000741,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-700486,Liam,Martin,Term Life,Active,2015-11-22,2026-11-30,2716.17,USD,Semi-Annual,BR0040,019,TX-C009-0000742,2026-10-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-704265,Zara,Mokoena,Credit Life,Pending,2014-08-21,2026-11-30,2543.37,USD,Annual,BR0035,020,TX-C009-0000743,2026-10-09,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-611943,Daniel,Pillay,Whole Life,Active,2011-08-03,2026-11-30,6303.04,USD,Semi-Annual,BR0135,025,TX-C009-0000744,2026-10-05,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-815617,Amara,Smith,Universal Life,Paid Up,2020-03-19,2026-11-30,4684.48,USD,Annual,BR0148,006,TX-C009-0000745,2026-11-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-685720,Lucas,Adams,Universal Life,Active,2010-12-10,2026-11-30,2074.88,USD,Semi-Annual,BR0035,036,TX-C009-0000746,2026-10-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-714466,Ethan,Pillay,Endowment,Active,2014-10-10,2026-11-30,3550.39,USD,Monthly,BR0119,033,TX-C009-0000747,2026-10-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-769635,Liam,Martin,Endowment,Active,2019-04-26,2026-11-30,7758.05,USD,Monthly,BR0003,010,TX-C009-0000748,2026-11-17,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-714396,Oliver,Wilson,Group Life,Active,2024-12-28,2026-11-30,3259.85,USD,Semi-Annual,BR0141,002,TX-C009-0000749,2026-11-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-880934,Zara,Chen,Whole Life,Active,2025-08-02,2026-11-30,6114.41,USD,Semi-Annual,BR0128,028,TX-C009-0000750,2026-10-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-825148,Oliver,Singh,Universal Life,Lapsed,2019-12-25,2026-11-30,1385.87,USD,Quarterly,BR0102,001,TX-C009-0000751,2026-11-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-555264,Aisha,Pillay,Term Life,Active,2011-11-11,2026-11-30,6979.62,USD,Quarterly,BR0001, 024,TX-C009-0000752,2026-10-28,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-708279,Daniel,Clark,Endowment,Paid Up,2017-06-28,2026-11-30,6076.09,USD,Annual,BR0107,045,TX-C009-0000753,2026-10-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-546522,Grace,Wilson,Endowment,Paid Up,2023-04-07,2026-11-30,7662.03,USD,Monthly,BR0074,008,TX-C009-0000754,2026-10-22,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-415365,Grace,Naidoo,Group Life,Paid Up,2013-04-07,2026-11-30,"USD 7,338.62",USD,Quarterly,BR0019,036,TX-C009-0000755,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-196677,Amara,Dlamini,Whole Life,Paid Up,2016-02-13,2026-11-30,6131.72,USD,Quarterly,BR0080,017,TX-C009-0000756,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-991967,Zara,Dlamini,Credit Life,Active,2025-11-24,2026-11-30,5418.76,USD,Semi-Annual,BR0048,020,TX-C009-0000757,2026-10-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-854034,Aisha,Adams,Endowment,Paid Up,2011-12-12,2026-11-30,1655.46,USD,Semi-Annual,BR0096,038,TX-C009-0000758,2026-10-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-996928,Aisha,Wilson,Credit Life,Active,2010-12-23,2026-11-30,3542.87,USD,Semi-Annual,BR0043,044,TX-C009-0000759,2026-10-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-759076,Priya,Singh,Credit Life,Active,2014-09-17,2026-11-30,4894.17,USD,Monthly,BR0104,001,TX-C009-0000760,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-206969,Aisha,Singh,Universal Life,Active,2011-01-16,2026-11-30,8307.88,USD,Semi-Annual,BR0088,025,TX-C009-0000761,2026-11-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-574373,Liam,Adams,Term Life,Active,2010-05-09,2026-11-30,6840.07,USD,Annual,BR0148,014,TX-C009-0000762,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-681400,Grace,Singh,Term Life,Active,2024-06-14,2026-11-30,6203.96,USD,Monthly,BR0056,006,TX-C009-0000763,2026-11-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance, C009-570627 ,Oliver,Martin,Universal Life,Active,2021-12-24,2026-11-30,4707.92,USD,Annual,BR0064,028,TX-C009-0000764,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-912456,Zara,Martin,Universal Life,Lapsed,2011-05-16,2026-11-30,4341.61,USD,Quarterly,BR0146,028,TX-C009-0000765,2026-11-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-100338,Grace,Brown,Endowment,In Force,2017-03-02,2026-11-30,4382.75,USD,Quarterly,BR0103,038,TX-C009-0000766,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-101415,Amara,Naidoo,Term Life,In Force,2022-01-11,2026-11-30,5204.33,USD,Quarterly,BR0133,016,TX-C009-0000767,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-238462,Thandi,Martin,Credit Life,Active,2023-12-06,2026-11-30,7425.99,USD,Annual,BR0125,036,TX-C009-0000768,2026-10-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-117878,Aarav,Adams,Endowment,Lapsed,2014-07-05,2026-11-30,4991.25,USD,Semi-Annual,BR0022,007,TX-C009-0000769,2026-10-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-186930,Aarav,Martin,Universal Life,Active,2019-10-06,2026-11-30,3023.13,USD,Quarterly,BR0041,015,TX-C009-0000770,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-545501,Noah,Dlamini,Group Life,Active,2017-02-06,2026-11-30,6841.53,USD,Monthly,BR0110,023,TX-C009-0000771,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-262554,Liam,Smith,Group Life,Active,2015-09-20,2026-11-30,6685.31,USD,Quarterly,BR0059,016,TX-C009-0000772,2026-10-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-970064,Liam,Singh,Term Life,Lapsed,2019-02-12,2026-11-30,1932.31,USD,Monthly,BR0137,015,TX-C009-0000773,2026-10-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-922690,Ethan,Taylor,Universal Life,Paid Up,2015-09-04,2026-11-30,7633.46,USD,Quarterly,BR0095,044,TX-C009-0000774,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-666559,Arjun,Clark,Endowment,In Force,22/07/2020,2026-11-30,4286.78,USD,Quarterly,BR0039,040,TX-C009-0000775,2026-10-27,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-218517,Priya,Khan,Group Life,Active,2017-05-20,2026-11-30,4277.57,USD,Quarterly,BR0010,039,TX-C009-0000776,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-225996,Zara,Mokoena,Credit Life,Active,2022-01-20,2026-11-30,5634.43,USD,Monthly,BR0124,045,TX-C009-0000777,2026-11-20,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-641787,Amara,Jones,Whole Life,Active,2010-11-27,2026-11-30,952.64,USD,Annual,BR0110,021,TX-C009-0000778,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-926858,Grace,Dlamini,Universal Life,Active,2012-07-22,2026-11-30,6341.61,USD,Monthly,BR0018,012,TX-C009-0000779,2026-11-18,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-991966,Liam,Pillay,Credit Life,Active,2022-03-05,2026-11-30,350.30,USD,Monthly,BR0065,020,TX-C009-0000780,2026-11-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-630273,Oliver,Naidoo,Term Life,Active,2018-05-30,2026-11-30,4483.58,USD,Monthly,BR0095,025,TX-C009-0000781,2026-10-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-281566,Grace,Jones,Term Life,Active,2022-01-08,2026-11-30,3664.81,USD,Semi-Annual,BR0054,040,TX-C009-0000782,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-445669,Grace,Dlamini,Endowment,Paid Up,2019-02-16,2026-11-30,"6,160.09",USD,Annual,BR0047,025,TX-C009-0000783,2026-10-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-172491,Oliver,Pillay,Whole Life,Paid Up,2020-10-13,2026-11-30,2331.47,USD,Annual,BR0079,017,TX-C009-0000784,2026-11-10,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-973435,Noah,Smith,Endowment,Active,2022-02-15,2026-11-30,6984.39,USD,Annual,BR0050,021,TX-C009-0000785,2026-10-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-370940,Aarav,Mokoena,Endowment,Active,2014-08-17,2026-11-30,3249.59,USD,Annual,BR0003,021,TX-C009-0000786,2026-11-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-331747,Grace,Brown,Term Life,Active,2014-02-08,2026-11-30,5024.87,USD,Monthly,BR0040,013,TX-C009-0000787,2026-11-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-116088,Zara,Chen,Group Life,Lapsed,2017-10-10,2026-11-30,3468.80,USD,Semi-Annual,BR0054,019,TX-C009-0000788,2026-11-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-676273,Noah,Mokoena,Endowment,Active,2017-11-10,2026-11-30,1225.80,USD,Annual,BR0093,024,TX-C009-0000789,2026-11-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-233289,Thandi,Chen,Term Life,Paid Up,2010-11-14,2026-11-30,2518.86,USD,Monthly,BR0089,019,TX-C009-0000790,2026-10-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-149045,Priya,Adams,Whole Life,Active,2014-03-06,2026-11-30,5118.52,USD,Annual,BR0140,025,TX-C009-0000791,2026-10-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-352627,Daniel,Chen,Term Life,Active,2016-11-08,2026-11-30,7822.12,USD,Annual,BR0127,002,TX-C009-0000792,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-655019,Mia,Chen,Endowment,Active,2010-06-01,2026-11-30,2164.90,USD,Monthly,BR0141,021,TX-C009-0000793,2026-11-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-958380,Lucas,Jones,Group Life,Lapsed,2010-05-07,2026-11-30,3966.45,USD,Annual,BR0002,009,TX-C009-0000794,2026-10-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-124345,Aisha,Khan,Universal Life,Active,31/13/2024,2026-11-30,3631.56,USD,Annual,BR0038,009,TX-C009-0000795,2026-10-06,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-321921,Isla,Adams,Credit Life,Active,2017-05-12,2026-11-30,2703.90,USD,Monthly,BR0147,006,TX-C009-0000796,2026-11-06,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-289634,Aarav,Patel,Universal Life,Active,2010-06-12,2026-11-30,273.15,USD,Monthly,BR0075, 002,TX-C009-0000797,2026-10-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-262307,Ethan,Smith,Whole Life,Surrendered,2014-12-08,2026-11-30,1925.21,USD,Annual,BR0079,022,TX-C009-0000798,2026-11-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-551732,Oliver,Wilson,Universal Life,Paid Up,2023-02-08,2026-11-30,7180.83,USD,Monthly,BR0066,022,TX-C009-0000799,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-683491,Thandi,Naidoo,Endowment,Active,2012-01-31,2026-11-30,2210.26,USD,Quarterly,BR0085,022,TX-C009-0000800,2026-10-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-529141,Lucas,Adams,Group Life,Active,2022-12-13,2026-11-30,882.81,USD,Annual,BR0073,026,TX-C009-0000801,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-656943,Zara,Adams,Whole Life,Pending,2018-01-22,2026-11-30,"USD 6,880.35",USD,Annual,BR0059,014,TX-C009-0000802,2026-10-15,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-468806,Noah,Patel,Whole Life,Active,2012-09-13,2026-11-30,1128.74,USD,Monthly,BR0060,021,TX-C009-0000803,2026-11-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-427807,Oliver,Wilson,Credit Life,Active,2025-09-29,2026-11-30,3972.57,USD,Monthly,BR0049,008,TX-C009-0000804,2026-11-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-741458,Amara,Wilson,Term Life,Active,2022-05-11,2026-11-30,1366.63,USD,Monthly,BR0051,001,TX-C009-0000805,2026-10-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-183086,Noah,Adams,Whole Life,Paid Up,2017-10-19,2026-11-30,5136.79,USD,Annual,BR0074,032,TX-C009-0000806,2026-11-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-801855,Aisha,Jones,Group Life,Paid Up,2010-06-11,2026-11-30,3240.56,USD,Monthly,BR0126,023,TX-C009-0000807,2026-10-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-751345,Ethan,Jones,Whole Life,Active,2012-03-20,2026-11-30,5352.09,USD,Monthly,BR0138,027,TX-C009-0000808,2026-10-10,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-864036,Thandi,Brown,Endowment,Pending,2013-01-20,2026-11-30,7369.18,USD,Quarterly,BR0099,022,TX-C009-0000809,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-134655,Priya,Taylor,Endowment,In Force,2013-01-12,2026-11-30,6599.45,USD,Quarterly,BR0024,036,TX-C009-0000810,2026-10-11,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-559111,Daniel,Patel,Whole Life,Paid Up,2019-01-15,2026-11-30,4137.43,USD,Annual,BR0097,001,TX-C009-0000811,2026-10-07,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-382164,Priya,Taylor,Term Life,Active,2013-07-12,2026-11-30,5733.03,USD,Monthly,BR0020,041,TX-C009-0000812,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-271505,Isla,Taylor,Group Life,Active,2010-05-28,2026-11-30,885.80,USD,Monthly,BR0106,012,TX-C009-0000813,2026-10-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-128640,Lucas,Jones,Credit Life,Lapsed,2016-11-02,2026-11-30,3948.70,USD,Quarterly,BR0102,035,TX-C009-0000814,2026-10-10,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-353608,Priya,Chen,Group Life,Paid Up,2018-04-19,2026-11-30,6038.02,USD,Quarterly,BR0018,030,TX-C009-0000815,2026-11-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-564088,Aisha,Dlamini,Universal Life,Active,2012-11-19,2026-11-30,8120.43,USD,Annual,BR0124,024,TX-C009-0000816,2026-11-07,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-559388,Liam,Dlamini,Group Life,Active,2024-08-22,2026-11-30,4105.00,USD,Monthly,BR0127,029,TX-C009-0000817,2026-11-26,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-890964,Ethan,Dlamini,Whole Life,Lapsed,2016-03-25,2026-11-30,4062.00,USD,Quarterly,BR0134,004,TX-C009-0000818,2026-10-10,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-325192,Grace,Khan,Group Life,Lapsed,2013-05-24,2026-11-30,5687.65,USD,Annual,BR0121,041,TX-C009-0000819,2026-10-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-728273,Daniel,Mokoena,Endowment,Active,2012-07-31,2026-11-30,7501.55,USD,Semi-Annual,BR0002,027,TX-C009-0000820,2026-11-04,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-605768,Oliver,Brown,Group Life,Active,2019-05-02,2026-11-30,2339.80,USD,Annual,BR0023,020,TX-C009-0000821,2026-11-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-937439,Priya,Khan,Whole Life,Active,2024-01-22,2026-11-30,"USD 3,986.59",USD,Quarterly,BR0074,009,TX-C009-0000822,2026-11-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-618783,Aarav,Smith,Credit Life,Active,2020-10-07,2026-11-30,6801.58,USD,Semi-Annual,BR0075,030,TX-C009-0000823,2026-10-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-715772,Zara,Chen,Group Life,In Force,2017-08-09,2026-11-30,5718.81,USD,Quarterly,BR0029,015,TX-C009-0000824,2026-10-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-534025,Mia,Brown,Whole Life,Lapsed,2023-12-06,2026-11-30,3952.29,USD,Quarterly,BR0073,030,TX-C009-0000825,2026-11-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-988448,Amara,Smith,Universal Life,Paid Up,2018-05-10,2026-11-30,6553.49,USD,Monthly,BR0021,022,TX-C009-0000826,2026-11-12,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-284896,Grace,Wilson,Universal Life,Pending,2024-11-02,2026-11-30,1097.22,USD,Semi-Annual,BR0029,014,TX-C009-0000827,2026-10-12,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-652860,Lucas,Smith,Universal Life,Active,2019-08-05,2026-11-30,3470.07,USD,Semi-Annual,BR0133,036,TX-C009-0000828,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-472468,Grace,Wilson,Group Life,Active,2012-08-21,2026-11-30,5210.88,USD,Semi-Annual,BR0056,015,TX-C009-0000829,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-376993,Zara,Wilson,Term Life,Active,2010-05-19,2026-11-30,2433.34,USD,Quarterly,BR0041,032,TX-C009-0000830,2026-10-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-577483,Aarav,Khan,Endowment,Active,2012-11-13,2026-11-30,6269.05,USD,Semi-Annual,BR0011,015,TX-C009-0000831,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-531411,Thandi,Khan,Credit Life,Active,2015-12-01,2026-11-30,7649.57,USD,Monthly,BR0145,006,TX-C009-0000832,2026-10-31,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-315773,Aarav,Dlamini,Whole Life,Active,2023-06-04,2026-11-30,4824.68,USD,Semi-Annual,BR0135,006,TX-C009-0000833,2026-11-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-259791,Aisha,Mokoena,Credit Life,Paid Up,2020-05-20,2026-11-30,6913.19,USD,Semi-Annual,BR0019,029,TX-C009-0000834,2026-10-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-985238,Amara,Mokoena,Endowment,Active,2023-09-25,2026-11-30,1678.01,USD,Annual,BR0145,022,TX-C009-0000835,2026-11-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-707653,Oliver,Pillay,Whole Life,Active,2021-08-24,2026-11-30,1498.54,USD,Annual,BR0136,010,TX-C009-0000836,2026-11-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-734768,Ethan,Pillay,Universal Life,In Force,2018-09-19,2026-11-30,3871.63,USD,Semi-Annual,BR0014, 029,TX-C009-0000837,2026-11-04,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-165979,Aisha,Patel,Credit Life,Active,2024-03-14,2026-11-30,4721.12,USD,Semi-Annual,BR0047,035,TX-C009-0000838,2026-10-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-137796,Mia,Smith,Term Life,Active,2015-12-14,2026-11-30,7089.85,USD,Quarterly,BR0048,011,TX-C009-0000839,2026-10-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-557633,Daniel,Pillay,Endowment,Active,2024-05-02,2026-11-30,1158.85,USD,Semi-Annual,BR0038,038,TX-C009-0000840,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-447932,Grace,Mokoena,Credit Life,Paid Up,2019-02-21,2026-11-30,5983.55,USD,Annual,BR0109,033,TX-C009-0000841,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-691825,Grace,Smith,Universal Life,Active,2021-05-27,2026-11-30,5458.05,USD,Quarterly,BR0058,026,TX-C009-0000842,2026-10-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-891482,Priya,Naidoo,Credit Life,Active,2011-03-04,2026-11-30,3098.39,USD,Semi-Annual,BR0018,009,TX-C009-0000843,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-421012,Noah,Mokoena,Credit Life,Active,2018-05-28,2026-11-30,2534.43,USD,Annual,BR0014,006,TX-C009-0000844,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-676945,Lucas,Pillay,Universal Life,Lapsed,2018-02-24,2026-11-30,,USD,Semi-Annual,BR0029,025,TX-C009-0000845,2026-11-05,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-686171,Thandi,Smith,Term Life,Active,2024-12-28,2026-11-30,1986.06,USD,Annual,BR0053,044,TX-C009-0000846,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-696837,Amara,Khan,Term Life,In Force,2018-06-19,2026-11-30,2666.52,USD,Monthly,BR0126,040,TX-C009-0000847,2026-11-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-798297,Thandi,Adams,Term Life,Paid Up,2023-08-20,2026-11-30,7242.12,USD,Monthly,BR0112,004,TX-C009-0000848,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-656600,Grace,Khan,Term Life,Active,2014-05-22,2026-11-30,3350.51,USD,Semi-Annual,BR0036,040,TX-C009-0000849,2026-10-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-483838,Zara,Naidoo,Credit Life,Pending,2015-10-13,2026-11-30,6937.81,USD,Quarterly,BR0072,022,TX-C009-0000850,2026-11-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-211399,Mia,Khan,Universal Life,Active,2021-02-22,2026-11-30,4156.80,USD,Monthly,BR0085,041,TX-C009-0000851,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-168526,Isla,Khan,Endowment,In Force,2012-10-27,2026-11-30,8381.91,USD,Annual,BR0026,033,TX-C009-0000852,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-181398,Lucas,Clark,Term Life,Active,2017-09-04,2026-11-30,7107.12,USD,Annual,BR0012,007,TX-C009-0000853,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-824148,Mia,Brown,Universal Life,In Force,2014-01-14,2026-11-30,6584.44,USD,Quarterly,BR0126,007,TX-C009-0000854,2026-10-14,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-875685,Aarav,Dlamini,Endowment,Active,2016-05-22,2026-11-30,3944.33,USD,Annual,BR0129,045,TX-C009-0000855,2026-11-03,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-769491,Isla,Pillay,Universal Life,Active,2010-07-18,2026-11-30,4993.98,USD,Quarterly,BR0085,029,TX-C009-0000856,2026-10-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-421484,Lucas,Singh,Credit Life,In Force,2024-03-27,2026-11-30,2950.36,USD,Monthly,BR0086,022,TX-C009-0000857,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-174829,Liam,Smith,Group Life,Active,2016-05-06,2026-11-30,1710.14,USD,Monthly,BR0150,034,TX-C009-0000858,2026-10-06,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-123168,Priya,Patel,Endowment,Active,2020-06-16,2026-11-30,3570.46,USD,Quarterly,BR0134,038,TX-C009-0000859,2026-10-01,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-582757,Zara,Adams,Term Life,Paid Up,2010-03-14,2026-11-30,6170.74,USD,Semi-Annual,BR0120,020,TX-C009-0000860,2026-11-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-902617,Lucas,Mokoena,Group Life,Active,2020-10-20,2026-11-30,4720.03,USD,Monthly,BR0109,007,TX-C009-0000861,2026-11-24,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-917460,Liam,Naidoo,Whole Life,Active,2011-05-31,2026-11-30,1604.41,USD,Semi-Annual,BR0020,011,TX-C009-0000862,2026-11-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-799194,Amara,Wilson,Term Life,Active,2022-03-12,2026-11-30,8004.77,USD,Annual,BR0142,011,TX-C009-0000863,2026-11-19,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-167803,Priya,Naidoo,Credit Life,Surrendered,2023-01-13,2026-11-30,4670.19,USD,Semi-Annual,BR0045,031,TX-C009-0000864,2026-11-21,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-467687,Priya,Wilson,Universal Life,Lapsed,2019-12-04,2026-11-30,864.61,USD,Annual,BR0109,017,TX-C009-0000865,2026-10-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-328668,Isla,Smith,Universal Life,Active,2014-05-05,2026-11-30,5500.14,USD,Semi-Annual,BR0097,027,TX-C009-0000866,2026-11-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-694251,Priya,Smith,Universal Life,Lapsed,2017-10-25,2026-11-30,593.43,USD,Monthly,BR0059,019,TX-C009-0000867,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-444512,Amara,Khan,Group Life,In Force,2022-11-04,2026-11-30,7428.39,USD,Quarterly,BR0073,033,TX-C009-0000868,2026-11-05,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-590147,Amara,Clark,Universal Life,Active,2014-07-03,2026-11-30,1083.60,USD,Semi-Annual,BR0061,030,TX-C009-0000869,2026-11-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-517801,Lucas,Adams,Credit Life,Active,2025-03-31,2026-11-30,4598.76,USD,Quarterly,BR0115,026,TX-C009-0000870,2026-11-20,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-895866,Arjun,Chen,Universal Life,Lapsed,31/03/2023,2026-11-30,3799.13,USD,Monthly,BR0008,029,TX-C009-0000871,2026-10-29,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-513848,Mia,Mokoena,Term Life,Lapsed,31/13/2024,2026-11-30,370.40,USD,Annual,BR0069,037,TX-C009-0000872,2026-11-29,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-382165,Grace,Naidoo,Group Life,Surrendered,2010-11-27,2026-11-30,7110.06,USD,Monthly,BR0054,001,TX-C009-0000873,2026-10-25,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-821548,Mia,Wilson,Whole Life,Lapsed,31/13/2024,2026-11-30,1263.94,USD,Quarterly,BR0001,001,TX-C009-0000874,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-502929,Arjun,Smith,Whole Life,Active,2022-03-24,2026-11-30,291.90,USD,Annual,BR0015,003,TX-C009-0000875,2026-10-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-545656,Liam,Chen,Credit Life,Active,2012-11-08,2026-11-30,4495.92,USD,Quarterly,BR0109,040,TX-C009-0000876,2026-10-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-374013,Amara,Smith,Term Life,Active,2018-06-22,2026-11-30,1455.75,USD,Quarterly,BR0138,005,TX-C009-0000877,2026-10-08,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-811652,Arjun,Singh,Whole Life,Lapsed,2022-11-05,2026-11-30,1144.33,USD,Quarterly,BR0057,025,TX-C009-0000878,2026-10-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-146884,Liam,Martin,Whole Life,Active,2020-09-03,2026-11-30,6812.93,USD,Monthly,BR0074,021,TX-C009-0000879,2026-11-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-933857,Amara,Clark,Credit Life,In Force,2021-04-06,2026-11-30,3530.16,USD,Monthly,BR0046,026,TX-C009-0000880,2026-11-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-550252,Mia,Naidoo,Universal Life,Active,2023-11-24,2026-11-30,829.14,USD,Semi-Annual,BR0062,037,TX-C009-0000881,2026-10-17,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-836898,Oliver,Adams,Whole Life,Active,2014-01-01,2026-11-30,1105.01,USD,Annual,BR0014,024,TX-C009-0000882,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-163926,Isla,Pillay,Term Life,In Force,2011-07-26,2026-11-30,1459.40,USD,Annual,BR0076, 035,TX-C009-0000883,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-427476,Priya,Pillay,Endowment,Lapsed,2021-08-13,2026-11-30,5008.98,USD,Monthly,BR0053,008,TX-C009-0000884,2026-10-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-204237,Oliver,Dlamini,Universal Life,Active,2021-09-09,2026-11-30,3706.13,USD,Quarterly,BR0123,011,TX-C009-0000885,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-715872,Amara,Naidoo,Universal Life,Lapsed,2018-08-03,2026-11-30,4058.30,USD,Quarterly,BR0061,008,TX-C009-0000886,2026-10-03,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-357772,Zara,Patel,Whole Life,Active,2016-12-06,2026-11-30,7019.26,USD,Semi-Annual,BR0117,017,TX-C009-0000887,2026-10-15,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-954742,Amara,Wilson,Endowment,Active,2024-09-12,2026-11-30,626.18,USD,Monthly,BR0081,038,TX-C009-0000888,2026-10-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566700,Arjun,Clark,Universal Life,In Force,2019-09-29,2026-11-30,1318.24,USD,Semi-Annual,BR0077,025,TX-C009-0000889,2026-11-27,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-972722,Lucas,Adams,Term Life,Lapsed,2015-12-04,2026-11-30,830.65,USD,Annual,BR0017,019,TX-C009-0000890,2026-11-25,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-436626,Zara,Naidoo,Endowment,Active,2024-06-01,2026-11-30,4025.99,USD,Semi-Annual,BR0133,022,TX-C009-0000891,2026-10-28,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-212802,Noah,Brown,Term Life,Active,2022-01-31,2026-11-30,6165.47,USD,Semi-Annual,BR0098,029,TX-C009-0000892,2026-10-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance, C009-170499 ,Thandi,Dlamini,Whole Life,Actve,2019-04-05,2026-11-30,6601.36,USD,Semi-Annual,BR0130,043,TX-C009-0000893,2026-10-30,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-512997,Aisha,Taylor,Whole Life,Active,2013-12-18,2026-11-30,1059.07,USD,Monthly,BR0020,019,TX-C009-0000894,2026-10-22,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-930388,Priya,Brown,Group Life,Lapsed,2011-07-24,2026-11-30,5341.03,USD,Annual,BR0098,010,TX-C009-0000895,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-930788,Daniel,Taylor,Group Life,Lapsed,2017-12-01,2026-11-30,2207.94,USD,Annual,BR0147,017,TX-C009-0000896,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-219860,Daniel,Patel,Credit Life,Active,2010-02-08,2026-11-30,1675.61,USD,Annual,BR0048,043,TX-C009-0000897,2026-10-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-833434,Aisha,Singh,Universal Life,Paid Up,2023-06-19,2026-11-30,280.66,USD,Semi-Annual,BR0024,038,TX-C009-0000898,2026-10-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-455822,Isla,Dlamini,Endowment,Active,02/05/2017,2026-11-30,4668.35,USD,Monthly,BR0121,017,TX-C009-0000899,2026-11-02,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-349286,Mia,Wilson,Universal Life,Pending,2019-08-05,2026-11-30,404.03,USD,Quarterly,BR0122,045,TX-C009-0000900,2026-11-10,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-164514,Oliver,Naidoo,Credit Life,Active,2011-06-12,2026-11-30,6747.53,USD,Quarterly,BR0070,005,TX-C009-0000901,2026-10-13,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-576515,Noah,Clark,Credit Life,Paid Up,2018-03-15,2026-11-30,2813.19,USD,Quarterly,BR0103,040,TX-C009-0000902,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-444523,Zara,Martin,Universal Life,Lapsed,2010-08-19,2026-11-30,6717.63,USD,Annual,BR0002,013,TX-C009-0000903,2026-10-29,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-849731,Noah,Naidoo,Group Life,In Force,2016-11-17,2026-11-30,2249.75,USD,Semi-Annual,BR0075,014,TX-C009-0000904,2026-10-30,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-415737,Isla,Mokoena,Whole Life,Active,2020-05-31,2026-11-30,638.08,USD,Monthly,BR0015,009,TX-C009-0000905,2026-11-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-151236,Zara,Chen,Endowment,Lapsed,2014-08-25,2026-11-30,3181.34,USD,Monthly,BR0018,035,TX-C009-0000906,2026-10-30,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-334887,Aarav,Mokoena,Group Life,In Force,2019-04-20,2026-11-30,4379.02,USD,Annual,BR0108,024,TX-C009-0000907,2026-11-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-249087,Oliver,Pillay,Universal Life,Active,2021-08-19,2026-11-30,4931.26,USD,Monthly,BR0105,003,TX-C009-0000908,2026-10-26,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-991326,Lucas,Brown,Endowment,Active,2016-09-09,2026-11-30,291.56,USD,Semi-Annual,BR0147,008,TX-C009-0000909,2026-11-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-655093,Zara,Khan,Whole Life,Active,2023-07-17,2026-11-30,4782.93,USD,Monthly,BR0118,040,TX-C009-0000910,2026-10-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-901288,Grace,Taylor,Universal Life,Active,2017-06-13,2026-11-30,6577.97,USD,Annual,BR0037,036,TX-C009-0000911,2026-10-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-402685,Aisha,Patel,Credit Life,Active,2020-08-29,2026-11-30,1133.46,USD,Monthly,BR0079,032,TX-C009-0000912,2026-11-16,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-465713,Aisha,Wilson,Endowment,Lapsed,2021-09-18,2026-11-30,7504.05,USD,Semi-Annual,BR0106,040,TX-C009-0000913,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-543973,Grace,Patel,Universal Life,Active,2020-08-11,2026-11-30,968.95,USD,Quarterly,BR0021,045,TX-C009-0000914,2026-11-05,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-835980,Lucas,Khan,Universal Life,Active,2020-05-07,2026-11-30,2689.25,USD,Annual,BR0016,020,TX-C009-0000915,2026-11-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-191254,Daniel,Khan,Universal Life,Active,2014-02-09,2026-11-30,4199.43,USD,Monthly,BR0045,014,TX-C009-0000916,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-193469,Liam,Dlamini,Universal Life,Active,2013-02-08,2026-11-30,729.87,USD,Quarterly,BR0061,006,TX-C009-0000917,2026-10-06,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-731825,Grace,Pillay,Endowment,Pending,2016-09-25,2026-11-30,7260.42,USD,Monthly,BR0066,036,TX-C009-0000918,2026-10-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-733655,Ethan,Adams,Credit Life,In Force,2025-05-15,2026-11-30,3304.27,USD,Monthly,BR0141,040,TX-C009-0000919,2026-11-27,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-832849,Amara,Singh,Credit Life,Active,2017-11-11,2026-11-30,4881.14,USD,Annual,BR0109,006,TX-C009-0000920,2026-11-09,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-172162,Ethan,Pillay,Term Life,Active,2016-07-03,2026-11-30,2130.13,USD,Monthly,BR0131,017,TX-C009-0000921,2026-11-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-877826,Lucas,Wilson,Universal Life,In Force,2012-04-03,2026-11-30,784.60,USD,Monthly,BR0080,010,TX-C009-0000922,2026-11-09,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-244331,Aarav,Brown,Whole Life,Active,2010-07-29,2026-11-30,414.90,USD,Semi-Annual,BR0027,025,TX-C009-0000923,2026-11-14,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-739694,Thandi,Smith,Credit Life,Active,2015-03-24,2026-11-30,4213.51,USD,Annual,BR0016,032,TX-C009-0000924,2026-11-20,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-252623,Lucas,Clark,Whole Life,Pending,2010-09-15,2026-11-30,5464.84,USD,Monthly,BR0036,003,TX-C009-0000925,2026-10-30,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-558381,Noah,Khan,Whole Life,In Force,2023-09-27,2026-11-30,4119.98,USD,Annual,BR0110,027,TX-C009-0000926,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-906428,Zara,Martin,Endowment,Paid Up,2020-01-26,2026-11-30,7984.91,USD,Monthly,BR0076,005,TX-C009-0000927,2026-10-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-619286,Oliver,Pillay,Credit Life,Active,2019-10-05,2026-11-30,3883.43,USD,Annual,BR0118,036,TX-C009-0000928,2026-11-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-311206,Mia,Naidoo,Universal Life,Active,2011-06-27,2026-11-30,4204.90,USD,Annual,BR0149,030,TX-C009-0000929,2026-11-28,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-573850,Amara,Adams,Whole Life,Active,2012-11-25,2026-11-30,1578.33,USD,Monthly,BR0130,021,TX-C009-0000930,2026-10-26,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-575736,Oliver,Naidoo,Whole Life,Lapsed,2017-11-07,2026-11-30,3615.89,USD,Quarterly,BR0110,037,TX-C009-0000931,2026-11-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-993158,Aisha,Patel,Whole Life,Surrendered,2023-05-08,2026-11-30,5791.08,USD,Quarterly,BR0042,017,TX-C009-0000932,2026-10-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-576422,Amara,Naidoo,Universal Life,Active,2021-10-27,2026-11-30,3798.96,USD,Annual,BR0111,039,TX-C009-0000933,2026-10-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-896236,Arjun,Naidoo,Whole Life,Lapsed,2018-12-18,2026-11-30,1404.56,USD,Annual,BR0101,032,TX-C009-0000934,2026-10-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-561886,Lucas,Patel,Endowment,Active,2024-08-29,2026-11-30,4954.69,USD,Monthly,BR0030,035,TX-C009-0000935,2026-10-07,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-488403,Noah,Adams,Universal Life,Lapsed,2014-09-18,2026-11-30,2567.70,USD,Semi-Annual,BR0029,003,TX-C009-0000936,2026-11-08,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-132385,Grace,Clark,Endowment,Active,30/09/2018,2026-11-30,5769.01,USD,Semi-Annual,BR0088,038,TX-C009-0000937,2026-11-19,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-868080,Isla,Smith,Endowment,Active,2011-11-05,2026-11-30,5075.95,USD,Quarterly,BR0146,037,TX-C009-0000938,2026-11-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-650746,Isla,Jones,Group Life,Active,2012-03-30,2026-11-30,,USD,Annual,BR0033,006,TX-C009-0000939,2026-11-28,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-601037,Amara,Martin,Whole Life,Surrendered,2012-06-09,2026-11-30,,USD,Monthly,BR0087,025,TX-C009-0000940,2026-11-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-927122,Zara,Wilson,Credit Life,Lapsed,2017-02-17,2026-11-30,7261.76,USD,Annual,BR0034,036,TX-C009-0000941,2026-11-04,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-312221,Thandi,Pillay,Whole Life,Paid Up,2020-10-11,2026-11-30,4827.10,USD,Quarterly,BR0107,042,TX-C009-0000942,2026-10-09,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-125557,Grace,Dlamini,Whole Life,Active,2012-07-03,2026-11-30,4955.85,USD,Semi-Annual,BR0084,019,TX-C009-0000943,2026-11-21,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-587583,Priya,Brown,Term Life,In Force,2019-01-12,2026-11-30,2491.66,USD,Semi-Annual,BR0088,012,TX-C009-0000944,2026-11-24,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-832955,Noah,Dlamini,Whole Life,Paid Up,2025-02-26,2026-11-30,6027.90,USD,Semi-Annual,BR0082,027,TX-C009-0000945,2026-11-08,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-381625,Aisha,Martin,Credit Life,Active,2013-07-20,2026-11-30,7521.25,USD,Quarterly,BR0040,017,TX-C009-0000946,2026-11-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-713166,Aarav,Pillay,Term Life,Paid Up,2024-07-20,2026-11-30,7641.68,USD,Monthly,BR0146,020,TX-C009-0000947,2026-11-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-646931,Mia,Clark,Universal Life,Active,2017-12-05,2026-11-30,876.75,USD,Quarterly,BR0107,003,TX-C009-0000948,2026-10-23,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-490692,Daniel,Taylor,Whole Life,Paid Up,2010-03-19,2026-11-30,6950.04,USD,Semi-Annual,BR0078,001,TX-C009-0000949,2026-10-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-138044,Priya,Patel,Group Life,Active,2016-05-25,2026-11-30,1624.95,USD,Quarterly,BR0068,022,TX-C009-0000950,2026-10-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-281223,Aarav,Singh,Group Life,Paid Up,2018-01-20,2026-11-30,1631.44,USD,Monthly,BR0042,023,TX-C009-0000951,2026-10-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-403236,Ethan,Mokoena,Universal Life,Active,2020-04-27,2026-11-30,5992.00,USD,Annual,BR0140,039,TX-C009-0000952,2026-11-22,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-133559,Amara,Naidoo,Group Life,Active,2017-06-05,2026-11-30,6302.90,USD,Quarterly,BR0026,018,TX-C009-0000953,2026-11-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-303964,Liam,Dlamini,Universal Life,In Force,2016-07-10,2026-11-30,4812.09,USD,Quarterly,BR0053,023,TX-C009-0000954,2026-10-17,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-415389,Lucas,Smith,Universal Life,Lapsed,2018-05-21,2026-11-30,6617.53,USD,Quarterly,BR0119,038,TX-C009-0000955,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-339044,Thandi,Wilson,Whole Life,Pending,2012-09-24,2026-11-30,1211.54,USD,Semi-Annual,BR0015,030,TX-C009-0000956,2026-10-22,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-158526,Noah,Jones,Endowment,Pending,2017-10-13,2026-11-30,8264.27,USD,Semi-Annual,BR0063,042,TX-C009-0000957,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-480425,Ethan,Taylor,Credit Life,Active,2012-12-19,2026-11-30,2511.97,USD,Annual,BR0137,012,TX-C009-0000958,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-157917,Amara,Pillay,Whole Life,Surrendered,2019-02-20,2026-11-30,6770.16,USD,Monthly,BR0082,004,TX-C009-0000959,2026-11-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-419296,Zara,Dlamini,Universal Life,Active,02/01/2025,2026-11-30,4247.21,USD,Monthly,BR0123,045,TX-C009-0000960,2026-11-03,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-340358,Isla,Dlamini,Whole Life,Active,2010-12-24,2026-11-30,,USD,Semi-Annual,BR0086,012,TX-C009-0000961,2026-11-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-407727,Aisha,Pillay,Group Life,Active,2017-11-19,2026-11-30,433.94,USD,Quarterly,BR0006,041,TX-C009-0000962,2026-10-20,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-476807,Zara,Khan,Term Life,Active,2013-10-07,2026-11-30,2068.92,USD,Monthly,BR0111,014,TX-C009-0000963,2026-10-23,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-152462,Liam,Dlamini,Group Life,Lapsed,2013-07-19,2026-11-30,6747.29,USD,Quarterly,BR0008,002,TX-C009-0000964,2026-11-15,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-135515,Oliver,Pillay,Group Life,Active,2013-10-08,2026-11-30,2451.57,USD,Quarterly,BR0117,036,TX-C009-0000965,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-906646,Zara,Martin,Credit Life,Pending,2010-08-12,2026-11-30,7015.09,USD,Annual,BR0132,006,TX-C009-0000966,2026-10-03,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-367725,Mia,Pillay,Group Life,Active,2012-07-24,2026-11-30,6952.96,USD,Monthly,BR0130,031,TX-C009-0000967,2026-10-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-916911,Mia,Wilson,Credit Life,Active,2023-05-15,2026-11-30,3336.34,USD,Quarterly,BR0059,029,TX-C009-0000968,2026-11-21,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-566055,Amara,Pillay,Term Life,Active,2012-12-13,2026-11-30,5731.68,USD,Semi-Annual,BR0084,032,TX-C009-0000969,2026-10-23,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-524591,Oliver,Adams,Group Life,Active,2022-01-29,2026-11-30,7648.35,USD,Semi-Annual,BR0106,006,TX-C009-0000970,2026-10-21,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-494983,Ethan,Naidoo,Group Life,Surrendered,2012-08-05,2026-11-30,3319.59,USD,Quarterly,BR0091,029,TX-C009-0000971,2026-10-10,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-230092,Priya,Smith,Term Life,Active,2010-09-07,2026-11-30,2679.00,USD,Monthly,BR0139,035,TX-C009-0000972,2026-10-26,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-992224,Noah,Wilson,Whole Life,Active,2015-05-10,2026-11-30,8405.39,USD,Semi-Annual,BR0082,013,TX-C009-0000973,2026-10-24,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-323695,Priya,Mokoena,Term Life,Active,2023-07-20,2026-11-30,5670.81,USD,Quarterly,BR0016,014,TX-C009-0000974,2026-10-18,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-559207,Mia,Khan,Universal Life,Active,2022-09-14,2026-11-30,7271.12,USD,Quarterly,BR0109,004,TX-C009-0000975,2026-10-03,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-560695,Mia,Mokoena,Group Life,Active,2010-04-15,2026-11-30,4487.18,USD,Monthly,BR0130,040,TX-C009-0000976,2026-11-13,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-582599,Priya,Mokoena,Term Life,Active,2025-11-24,2026-11-30,7764.64,USD,Quarterly,BR0130,018,TX-C009-0000977,2026-10-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-712370,Liam,Dlamini,Group Life,Active,2014-12-14,2026-11-30,3489.05,USD,Semi-Annual,BR0025,030,TX-C009-0000978,2026-11-11,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-948313,Amara,Pillay,Term Life,Active,2023-12-07,2026-11-30,3070.10,USD,Monthly,BR0062,022,TX-C009-0000979,2026-11-02,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-620624,Mia,Singh,Whole Life,Lapsed,2010-10-29,2026-11-30,836.22,USD,Annual,BR0087,014,TX-C009-0000980,2026-10-13,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-910454,Grace,Chen,Term Life,Active,2017-07-25,2026-11-30,7798.47,USD,Semi-Annual,BR0078,027,TX-C009-0000981,2026-10-11,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-880851,Oliver,Naidoo,Credit Life,Active,2021-08-26,2026-11-30,1785.59,USD,Monthly,BR0065,007,TX-C009-0000982,2026-11-01,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-461073,Liam,Mokoena,Endowment,Active,2025-10-20,2026-11-30,3559.24,USD,Monthly,BR0074,015,TX-C009-0000983,2026-10-12,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-261805,Priya,Chen,Group Life,Active,2014-04-15,2026-11-30,702.45,USD,Quarterly,BR0137,009,TX-C009-0000984,2026-10-27,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-446687,Grace,Clark,Endowment,Paid Up,2022-07-17,2026-11-30,5185.44,USD,Monthly,BR0143,003,TX-C009-0000985,2026-11-05,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-884029,Aarav,Chen,Whole Life,Pending,2020-01-30,2026-11-30,5728.91,USD,Semi-Annual,BR0134,027,TX-C009-0000986,2026-10-13,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-836196,Thandi,Singh,Group Life,Paid Up,2024-02-01,2026-11-30,3612.75,USD,Annual,BR0092,011,TX-C009-0000987,2026-10-01,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-516448,Ethan,Brown,Group Life,Active,2014-01-20,2026-11-30,8053.92,USD,Monthly,BR0129,033,TX-C009-0000988,2026-11-04,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-560633,Grace,Taylor,Term Life,Lapsed,2018-02-14,2026-11-30,2832.38,USD,Annual,BR0061,013,TX-C009-0000989,2026-11-08,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-446566,Thandi,Dlamini,Endowment,Active,2021-01-17,2026-11-30,8488.54,USD,Semi-Annual,BR0079,030,TX-C009-0000990,2026-11-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-470107,Priya,Brown,Universal Life,Active,2020-03-08,2026-11-30,7771.19,USD,Quarterly,BR0136,027,TX-C009-0000991,2026-10-18,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-949709,Lucas,Naidoo,Whole Life,Active,2019-04-28,2026-11-30,6046.54,USD,Semi-Annual,BR0119,035,TX-C009-0000992,2026-10-16,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-635689,Aisha,Naidoo,Credit Life,In Force,2017-06-04,2026-11-30,4155.85,USD,Monthly,BR0146,008,TX-C009-0000993,2026-11-23,PolicyAdmin,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-659189,Thandi,Khan,Credit Life,Active,2014-01-11,2026-11-30,3211.62,USD,Annual,BR0133,036,TX-C009-0000994,2026-10-31,LegacyLife,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-784333,Mia,Chen,Universal Life,Active,2016-03-14,2026-11-30,3706.59,USD,Monthly,BR0010, 031,TX-C009-0000995,2026-11-24,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-685004,Aarav,Taylor,Credit Life,Active,2021-08-13,2026-11-30,6545.20,USD,Quarterly,BR0007,010,TX-C009-0000996,2026-10-02,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-863872,Zara,Jones,Endowment,Active,2017-07-25,2026-11-30,2491.36,USD,Monthly,BR0056,037,TX-C009-0000997,2026-11-19,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-217693,Aisha,Adams,Term Life,Active,2024-09-04,2026-11-30,7387.84,USD,Quarterly,BR0110,009,TX-C009-0000998,2026-11-02,BrokerPortal,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-119890,Aisha,Martin,Credit Life,In Force,2014-06-18,2026-11-30,6681.26,USD,Monthly,BR0078,018,TX-C009-0000999,2026-11-07,ClientExtract,C009_BrokerPortfolio_2026-11
+C009,IvoryOak Insurance,C009-473858,Priya,Dlamini,Group Life,Active,2024-11-27,2026-11-30,3539.82,USD,Monthly,BR0078,003,TX-C009-0001000,2026-11-11,BrokerPortal,C009_BrokerPortfolio_2026-11

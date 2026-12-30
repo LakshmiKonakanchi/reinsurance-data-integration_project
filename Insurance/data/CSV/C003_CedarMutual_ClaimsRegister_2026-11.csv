@@ -1,0 +1,1001 @@
+﻿ClientCode,ClientName,PolicyNumber,InsuredFirstName,InsuredLastName,ProductType,PolicyStatus,InceptionDate,ReportDate,PremiumAmount,Currency,PaymentFrequency,BrokerCode,BranchCode,TransactionReference,TransactionDate,SourceSystem,ClaimReference,ClaimAmount,ClaimStatus,SourceFile
+C003,Cedar Mutual,C003-475820,Mia,Smith,Endowment,Active,2022-06-04,2026-11-30,4869.86,INR,Quarterly,BR0003,029,TX-C003-0000001,2026-11-27,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-780306,Daniel,Naidoo,Whole Life,Active,2010-09-02,2026-11-30,2443.89,INR,Quarterly,BR0053,015,,2026-10-06,LegacyLife,,132353.91,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-488699,Arjun,Jones,Universal Life,Lapsed,2025-08-18,2026-11-30,683.23,INR,Quarterly,BR0040,027,TX-C003-0000003,2026-11-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-206735,Arjun,Adams,Whole Life,Active,2023-10-01,2026-11-30,8332.76,INR,Monthly,BR0097,010,TX-C003-0000004,2026-11-26,BrokerPortal,,160839.37,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-150033,Priya,Brown,Term Life,Lapsed,2015-05-31,2026-11-30,7326.12,INR,Annual,BR0080,021,TX-C003-0000005,2026-11-06,BrokerPortal,,231111.48,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-879055,Amara,Patel,Universal Life,In Force,2015-04-19,2026-11-30,2381.39,INR,Annual,BR0113,030,TX-C003-0000006,2026-10-23,BrokerPortal,CLM-C003-000006,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-161263,Amara,Wilson,Endowment,Active,2010-01-06,2026-11-30,1120.73,INR,Annual,BR0021,024,TX-C003-0000007,2026-11-22,PolicyAdmin,CLM-C003-000007,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-395406,Mia,Wilson,Endowment,Surrendered,2017-05-23,2026-11-30,7166.20,INR,Monthly,BR0076,040,TX-C003-0000008,2026-11-25,BrokerPortal,,169644.87,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-235838,Zara,Brown,Universal Life,Active,2020-08-10,2026-11-30,2676.90,INR,Annual,BR0033,004,TX-C003-0000009,2026-10-23,ClientExtract,CLM-C003-000009,110059.54,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-566662,Amara,Singh,Universal Life,Lapsed,2025-03-23,2026-11-30,5102.44,INR,Quarterly,BR0031,044,TX-C003-0000010,2026-11-22,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-610475,Zara,Clark,Group Life,In Force,2016-04-13,2026-11-30,1828.61,INR,Semi-Annual,BR0108,019,TX-C003-0000011,2026-11-14,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-163761,Priya,Taylor,Universal Life,Active,2016-08-31,2026-11-30,5816.32,INR,Quarterly,BR0103,025,TX-C003-0000012,2026-11-13,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-744475,Isla,Adams,Universal Life,Active,2014-08-22,2026-11-30,1281.63,INR,Quarterly,BR0011,020,TX-C003-0000013,2026-11-18,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-823426,Priya,Taylor,Whole Life,Active,2022-02-11,2026-11-30,311.69,INR,Semi-Annual,BR0128,023,TX-C003-0000014,2026-11-01,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-534460,Oliver,Jones,Term Life,Active,2016-07-27,2026-11-30,4284.29,INR,Monthly,BR0084,042,TX-C003-0000015,2026-10-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-676025,Thandi,Singh,Endowment,Pending,2012-02-19,2026-11-30,7054.85,INR,Semi-Annual,BR0109,029,TX-C003-0000016,2026-11-08,LegacyLife,CLM-C003-000016,191546.71,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-594948,Noah,Taylor,Group Life,Lapsed,2018-12-19,2026-11-30,1946.18,INR,Semi-Annual,BR0118,042,TX-C003-0000017,2026-11-25,LegacyLife,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-204064,Arjun,Smith,Credit Life,Active,2016-05-20,2026-11-30,3747.97,INR,Quarterly,BR0090,020,TX-C003-0000018,2026-10-17,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-540345,Ethan,Khan,Group Life,Active,2017-12-21,2026-11-30,4877.47,INR,Annual,BR0060,032,TX-C003-0000019,2026-11-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-758061,Amara,Clark,Credit Life,Surrendered,2019-03-28,2026-11-30,385.84,INR,Semi-Annual,BR0029, 030,TX-C003-0000020,2026-11-27,LegacyLife,,178697.20,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-948473,Zara,Wilson,Endowment,Active,2010-11-08,2026-11-30,856.35,INR,Annual,BR0064,006,TX-C003-0000021,2026-11-15,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-503211,Liam,Brown,Term Life,Active,2015-01-02,2026-11-30,3649.81,INR,Semi-Annual,BR0105,004,TX-C003-0000022,2026-10-20,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-100510,Zara,Mokoena,Whole Life,Paid Up,2011-02-01,2026-11-30,3297.06,INR,Semi-Annual,BR0101,039,TX-C003-0000023,2026-11-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-477026,Oliver,Singh,Endowment,In Force,2012-09-19,2026-11-30,1477.08,INR,Semi-Annual,BR0092,041,TX-C003-0000024,2026-11-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-118034,Aisha,Martin,Universal Life,Paid Up,2014-05-26,2026-11-30,5795.95,INR,Quarterly,BR0139,004,TX-C003-0000025,2026-10-15,LegacyLife,CLM-C003-000025,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-154670,Liam,Dlamini,Credit Life,Active,2025-04-04,2026-11-30,742.81,INR,Monthly,BR0114,011,TX-C003-0000026,2026-11-07,ClientExtract,CLM-C003-000026,77150.89,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-851977,Arjun,Chen,Universal Life,Active,2017-12-31,2026-11-30,2091.04,INR,Semi-Annual,BR0083,035,TX-C003-0000027,2026-11-28,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-401312,Amara,Adams,Whole Life,Actve,2025-06-05,2026-11-30,5892.24,INR,Monthly,BR0051,035,TX-C003-0000028,2026-10-08,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-861984,Aisha,Dlamini,Endowment,Active,2018-05-19,2026-11-30,2234.07,INR,Monthly,BR0135,025,TX-C003-0000029,2026-11-18,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-531894,Oliver,Adams,Endowment,Active,2020-09-06,2026-11-30,1146.26,INR,Monthly,BR0090,025,TX-C003-0000030,2026-11-13,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-703993,Mia,Martin,Universal Life,Active,2014-10-15,2026-11-30,8059.91,INR,Quarterly,BR0026,026,TX-C003-0000031,2026-11-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-744637,Amara,Taylor,Whole Life,In Force,2021-09-15,2026-11-30,2682.54,INR,Quarterly,BR0005,016,TX-C003-0000032,2026-11-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-131000,Noah,Martin,Term Life,Pending,2025-03-08,2026-11-30,3611.94,INR,Monthly,BR0106,001,TX-C003-0000033,2026-11-12,PolicyAdmin,CLM-C003-000033,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-215473,Daniel,Brown,Term Life,Paid Up,2025-05-07,2026-11-30,,INR,Quarterly,BR0086,025,TX-C003-0000034,2026-11-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-323412,Liam,Wilson,Whole Life,Paid Up,2016-12-30,2026-11-30,2431.83,INR,Semi-Annual,BR0130,043,TX-C003-0000035,2026-11-20,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-614264,Aisha,Naidoo,Group Life,Active,2022-12-22,2026-11-30,7164.79,INR,Semi-Annual,BR0021, 016,TX-C003-0000036,2026-11-20,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-116108,Daniel,Mokoena,Endowment,In Force,2015-09-06,2026-11-30,7924.41,INR,Semi-Annual,BR0117,026,TX-C003-0000037,2026-11-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-232677,Isla,Wilson,Term Life,Active,2024-12-21,2026-11-30,4614.12,INR,Semi-Annual,BR0148,015,TX-C003-0000038,2026-10-13,BrokerPortal,CLM-C003-000038,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-292846,Thandi,Naidoo,Endowment,Lapsed,2023-04-14,2026-11-30,5479.26,INR,Quarterly,BR0028,015,TX-C003-0000039,2026-11-09,BrokerPortal,CLM-C003-000039,35676.57,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-871911,Aarav,Martin,Term Life,Surrendered,2024-07-28,2026-11-30,3163.19,INR,Annual,BR0147,002,TX-C003-0000040,2026-11-09,PolicyAdmin,CLM-C003-000040,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-672892,Priya,Smith,Term Life,Paid Up,2020-06-12,2026-11-30,2608.37,INR,Quarterly,BR0078,019,TX-C003-0000041,2026-11-21,PolicyAdmin,CLM-C003-000041,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-576000,Aarav,Mokoena,Term Life,Active,2025-10-17,2026-11-30,6193.14,INR,Quarterly,BR0076,013,TX-C003-0000042,2026-11-02,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-846465,Ethan,Wilson,Endowment,Lapsed,2025-06-01,2026-11-30,1455.43,INR,Semi-Annual,BR0078,024,TX-C003-0000043,2026-10-22,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-964564,Priya,Khan,Term Life,Active,2024-05-07,2026-11-30,6322.36,INR,Monthly,BR0027,006,TX-C003-0000044,2026-10-19,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-864914,Arjun,Clark,Endowment,In Force,2020-10-28,2026-11-30,3010.32,INR,Monthly,BR0045,039,TX-C003-0000045,2026-11-14,BrokerPortal,,224316.36,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-141722,Lucas,Singh,Term Life,Active,2017-09-15,2026-11-30,7551.05,INR,Quarterly,BR0062,034,TX-C003-0000046,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-347125,Noah,Mokoena,Whole Life,Active,2025-06-24,2026-11-30,4288.65,INR,Annual,BR0014,028,TX-C003-0000047,2026-11-26,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-499301,Aarav,Brown,Credit Life,Lapsed,2012-04-07,2026-11-30,3575.14,INR,Monthly,BR0007,003,TX-C003-0000048,2026-11-01,PolicyAdmin,,60159.92,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-586433,Ethan,Clark,Credit Life,Active,2014-11-30,2026-11-30,7474.58,INR,Semi-Annual,BR0053,012,TX-C003-0000049,2026-10-24,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-340461,Arjun,Adams,Universal Life,Lapsed,2016-09-29,2026-11-30,3226.79,INR,Semi-Annual,BR0041,040,TX-C003-0000050,2026-11-20,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-859024,Aarav,Clark,Group Life,Pending,2014-11-10,2026-11-30,4244.21,INR,Semi-Annual,BR0059,032,TX-C003-0000051,2026-10-04,PolicyAdmin,,196615.70,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-194278,Noah,Mokoena,Universal Life,Active,2016-04-29,2026-11-30,3757.71,INR,Semi-Annual,BR0062,013,TX-C003-0000052,2026-10-18,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-425565,Lucas,Brown,Universal Life,Active,2013-07-22,2026-11-30,5709.52,INR,Annual,BR0127,014,TX-C003-0000053,2026-10-30,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-858248,Amara,Wilson,Group Life,Active,2016-02-16,2026-11-30,5352.52,INR,Semi-Annual,BR0058,027,TX-C003-0000054,2026-11-28,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-429061,Priya,Singh,Endowment,Paid Up,2024-07-31,2026-11-30,5555.96,INR,Semi-Annual,BR0124,005,TX-C003-0000055,2026-11-15,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-630593,Grace,Singh,Endowment,In Force,2017-03-11,2026-11-30,1557.26,INR,Quarterly,BR0009,020,TX-C003-0000056,2026-11-21,BrokerPortal,CLM-C003-000056,50862.61,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-823389,Noah,Martin,Universal Life,Active,2016-09-29,2026-11-30,1412.81,INR,Annual,BR0073,010,TX-C003-0000057,2026-11-30,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-844744,Aisha,,Term Life,Actve,2017-05-22,2026-11-30,1953.93,INR,Quarterly,BR0083,038,TX-C003-0000058,2026-10-08,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-255378,Thandi,Clark,Group Life,Active,2011-06-04,2026-11-30,7557.28,INR,Quarterly,BR0037,019,TX-C003-0000059,2026-11-19,ClientExtract,CLM-C003-000059,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-868890,Grace,Dlamini,Universal Life,Active,2023-09-26,2026-11-30,4962.10,INR,Monthly,BR0022,019,TX-C003-0000060,2026-11-09,LegacyLife,CLM-C003-000060,243277.55,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-226849,Arjun,Adams,Term Life,Surrendered,2014-03-30,2026-11-30,6240.24,INR,Monthly,BR0109,042,TX-C003-0000061,2026-10-10,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-689511,Aisha,,Credit Life,Surrendered,2016-06-05,2026-11-30,7774.82,INR,Semi-Annual,BR0091,036,TX-C003-0000062,2026-11-08,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-462642,Liam,Brown,Credit Life,In Force,2013-09-24,2026-11-30,609.06,INR,Annual,BR0110,031,TX-C003-0000063,2026-11-29,BrokerPortal,CLM-C003-000063,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-362100,Mia,Taylor,Endowment,Lapsed,2018-01-27,2026-11-30,5432.17,INR,Semi-Annual,BR0126,003,TX-C003-0000064,2026-11-02,ClientExtract,CLM-C003-000064,222182.73,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-813139,Aisha,Patel,Credit Life,Pending,2016-06-11,2026-11-30,4295.00,INR,Semi-Annual,BR0065,010,TX-C003-0000065,2026-11-21,LegacyLife,CLM-C003-000065,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-580702,Thandi,Clark,Universal Life,Active,2020-05-16,2026-11-30,5280.55,INR,Semi-Annual,BR0083, 035,TX-C003-0000066,2026-11-09,PolicyAdmin,CLM-C003-000066,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-139849,Ethan,Adams,Group Life,Active,2014-11-18,2026-11-30,1551.23,INR,Monthly,BR0072,023,TX-C003-0000067,2026-11-17,PolicyAdmin,,40067.60,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-980952,Grace,Clark,Whole Life,Active,2018-11-09,2026-11-30,3273.96,INR,Annual,BR0091,019,TX-C003-0000068,2026-10-20,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-850918,Noah,Adams,Term Life,Surrendered,2014-09-17,2026-11-30,7308.79,INR,Annual,BR0068,020,TX-C003-0000069,2026-11-09,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-277878,Noah,Patel,Endowment,Active,2016-05-17,2026-11-30,6456.70,INR,Quarterly,BR0141,004,TX-C003-0000070,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-822128,Grace,Naidoo,Term Life,Active,2015-08-24,2026-11-30,7503.76,INR,Monthly,BR0068,006,TX-C003-0000071,2026-10-13,ClientExtract,,135467.03,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-687779,Aisha,Naidoo,Universal Life,In Force,2016-06-05,2026-11-30,297.55,INR,Quarterly,BR0008,039,TX-C003-0000072,2026-11-29,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-511027,Grace,Singh,Whole Life,Active,2010-11-21,2026-11-30,970.83,INR,Quarterly,BR0140,039,TX-C003-0000073,2026-11-20,LegacyLife,CLM-C003-000073,101106.23,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-263107,Zara,Dlamini,Endowment,Pending,2010-09-15,2026-11-30,2068.74,INR,Monthly,BR0107, 045,TX-C003-0000074,2026-10-31,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-414324,Mia,Khan,Group Life,Paid Up,2023-06-06,2026-11-30,4160.08,INR,Quarterly,BR0028,021,TX-C003-0000075,2026-10-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-549247,Grace,Smith,Universal Life,Surrendered,2021-07-01,2026-11-30,2522.60,INR,Quarterly,BR0030,038,TX-C003-0000076,2026-11-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-786083,Aisha,Singh,Universal Life,Active,2022-06-23,2026-11-30,4205.76,INR,Quarterly,BR0080,016,TX-C003-0000077,2026-10-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-520438,Grace,Pillay,Universal Life,In Force,2016-04-19,2026-11-30,4678.38,INR,Annual,BR0101,024,TX-C003-0000078,2026-10-01,PolicyAdmin,CLM-C003-000078,249544.19,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-219968,Oliver,Wilson,Term Life,Active,2018-05-02,2026-11-30,549.10,INR,Semi-Annual,BR0142,031,TX-C003-0000079,2026-10-02,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-363869,Aarav,Clark,Term Life,Active,2020-06-23,2026-11-30,3640.69,INR,Quarterly,BR0051,042,TX-C003-0000080,2026-11-17,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-831792,Lucas,,Term Life,Active,2011-11-10,2026-11-30,675.89,INR,Monthly,BR0114,023,TX-C003-0000081,2026-10-27,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-893880,Noah,Smith,Universal Life,Active,2023-06-19,2026-11-30,4469.87,INR,Quarterly,BR0063, 031,TX-C003-0000082,2026-10-15,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-711526,Zara,Clark,Whole Life,Active,2016-09-29,2026-11-30,5050.30,INR,Semi-Annual,BR0102,039,TX-C003-0000083,2026-11-09,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-128092,Noah,Chen,Endowment,Active,2012-01-27,2026-11-30,3405.66,INR,Annual,BR0104,019,TX-C003-0000084,2026-10-15,ClientExtract,CLM-C003-000084,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-586105,Aisha,Pillay,Group Life,Active,2017-05-19,2026-11-30,1062.07,INR,Semi-Annual,BR0038,018,TX-C003-0000085,2026-11-08,ClientExtract,,128977.78,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-865016,Isla,Mokoena,Credit Life,Active,2018-11-30,2026-11-30,4824.69,INR,Annual,BR0089,004,TX-C003-0000086,2026-11-28,BrokerPortal,CLM-C003-000086,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-277455,Mia,Pillay,Whole Life,Active,2023-10-03,2026-11-30,6416.68,INR,Quarterly,BR0006,042,TX-C003-0000087,2026-10-07,PolicyAdmin,CLM-C003-000087,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-842522,Liam,Jones,Group Life,Paid Up,2022-01-07,2026-11-30,3343.14,INR,Quarterly,BR0129,030,TX-C003-0000088,2026-11-14,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-561596,Aarav,Martin,Credit Life,In Force,2024-04-03,2026-11-30,7752.00,INR,Quarterly,BR0122,033,TX-C003-0000089,2026-10-22,PolicyAdmin,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-917572,Lucas,Chen,Whole Life,Active,2011-04-27,2026-11-30,2709.00,INR,Semi-Annual,BR0096,043,TX-C003-0000090,2026-11-03,ClientExtract,CLM-C003-000090,131869.54,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-200247,Oliver,Patel,Endowment,Active,2020-08-28,2026-11-30,2309.35,INR,Quarterly,BR0044,030,TX-C003-0000091,2026-10-24,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-132037,Daniel,Patel,Endowment,Pending,2017-05-26,2026-11-30,821.99,INR,Quarterly,BR0092,037,TX-C003-0000092,2026-10-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-457926,Mia,Taylor,Term Life,Active,2010-09-06,2026-11-30,2189.45,INR,Quarterly,BR0142,042,TX-C003-0000093,2026-11-06,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-708715,Ethan,Clark,Term Life,Paid Up,2019-11-27,2026-11-30,6431.46,INR,Monthly,BR0129,030,TX-C003-0000094,2026-10-11,PolicyAdmin,CLM-C003-000094,97300.70,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-919087,Thandi,Taylor,Whole Life,Active,2020-09-20,2026-11-30,6514.90,INR,Monthly,BR0108,002,TX-C003-0000095,2026-10-14,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-148630,Arjun,Dlamini,Universal Life,In Force,2021-12-19,2026-11-30,8106.24,INR,Quarterly,BR0081,039,TX-C003-0000096,2026-11-04,LegacyLife,,239176.59,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-717766,Lucas,Naidoo,Credit Life,Active,2013-04-07,2026-11-30,4164.48,INR,Quarterly,BR0088, 036,TX-C003-0000097,2026-10-18,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-295662,Priya,Pillay,Whole Life,Active,2013-10-15,2026-11-30,8406.99,INR,Quarterly,BR0124,025,TX-C003-0000098,2026-11-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-621310,Priya,Taylor,Endowment,Lapsed,2015-08-28,2026-11-30,1756.85,INR,Annual,BR0056,025,TX-C003-0000099,2026-10-19,ClientExtract,CLM-C003-000099,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-781123,Aarav,Adams,Term Life,Paid Up,2018-02-07,2026-11-30,542.02,INR,Annual,BR0002,004,TX-C003-0000100,2026-10-08,LegacyLife,CLM-C003-000100,1723.77,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-743337,Priya,Taylor,Endowment,Active,2017-07-28,2026-11-30,6980.01,INR,Annual,BR0075,044,TX-C003-0000101,2026-11-13,LegacyLife,CLM-C003-000101,131495.95,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-156096,Arjun,Khan,Term Life,Active,2022-01-02,2026-11-30,6671.92,INR,Annual,BR0138,032,TX-C003-0000102,2026-11-06,PolicyAdmin,,89421.24,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-611469,Liam,Clark,Group Life,Active,2010-06-27,2026-11-30,1408.06,INR,Monthly,BR0009,008,TX-C003-0000103,2026-10-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-328391,Daniel,Dlamini,Universal Life,Paid Up,2021-01-31,2026-11-30,6617.61,INR,Monthly,BR0038,034,TX-C003-0000104,2026-11-19,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-584651,Noah,Adams,Credit Life,Active,2021-11-09,2026-11-30,4059.16,INR,Annual,BR0041,001,TX-C003-0000105,2026-11-03,ClientExtract,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-813566,Priya,Brown,Endowment,Active,2015-07-24,2026-11-30,2834.24,INR,Semi-Annual,BR0068,029,TX-C003-0000106,2026-10-29,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-834240,Noah,Khan,Whole Life,In Force,2015-12-08,2026-11-30,1766.33,INR,Annual,BR0044,036,TX-C003-0000107,2026-10-08,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-815855,Noah,Patel,Group Life,In Force,2017-07-11,2026-11-30,1774.26,INR,Monthly,BR0057,040,TX-C003-0000108,2026-10-08,PolicyAdmin,,123622.31,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-926266,Priya,Martin,Whole Life,Active,2011-10-20,2026-11-30,456.60,INR,Monthly,BR0048,014,TX-C003-0000109,2026-10-01,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-879403,Daniel,Dlamini,Group Life,Active,2025-03-05,2026-11-30,3519.75,INR,Semi-Annual,BR0129,042,TX-C003-0000110,2026-10-30,LegacyLife,CLM-C003-000110,11504.01,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-511560,Aisha,Khan,Term Life,Lapsed,2010-09-28,2026-11-30,6156.45,INR,Semi-Annual,BR0070,037,TX-C003-0000111,2026-11-19,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-700755,Grace,Adams,Group Life,Active,2017-08-16,2026-11-30,4333.98,INR,Semi-Annual,BR0031,023,TX-C003-0000112,2026-11-04,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-806621,Lucas,Jones,Credit Life,Lapsed,2024-03-17,2026-11-30,5790.18,INR,Annual,BR0047,005,TX-C003-0000113,2026-10-17,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-221465,Ethan,Pillay,Endowment,Paid Up,2011-04-23,2026-11-30,4881.69,INR,Quarterly,BR0039,038,TX-C003-0000114,2026-11-13,ClientExtract,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-731532,Thandi,Brown,Universal Life,Lapsed,2010-09-15,2026-11-30,3417.71,INR,Monthly,BR0001,009,TX-C003-0000115,2026-11-27,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-935391,Noah,Clark,Group Life,Active,2020-06-24,2026-11-30,1273.80,INR,Monthly,BR0079,016,TX-C003-0000116,2026-10-21,LegacyLife,,219986.83,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-738620,Amara,Jones,Universal Life,Active,2019-07-31,2026-11-30,6808.82,INR,Monthly,BR0066,041,TX-C003-0000117,2026-10-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual, C003-609545 ,Isla,Wilson,Endowment,Surrendered,2011-10-01,2026-11-30,6178.03,INR,Quarterly,BR0051,031,TX-C003-0000118,2026-11-09,LegacyLife,,101465.59,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-914642,Zara,Martin,Credit Life,Active,2018-01-19,2026-11-30,2690.09,INR,Quarterly,BR0054,030,TX-C003-0000119,2026-10-08,ClientExtract,,245110.37,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-225237,Grace,Adams,Credit Life,Active,2020-07-21,2026-11-30,1344.83,INR,Quarterly,BR0097,005,TX-C003-0000120,2026-11-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-265722,Zara,Chen,Endowment,Pending,2017-09-18,2026-11-30,1758.92,INR,Semi-Annual,BR0077,017,TX-C003-0000121,2026-11-25,LegacyLife,CLM-C003-000121,121359.87,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-321354,Aarav,Patel,Credit Life,In Force,2020-10-08,2026-11-30,6184.07,INR,Monthly,BR0132,013,TX-C003-0000122,2026-10-02,LegacyLife,CLM-C003-000122,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-223220,Lucas,Taylor,Whole Life,In Force,2013-05-03,2026-11-30,7708.63,INR,Monthly,BR0020,039,TX-C003-0000123,2026-10-22,BrokerPortal,CLM-C003-000123,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-348029,Isla,Chen,Whole Life,Active,2025-08-22,2026-11-30,8484.16,INR,Quarterly,BR0120,037,TX-C003-0000124,2026-10-02,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-794287,Arjun,Wilson,Whole Life,Surrendered,2010-12-03,2026-11-30,5458.76,INR,Annual,BR0032,016,TX-C003-0000125,2026-10-16,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-546642,Oliver,Taylor,Term Life,Pending,2011-11-04,2026-11-30,3008.90,INR,Semi-Annual,BR0081,044,TX-C003-0000126,2026-11-05,LegacyLife,,66347.18,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-830944,Zara,Taylor,Universal Life,Active,2011-07-17,2026-11-30,6265.95,INR,Annual,BR0098,025,TX-C003-0000127,2026-10-24,ClientExtract,CLM-C003-000127,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-280340,Zara,Adams,Credit Life,Lapsed,2012-05-23,2026-11-30,8178.63,INR,Quarterly,BR0137,023,TX-C003-0000128,2026-11-22,PolicyAdmin,CLM-C003-000128,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-542809,Lucas,Khan,Universal Life,Active,2012-07-10,2026-11-30,1688.74,INR,Semi-Annual,BR0080,021,TX-C003-0000129,2026-11-26,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-871664,Ethan,Jones,Credit Life,Active,2024-12-25,2026-11-30,7893.01,INR,Quarterly,BR0003,003,TX-C003-0000130,2026-10-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-170805,Oliver,Martin,Credit Life,Active,2021-11-29,2026-11-30,3643.22,INR,Monthly,BR0039,002,TX-C003-0000131,2026-11-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-403131,Lucas,Patel,Whole Life,Pending,2020-05-23,2026-11-30,2351.38,INR,Annual,BR0072,005,TX-C003-0000132,2026-10-07,ClientExtract,,17174.00,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-495432,Amara,Mokoena,Credit Life,Lapsed,2022-08-15,2026-11-30,5107.21,INR,Annual,BR0055,043,TX-C003-0000133,2026-10-26,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-184519,Daniel,Khan,Term Life,Active,2013-10-25,2026-11-30,,INR,Monthly,BR0025,033,TX-C003-0000134,2026-10-30,PolicyAdmin,CLM-C003-000134,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-283081,Mia,Martin,Universal Life,Active,2017-06-05,2026-11-30,5011.96,INR,Annual,BR0101,044,TX-C003-0000135,2026-10-31,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-828882,Lucas,Patel,Group Life,Active,2019-10-22,2026-11-30,902.92,INR,Annual,BR0148,011,TX-C003-0000136,2026-11-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-625502,Amara,Wilson,Universal Life,Paid Up,2010-11-28,2026-11-30,3376.66,INR,Semi-Annual,BR0045,030,TX-C003-0000137,2026-11-22,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-360490,Aarav,Brown,Group Life,Active,2013-10-23,2026-11-30,7483.27,INR,Annual,BR0001,035,TX-C003-0000138,2026-10-11,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-443875,Ethan,Martin,Whole Life,Active,2010-06-08,2026-11-30,1669.30,INR,Monthly,BR0081,041,TX-C003-0000139,2026-11-14,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-192005,Mia,Khan,Group Life,Active,2016-01-13,2026-11-30,6372.25,INR,Monthly,BR0021,020,TX-C003-0000140,2026-11-20,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-937639,Aisha,Clark,Credit Life,Active,31/13/2024,2026-11-30,,INR,Annual,BR0098,023,TX-C003-0000141,2026-11-23,ClientExtract,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-105886,Priya,Brown,Term Life,Active,2017-11-17,2026-11-30,1691.63,INR,Monthly,BR0145,031,TX-C003-0000142,2026-11-23,BrokerPortal,CLM-C003-000142,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-931328,Zara,Mokoena,Endowment,Pending,2010-11-22,2026-11-30,1516.52,INR,Annual,BR0119,034,TX-C003-0000143,2026-11-27,BrokerPortal,CLM-C003-000143,42828.71,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-766530,Amara,Taylor,Group Life,Lapsed,2021-03-10,2026-11-30,3459.96,INR,Monthly,BR0113,011,TX-C003-0000144,2026-10-22,PolicyAdmin,,226755.04,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-306441,Noah,Martin,Endowment,Active,2017-06-06,2026-11-30,5763.35,INR,Monthly,BR0068,023,TX-C003-0000145,2026-10-28,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-310171,Aisha,Dlamini,Endowment,Active,2012-08-19,2026-11-30,4101.13,INR,Monthly,BR0065,015,TX-C003-0000146,2026-10-03,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-592005,Grace,Singh,Universal Life,Pending,2023-06-27,2026-11-30,"INR 7,573.65",INR,Quarterly,BR0096,043,TX-C003-0000147,2026-10-15,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-999562,Mia,Dlamini,Endowment,Lapsed,2019-03-23,2026-11-30,1628.79,INR,Annual,BR0141,002,TX-C003-0000148,2026-10-07,PolicyAdmin,,44068.09,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-945701,Mia,Smith,Universal Life,Active,2010-02-19,2026-11-30,5981.40,INR,Quarterly,BR0088,002,TX-C003-0000149,2026-11-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-835714,Daniel,Brown,Term Life,Active,2019-04-05,2026-11-30,7948.81,INR,Semi-Annual,BR0132,012,TX-C003-0000150,2026-11-30,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-319446,Thandi,Brown,Whole Life,Active,2021-09-20,2026-11-30,6887.59,INR,Semi-Annual,BR0111,039,TX-C003-0000151,2026-11-11,ClientExtract,,238952.77,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-232306,Aarav,Mokoena,Group Life,In Force,2023-12-15,2026-11-30,4426.77,INR,Annual,BR0135,024,TX-C003-0000152,2026-10-12,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-457505,Amara,Clark,Group Life,Active,2025-01-12,2026-11-30,943.12,INR,Monthly,BR0104,031,TX-C003-0000153,2026-10-24,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-223905,Oliver,Martin,Endowment,Active,2017-04-02,2026-11-30,1428.35,INR,Monthly,BR0126,036,TX-C003-0000154,2026-11-03,ClientExtract,,170187.03,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-892680,Daniel,Pillay,Group Life,Active,2019-02-28,2026-11-30,5205.08,INR,Monthly,BR0067, 009,TX-C003-0000155,2026-11-24,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-356553,Amara,Pillay,Universal Life,Active,2023-11-21,2026-11-30,2894.18,INR,Semi-Annual,BR0026,022,TX-C003-0000156,2026-10-18,LegacyLife,,206375.47,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-823835,Isla,Pillay,Group Life,Surrendered,2018-02-23,2026-11-30,2455.23,INR,Semi-Annual,BR0034,024,TX-C003-0000157,2026-10-19,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-382610,Priya,Naidoo,Whole Life,Paid Up,2021-12-27,2026-11-30,1334.23,INR,Annual,BR0087,033,TX-C003-0000158,2026-11-08,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-150886,Grace,Smith,Universal Life,Active,2021-06-30,2026-11-30,5453.73,INR,Semi-Annual,BR0036,012,TX-C003-0000159,2026-10-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-731304,Daniel,Martin,Credit Life,Active,18/12/2024,2026-11-30,6023.12,INR,Semi-Annual,BR0054,012,TX-C003-0000160,2026-11-20,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-317069,Amara,Patel,Credit Life,Paid Up,2024-04-15,2026-11-30,7556.85,INR,Monthly,BR0034,019,TX-C003-0000161,2026-11-11,LegacyLife,CLM-C003-000161,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-107035,Oliver,Singh,Endowment,Paid Up,2019-04-22,2026-11-30,3654.12,INR,Quarterly,BR0024,040,TX-C003-0000162,2026-11-28,BrokerPortal,CLM-C003-000162,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-398251,Thandi,Jones,Term Life,In Force,2025-10-19,2026-11-30,4327.81,INR,Annual,BR0034,006,TX-C003-0000163,2026-10-14,PolicyAdmin,,118487.32,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-309207,Zara,Dlamini,Endowment,Active,2018-04-02,2026-11-30,3384.17,INR,Semi-Annual,BR0044,038,TX-C003-0000164,2026-10-08,ClientExtract,CLM-C003-000164,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-365867,Noah,Pillay,Group Life,Active,2023-10-21,2026-11-30,4381.10,INR,Semi-Annual,BR0096,013,TX-C003-0000165,2026-11-06,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-841427,Isla,Mokoena,Term Life,Lapsed,2025-04-12,2026-11-30,6998.25,INR,Monthly,BR0126,010,TX-C003-0000166,2026-10-14,ClientExtract,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-887247,Liam,Clark,Term Life,Actve,2018-08-28,2026-11-30,2817.37,INR,Annual,BR0063,034,TX-C003-0000167,2026-10-07,BrokerPortal,CLM-C003-000167,233329.64,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-986649,Daniel,Pillay,Endowment,Pending,2018-07-14,2026-11-30,1344.57,INR,Semi-Annual,BR0149,007,TX-C003-0000168,2026-11-06,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-278310,Oliver,Taylor,Universal Life,Paid Up,2022-02-05,2026-11-30,1675.85,INR,Annual,BR0008,001,TX-C003-0000169,2026-10-08,PolicyAdmin,CLM-C003-000169,40804.13,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-954259,Ethan,Singh,Group Life,Active,2025-11-06,2026-11-30,6496.64,INR,Monthly,BR0133,037,TX-C003-0000170,2026-11-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-399976,Aisha,Singh,Group Life,Surrendered,2012-01-13,2026-11-30,6232.40,INR,Semi-Annual,BR0129,009,TX-C003-0000171,2026-10-13,PolicyAdmin,CLM-C003-000171,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-797766,Aarav,Smith,Term Life,Active,2018-12-21,2026-11-30,5658.54,INR,Semi-Annual,BR0014,015,TX-C003-0000172,2026-11-11,ClientExtract,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-705135,Aisha,Mokoena,Group Life,Paid Up,2021-11-05,2026-11-30,7480.66,INR,Monthly,BR0079,008,TX-C003-0000173,2026-10-15,LegacyLife,CLM-C003-000173,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-968226,Ethan,Naidoo,Universal Life,Paid Up,2011-10-26,2026-11-30,7477.29,INR,Annual,BR0096,011,TX-C003-0000174,2026-10-09,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-946652,Thandi,Mokoena,Credit Life,Active,2014-04-30,2026-11-30,6333.52,INR,Monthly,BR0143,005,TX-C003-0000175,2026-11-29,PolicyAdmin,CLM-C003-000175,30753.09,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-170410,Priya,Naidoo,Universal Life,Active,2023-02-14,2026-11-30,7665.50,INR,Quarterly,BR0041,037,TX-C003-0000176,2026-10-01,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-103340,Ethan,Adams,Universal Life,Active,2017-11-30,2026-11-30,3766.63,INR,Quarterly,BR0077,023,TX-C003-0000177,2026-11-05,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-168998,Liam,Clark,Term Life,Active,2018-12-10,2026-11-30,4817.95,INR,Annual,BR0108,037,TX-C003-0000178,2026-10-16,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-424031,Arjun,Khan,Universal Life,Active,2023-05-16,2026-11-30,3489.01,INR,Semi-Annual,BR0012,003,TX-C003-0000179,2026-11-07,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-631662,Lucas,Martin,Group Life,Active,2025-04-06,2026-11-30,3098.92,INR,Monthly,BR0150,030,TX-C003-0000180,2026-10-20,PolicyAdmin,,53754.99,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-596844,Aarav,Smith,Group Life,Active,2023-02-10,2026-11-30,1331.44,INR,Semi-Annual,BR0046,017,TX-C003-0000181,2026-10-05,BrokerPortal,CLM-C003-000181,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-684369,Aarav,Naidoo,Credit Life,Pending,2012-12-08,2026-11-30,3530.26,INR,Quarterly,BR0129,032,TX-C003-0000182,2026-10-31,PolicyAdmin,,205414.95,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-306448,Noah,Singh,Term Life,Active,2015-08-13,2026-11-30,2044.67,INR,Annual,BR0069,018,TX-C003-0000183,2026-11-22,PolicyAdmin,CLM-C003-000183,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-237766,Ethan,Khan,Term Life,Active,2012-04-07,2026-11-30,8134.10,INR,Semi-Annual,BR0112,022,TX-C003-0000184,2026-11-19,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-351095,Grace,Pillay,Endowment,Pending,2019-06-09,2026-11-30,3960.55,INR,Semi-Annual,BR0095,015,TX-C003-0000185,2026-11-30,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-980510,Zara,Clark,Whole Life,Lapsed,2013-12-04,2026-11-30,6873.42,INR,Annual,BR0075,010,TX-C003-0000186,2026-11-24,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-774083,Grace,Dlamini,Credit Life,Actve,2015-01-15,2026-11-30,3587.95,INR,Monthly,BR0115,045,TX-C003-0000187,2026-10-21,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-178807,Arjun,Singh,Whole Life,Active,2010-04-27,2026-11-30,3858.69,INR,Monthly,BR0064,002,TX-C003-0000188,2026-10-24,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-263802,Aarav,Chen,Endowment,Active,2017-11-30,2026-11-30,4263.68,INR,Semi-Annual,BR0137,045,TX-C003-0000189,2026-11-06,LegacyLife,,142647.41,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-303218,Oliver,Dlamini,Term Life,Active,2017-04-11,2026-11-30,4779.92,INR,Annual,BR0044,011,TX-C003-0000190,2026-11-26,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-446676,Aisha,Singh,Whole Life,Paid Up,2013-02-28,2026-11-30,1446.33,INR,Semi-Annual,BR0095,041,TX-C003-0000191,2026-11-28,LegacyLife,CLM-C003-000191,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-515093,Zara,,Whole Life,Active,2020-10-06,2026-11-30,2871.82,INR,Quarterly,BR0144,011,TX-C003-0000192,2026-10-14,ClientExtract,CLM-C003-000192,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-999797,Lucas,Chen,Group Life,Paid Up,2025-05-23,2026-11-30,5332.98,INR,Quarterly,BR0136,005,TX-C003-0000193,2026-10-11,ClientExtract,CLM-C003-000193,230423.36,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-478008,Isla,Dlamini,Universal Life,Active,2024-04-30,2026-11-30,1780.52,INR,Annual,BR0030,028,TX-C003-0000194,2026-11-27,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-540815,Zara,Naidoo,Credit Life,Active,2010-03-15,2026-11-30,3033.65,INR,Monthly,BR0051,025,TX-C003-0000195,2026-10-03,BrokerPortal,CLM-C003-000195,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-588532,Aarav,Pillay,Whole Life,Lapsed,2024-11-17,2026-11-30,3871.98,INR,Annual,BR0089,026,TX-C003-0000196,2026-11-20,BrokerPortal,CLM-C003-000196,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-962344,Amara,Naidoo,Group Life,Active,2010-06-15,2026-11-30,,INR,Quarterly,BR0046,008,TX-C003-0000197,2026-11-13,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-313689,Aisha,Patel,Term Life,Active,2017-08-03,2026-11-30,6534.41,INR,Quarterly,BR0139,007,TX-C003-0000198,2026-10-03,ClientExtract,CLM-C003-000198,146727.53,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-680507,Daniel,Wilson,Term Life,In Force,2021-07-22,2026-11-30,8473.35,INR,Semi-Annual,BR0084,039,TX-C003-0000199,2026-11-22,ClientExtract,,28065.25,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-351380,Grace,Jones,Credit Life,Active,2017-08-05,2026-11-30,1769.60,INR,Quarterly,BR0056,022,TX-C003-0000200,2026-10-14,PolicyAdmin,CLM-C003-000200,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-103420,Arjun,Naidoo,Whole Life,Active,2023-08-04,2026-11-30,2554.44,INR,Annual,BR0027,022,TX-C003-0000201,2026-10-22,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-668715,Priya,Mokoena,Whole Life,Paid Up,2018-06-04,2026-11-30,3142.21,INR,Monthly,BR0099,022,TX-C003-0000202,2026-11-15,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-770218,Arjun,Naidoo,Endowment,Active,2016-12-11,2026-11-30,3937.16,INR,Annual,BR0118,038,TX-C003-0000203,2026-10-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-718722,Arjun,Dlamini,Endowment,Active,2010-04-15,2026-11-30,3568.76,INR,Semi-Annual,BR0143,025,TX-C003-0000204,2026-10-12,BrokerPortal,CLM-C003-000204,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-293225,Arjun,Wilson,Group Life,Active,2014-12-05,2026-11-30,5326.29,INR,Monthly,BR0017,008,TX-C003-0000205,2026-11-05,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-717893,Grace,Khan,Group Life,Active,2024-11-10,2026-11-30,2615.32,INR,Quarterly,BR0067,042,TX-C003-0000206,2026-11-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-456977,Daniel,Dlamini,Group Life,Active,2024-01-10,2026-11-30,6609.92,INR,Monthly,BR0143,010,TX-C003-0000207,2026-10-15,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-431552,Grace,Chen,Credit Life,Lapsed,2023-09-30,2026-11-30,6070.90,INR,Monthly,BR0147,044,TX-C003-0000208,2026-11-30,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-865941,Thandi,Martin,Credit Life,Lapsed,2018-04-29,2026-11-30,4537.75,INR,Annual,BR0061,041,TX-C003-0000209,2026-11-25,PolicyAdmin,CLM-C003-000209,93938.37,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-860893,Oliver,Pillay,Credit Life,Active,2022-06-02,2026-11-30,5504.88,INR,Monthly,BR0004,001,TX-C003-0000210,2026-11-01,PolicyAdmin,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-547997,Ethan,Taylor,Whole Life,Active,2023-05-05,2026-11-30,3286.10,INR,Semi-Annual,BR0087,038,TX-C003-0000211,2026-11-27,LegacyLife,,218817.23,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-482760,Isla,Chen,Endowment,Active,2024-11-09,2026-11-30,6973.58,INR,Annual,BR0083,007,TX-C003-0000212,2026-10-22,BrokerPortal,CLM-C003-000212,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-853171,Daniel,Smith,Universal Life,Active,2020-06-04,2026-11-30,8314.55,INR,Monthly,BR0135,035,TX-C003-0000213,2026-10-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-581054,Thandi,Naidoo,Term Life,Active,2025-12-17,2026-11-30,392.74,INR,Monthly,BR0031, 003,TX-C003-0000214,2026-10-28,LegacyLife,CLM-C003-000214,137125.92,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-590727,Oliver,Dlamini,Term Life,Lapsed,2013-03-10,2026-11-30,7990.97,INR,Quarterly,BR0001,024,TX-C003-0000215,2026-10-19,LegacyLife,CLM-C003-000215,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-368251,Liam,Brown,Term Life,Active,2020-03-16,2026-11-30,2934.73,INR,Semi-Annual,BR0040,011,TX-C003-0000216,2026-11-09,ClientExtract,,16970.75,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-879110,Mia,Naidoo,Term Life,Active,2010-06-29,2026-11-30,2221.90,INR,Monthly,BR0135,038,TX-C003-0000217,2026-10-19,ClientExtract,,60883.17,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-341862,Lucas,Adams,Credit Life,Active,2017-06-30,2026-11-30,7541.02,INR,Semi-Annual,BR0134,008,TX-C003-0000218,2026-11-16,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-483588,Oliver,Khan,Universal Life,Active,2020-06-27,2026-11-30,7542.50,INR,Quarterly,BR0150,042,TX-C003-0000219,2026-11-12,BrokerPortal,CLM-C003-000219,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-174399,Oliver,Khan,Term Life,Pending,2024-04-09,2026-11-30,4820.25,INR,Semi-Annual,BR0025,006,TX-C003-0000220,2026-11-10,BrokerPortal,CLM-C003-000220,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-616430,Arjun,Dlamini,Term Life,Active,2021-08-02,2026-11-30,1784.77,INR,Semi-Annual,BR0101,023,TX-C003-0000221,2026-10-17,PolicyAdmin,CLM-C003-000221,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-884804,Amara,Dlamini,Term Life,Active,2019-08-16,2026-11-30,3095.04,INR,Semi-Annual,BR0060,007,TX-C003-0000222,2026-11-01,PolicyAdmin,CLM-C003-000222,205904.03,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-506240,Noah,Pillay,Universal Life,Active,2017-06-10,2026-11-30,2484.77,INR,Monthly,BR0146,040,TX-C003-0000223,2026-10-12,PolicyAdmin,CLM-C003-000223,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-101413,Priya,Taylor,Universal Life,In Force,2021-11-30,2026-11-30,3972.36,INR,Semi-Annual,BR0018,023,TX-C003-0000224,2026-10-27,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-487665,Thandi,Clark,Term Life,Active,2022-02-25,2026-11-30,8029.06,INR,Annual,BR0035,039,TX-C003-0000225,2026-11-19,ClientExtract,CLM-C003-000225,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-877878,Thandi,Smith,Group Life,Active,2021-09-03,2026-11-30,3300.64,INR,Monthly,BR0149,027,TX-C003-0000226,2026-11-27,PolicyAdmin,CLM-C003-000226,77865.89,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-839590,Mia,Chen,Universal Life,In Force,2010-04-04,2026-11-30,4255.68,INR,Quarterly,BR0146,007,TX-C003-0000227,2026-10-03,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-396787,Oliver,Dlamini,Credit Life,Active,2011-08-03,2026-11-30,6939.34,INR,Semi-Annual,BR0090,008,TX-C003-0000228,2026-11-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-517070,Mia,Dlamini,Endowment,In Force,2022-08-27,2026-11-30,7383.43,INR,Monthly,BR0088,007,TX-C003-0000229,2026-10-19,BrokerPortal,,157561.63,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-919196,Aarav,Wilson,Endowment,Active,2013-04-18,2026-11-30,8348.45,INR,Annual,BR0003,020,TX-C003-0000230,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-921602,Thandi,Patel,Credit Life,Lapsed,2010-11-24,2026-11-30,1845.18,INR,Annual,BR0124,018,TX-C003-0000231,2026-10-17,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-356856,Aisha,Martin,Whole Life,Surrendered,2023-10-25,2026-11-30,8465.90,INR,Quarterly,BR0095,001,TX-C003-0000232,2026-11-05,ClientExtract,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-381773,Aarav,Pillay,Universal Life,Lapsed,2025-07-23,2026-11-30,1572.62,INR,Annual,BR0060,038,TX-C003-0000233,2026-11-29,PolicyAdmin,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-526165,Ethan,Dlamini,Term Life,Paid Up,2015-05-23,2026-11-30,5216.44,INR,Annual,BR0109,002,TX-C003-0000234,2026-11-12,LegacyLife,CLM-C003-000234,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual, C003-220727 ,Arjun,Mokoena,Credit Life,Active,2025-03-05,2026-11-30,2818.20,INR,Monthly,BR0121,045,TX-C003-0000235,2026-10-22,LegacyLife,CLM-C003-000235,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-947084,Liam,Martin,Universal Life,Surrendered,2025-08-06,2026-11-30,1169.24,INR,Monthly,BR0107,017,TX-C003-0000236,2026-10-25,PolicyAdmin,CLM-C003-000236,103097.85,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-158855,Isla,Jones,Credit Life,Active,2023-04-15,2026-11-30,,INR,Monthly,BR0067,045,TX-C003-0000237,2026-10-24,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-202309,Noah,Pillay,Group Life,Active,2017-05-29,2026-11-30,6343.14,INR,Semi-Annual,BR0148,025,TX-C003-0000238,2026-11-04,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-332877,Liam,Dlamini,Endowment,Active,2025-07-29,2026-11-30,1510.06,INR,Annual,BR0052,003,TX-C003-0000239,2026-10-11,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-555414,Aarav,Jones,Endowment,Active,2011-02-06,2026-11-30,6683.03,INR,Monthly,BR0121,032,TX-C003-0000240,2026-11-05,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-165164,Oliver,Chen,Group Life,Actve,2013-02-17,2026-11-30,3714.76,INR,Quarterly,BR0097,004,TX-C003-0000241,2026-11-25,LegacyLife,CLM-C003-000241,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-467511,Liam,Dlamini,Universal Life,In Force,2012-11-16,2026-11-30,873.16,INR,Monthly,BR0133,004,TX-C003-0000242,2026-10-14,ClientExtract,,195396.35,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-753377,Oliver,Mokoena,Universal Life,Lapsed,2017-12-31,2026-11-30,5919.69,INR,Quarterly,BR0072,034,TX-C003-0000243,2026-10-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-890462,Noah,Mokoena,Universal Life,Active,2020-12-18,2026-11-30,4049.66,INR,Monthly,BR0101,033,TX-C003-0000244,2026-10-25,PolicyAdmin,CLM-C003-000244,26500.85,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-403008,Noah,Jones,Group Life,Active,2024-11-03,2026-11-30,7279.38,INR,Semi-Annual,BR0123,040,TX-C003-0000245,2026-11-24,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-477115,Daniel,Singh,Group Life,Pending,2019-12-30,2026-11-30,6175.40,INR,Semi-Annual,BR0063,045,TX-C003-0000246,2026-10-11,BrokerPortal,CLM-C003-000246,6086.41,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-998551,Daniel,Smith,Group Life,Active,2010-10-08,2026-11-30,3076.96,INR,Semi-Annual,BR0023,043,TX-C003-0000247,2026-11-21,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-394420,Aisha,Wilson,Group Life,Lapsed,2023-11-25,2026-11-30,5931.52,INR,Quarterly,BR0033,011,TX-C003-0000248,2026-11-07,PolicyAdmin,CLM-C003-000248,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-449612,Aarav,Patel,Credit Life,Paid Up,2014-01-27,2026-11-30,5649.49,INR,Semi-Annual,BR0023,031,TX-C003-0000249,2026-11-17,BrokerPortal,,68702.48,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-739636,Isla,Khan,Whole Life,Active,2019-11-25,2026-11-30,6695.49,INR,Monthly,BR0060,020,TX-C003-0000250,2026-10-31,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-888004,Grace,Clark,Term Life,Active,2014-02-24,2026-11-30,5468.33,INR,Annual,BR0090,010,TX-C003-0000251,2026-10-26,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-686907,Daniel,Taylor,Endowment,Pending,2013-06-07,2026-11-30,4531.93,INR,Monthly,BR0115,025,TX-C003-0000252,2026-10-10,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-475886,Priya,Khan,Whole Life,Active,2012-05-14,2026-11-30,7963.26,INR,Annual,BR0143,035,TX-C003-0000253,2026-10-26,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-705865,Oliver,Mokoena,Universal Life,Pending,2011-04-11,2026-11-30,4252.00,INR,Monthly,BR0125, 036,TX-C003-0000254,2026-10-04,BrokerPortal,CLM-C003-000254,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-480173,Thandi,Adams,Credit Life,Active,2013-06-25,2026-11-30,4942.26,INR,Semi-Annual,BR0100,034,TX-C003-0000255,2026-10-05,BrokerPortal,,114182.67,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-878962,Oliver,Pillay,Credit Life,Active,2025-06-27,2026-11-30,2368.51,INR,Semi-Annual,BR0135,005,TX-C003-0000256,2026-10-30,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-911278,Priya,Jones,Term Life,In Force,2017-01-27,2026-11-30,1156.57,INR,Monthly,BR0133,037,TX-C003-0000257,2026-10-28,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-595516,Oliver,Mokoena,Whole Life,Active,2016-08-21,2026-11-30,7401.59,INR,Annual,BR0066,008,TX-C003-0000258,2026-10-23,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-460671,Grace,Jones,Whole Life,Pending,2021-03-16,2026-11-30,4942.45,INR,Semi-Annual,BR0017,036,TX-C003-0000259,2026-10-05,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-954892,Aisha,Singh,Group Life,Active,2023-10-29,2026-11-30,6208.67,INR,Quarterly,BR0079,022,TX-C003-0000260,2026-11-15,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-558224,Amara,Pillay,Credit Life,Pending,2012-03-22,2026-11-30,721.75,INR,Quarterly,BR0136, 045,TX-C003-0000261,2026-10-22,ClientExtract,,170385.82,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-126109,Daniel,Brown,Whole Life,Pending,2022-05-24,2026-11-30,5733.92,INR,Annual,BR0125,003,TX-C003-0000262,2026-10-04,PolicyAdmin,CLM-C003-000262,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-417511,Priya,Taylor,Credit Life,Active,2018-09-10,2026-11-30,3366.72,INR,Semi-Annual,BR0109,045,TX-C003-0000263,2026-10-10,ClientExtract,CLM-C003-000263,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-361707,Zara,Patel,Endowment,Active,2024-12-11,2026-11-30,6796.44,INR,Monthly,BR0110,006,TX-C003-0000264,2026-11-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-435071,Thandi,Dlamini,Term Life,Active,2025-07-24,2026-11-30,7893.69,INR,Monthly,BR0085,022,TX-C003-0000265,2026-11-13,PolicyAdmin,CLM-C003-000265,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-299107,Aisha,Singh,Group Life,Active,2023-08-01,2026-11-30,2620.84,INR,Quarterly,BR0094,035,TX-C003-0000266,2026-10-10,BrokerPortal,,178287.47,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-248290,Thandi,Chen,Universal Life,Active,2010-02-05,2026-11-30,3544.41,INR,Annual,BR0069,027,TX-C003-0000267,2026-11-03,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-636780,Zara,Adams,Whole Life,Active,2023-06-29,2026-11-30,7668.52,INR,Annual,BR0138,035,TX-C003-0000268,2026-11-10,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-489169,Zara,Pillay,Group Life,Paid Up,2024-06-08,2026-11-30,433.76,INR,Quarterly,BR0136,045,TX-C003-0000269,2026-11-08,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-122495,Priya,Dlamini,Credit Life,Active,2012-05-18,2026-11-30,5502.40,INR,Annual,BR0039,030,TX-C003-0000270,2026-10-04,BrokerPortal,CLM-C003-000270,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-943715,Liam,Naidoo,Group Life,Active,2010-11-30,2026-11-30,4791.67,INR,Quarterly,BR0083,034,TX-C003-0000271,2026-10-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-541459,Grace,Mokoena,Credit Life,Active,2010-04-03,2026-11-30,7785.45,INR,Semi-Annual,BR0128,033,TX-C003-0000272,2026-10-27,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-474722,Ethan,Brown,Term Life,Active,2016-09-11,2026-11-30,5699.58,INR,Annual,BR0132,038,TX-C003-0000273,2026-10-12,PolicyAdmin,CLM-C003-000273,72998.97,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-397291,Ethan,Martin,Whole Life,Active,2018-05-22,2026-11-30,6045.50,INR,Monthly,BR0086,031,TX-C003-0000274,2026-11-19,ClientExtract,CLM-C003-000274,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-201911,Amara,Smith,Whole Life,Active,2022-08-28,2026-11-30,3832.45,INR,Monthly,BR0081,001,TX-C003-0000275,2026-10-20,LegacyLife,CLM-C003-000275,187123.63,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-892900,Lucas,Chen,Term Life,Lapsed,2025-06-13,2026-11-30,6752.11,INR,Quarterly,BR0050,038,TX-C003-0000276,2026-11-17,LegacyLife,,90011.52,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-280956,Daniel,Chen,Term Life,Active,2020-07-25,2026-11-30,7008.16,INR,Annual,BR0147,031,TX-C003-0000277,2026-10-12,LegacyLife,,43505.03,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-713745,Zara,Khan,Term Life,Active,2024-11-24,2026-11-30,2179.83,INR,Quarterly,BR0034,005,TX-C003-0000278,2026-10-18,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-443578,Isla,Pillay,Whole Life,Active,2020-09-21,2026-11-30,6542.97,INR,Semi-Annual,BR0134,030,TX-C003-0000279,2026-11-19,ClientExtract,CLM-C003-000279,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-464945,Amara,Patel,Universal Life,Paid Up,2019-07-06,2026-11-30,"INR 3,984.89",INR,Annual,BR0009,009,TX-C003-0000280,2026-10-13,ClientExtract,CLM-C003-000280,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-727726,Liam,Singh,Term Life,Surrendered,2012-02-29,2026-11-30,2430.77,INR,Annual,BR0050, 006,TX-C003-0000281,2026-11-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-882782,Mia,Dlamini,Endowment,Lapsed,2021-02-02,2026-11-30,4446.76,INR,Annual,BR0020,015,,2026-10-24,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-340319,Mia,Mokoena,Term Life,Active,2020-06-12,2026-11-30,1145.58,INR,Monthly,BR0105,015,TX-C003-0000283,2026-11-06,ClientExtract,,137343.02,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-326509,Liam,Jones,Endowment,Active,2020-01-08,2026-11-30,4027.12,INR,Monthly,BR0132,034,TX-C003-0000284,2026-10-18,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-560055,Aisha,Naidoo,Endowment,Paid Up,2012-11-08,2026-11-30,1160.34,INR,Annual,BR0091,028,TX-C003-0000285,2026-10-08,ClientExtract,,58761.96,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-331191,Lucas,Jones,Group Life,In Force,2019-05-01,2026-11-30,5125.38,INR,Monthly,BR0045,012,TX-C003-0000286,2026-11-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-470645,Lucas,Jones,Group Life,Active,2011-06-04,2026-11-30,4001.46,INR,Annual,BR0135,016,TX-C003-0000287,2026-11-22,BrokerPortal,CLM-C003-000287,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-185398,Priya,Pillay,Credit Life,Active,2020-01-22,2026-11-30,3594.40,INR,Semi-Annual,BR0105,004,TX-C003-0000288,2026-11-22,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-651341,Mia,Adams,Term Life,In Force,2014-03-15,2026-11-30,347.97,INR,Monthly,BR0075,009,TX-C003-0000289,2026-10-08,ClientExtract,CLM-C003-000289,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-634226,Aarav,Pillay,Universal Life,Active,2015-02-06,2026-11-30,6587.60,INR,Quarterly,BR0016,023,TX-C003-0000290,2026-10-11,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-264590,Grace,Patel,Credit Life,Active,31/13/2024,2026-11-30,2890.86,INR,Quarterly,BR0140,006,TX-C003-0000291,2026-10-28,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-470819,Mia,Martin,Universal Life,Lapsed,2016-06-28,2026-11-30,1795.08,INR,Annual,BR0077,044,TX-C003-0000292,2026-11-27,ClientExtract,CLM-C003-000292,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-656211,Grace,Smith,Group Life,Lapsed,2015-11-28,2026-11-30,502.36,INR,Quarterly,BR0045,032,TX-C003-0000293,2026-11-18,BrokerPortal,,137959.35,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-103782,Aarav,Wilson,Term Life,Active,2013-08-22,2026-11-30,"6,520.80",INR,Semi-Annual,BR0144,003,TX-C003-0000294,2026-11-16,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-854603,Noah,Patel,Universal Life,In Force,2016-03-29,2026-11-30,3124.29,INR,Semi-Annual,BR0114,038,TX-C003-0000295,2026-10-27,LegacyLife,CLM-C003-000295,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-940832,Arjun,Patel,Credit Life,In Force,2020-03-21,2026-11-30,7305.99,INR,Annual,BR0071,006,TX-C003-0000296,2026-10-27,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-582288,Ethan,Dlamini,Group Life,Pending,31/13/2024,2026-11-30,2123.28,INR,Annual,BR0109,002,TX-C003-0000297,2026-11-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-288509,Thandi,Smith,Whole Life,Active,2014-10-19,2026-11-30,4943.92,INR,Quarterly,BR0136,044,TX-C003-0000298,2026-11-02,PolicyAdmin,,36664.47,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-156006,Grace,Martin,Term Life,In Force,2014-07-19,2026-11-30,5977.72,INR,Annual,BR0059,033,TX-C003-0000299,2026-10-11,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-890208,Zara,Dlamini,Endowment,In Force,2019-04-21,2026-11-30,2709.63,INR,Quarterly,BR0056,024,TX-C003-0000300,2026-10-25,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-144783,Daniel,Patel,Credit Life,Active,2011-01-28,2026-11-30,5694.47,INR,Semi-Annual,BR0143,007,TX-C003-0000301,2026-10-19,ClientExtract,,246438.26,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-985785,Oliver,Chen,Endowment,Lapsed,2013-07-29,2026-11-30,8092.74,INR,Semi-Annual,BR0150,002,TX-C003-0000302,2026-11-20,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-114785,Zara,Khan,Whole Life,In Force,2018-01-10,2026-11-30,4614.61,INR,Monthly,BR0031,038,TX-C003-0000303,2026-10-25,ClientExtract,,249225.80,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-362617,Grace,Khan,Credit Life,Paid Up,2016-11-18,2026-11-30,7212.31,INR,Annual,BR0033,034,TX-C003-0000304,2026-11-13,PolicyAdmin,,133971.86,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-945596,Liam,Martin,Credit Life,Pending,2021-05-14,2026-11-30,5262.80,INR,Quarterly,BR0111,008,TX-C003-0000305,2026-10-12,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-111706,Arjun,Smith,Credit Life,Surrendered,2022-07-08,2026-11-30,2702.67,INR,Semi-Annual,BR0017,010,TX-C003-0000306,2026-11-03,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-195604,Noah,Brown,Group Life,Active,2014-07-30,2026-11-30,1092.90,INR,Semi-Annual,BR0014,032,TX-C003-0000307,2026-10-17,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-297583,Aarav,Jones,Endowment,Active,2017-01-19,2026-11-30,4050.26,INR,Monthly,BR0112,016,TX-C003-0000308,2026-11-25,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-508637,Aarav,Naidoo,Universal Life,Lapsed,2024-01-21,2026-11-30,7184.52,INR,Annual,BR0142,009,TX-C003-0000309,2026-10-05,ClientExtract,CLM-C003-000309,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-214602,Daniel,Jones,Universal Life,Active,2021-12-04,2026-11-30,"3,068.44",INR,Quarterly,BR0116,036,TX-C003-0000310,2026-11-24,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-769504,Aisha,Patel,Endowment,Actve,2014-08-19,2026-11-30,4740.15,INR,Quarterly,BR0091,040,TX-C003-0000311,2026-10-20,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-431404,Priya,Smith,Whole Life,Active,2016-04-29,2026-11-30,5926.43,INR,Annual,BR0036,020,TX-C003-0000312,2026-11-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-101629,Ethan,Smith,Whole Life,Paid Up,2020-05-06,2026-11-30,6512.02,INR,Quarterly,BR0062,033,TX-C003-0000313,2026-10-17,BrokerPortal,,48406.84,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-975195,Mia,Pillay,Group Life,Active,2014-03-21,2026-11-30,6138.13,INR,Monthly,BR0025,036,TX-C003-0000314,2026-10-05,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-366307,Grace,Naidoo,Whole Life,Actve,2021-12-21,2026-11-30,4308.50,INR,Quarterly,BR0062,011,TX-C003-0000315,2026-11-06,ClientExtract,CLM-C003-000315,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-882839,Isla,Adams,Group Life,Active,2016-06-21,2026-11-30,2180.47,INR,Annual,BR0110,020,TX-C003-0000316,2026-10-29,BrokerPortal,CLM-C003-000316,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-112919,Zara,Khan,Credit Life,Active,2011-12-19,2026-11-30,7425.39,INR,Monthly,BR0031,008,TX-C003-0000317,2026-11-21,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-341929,Mia,Naidoo,Whole Life,Paid Up,2022-04-09,2026-11-30,7419.73,INR,Quarterly,BR0056,003,TX-C003-0000318,2026-11-09,PolicyAdmin,,49842.45,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-962667,Zara,Naidoo,Term Life,Active,2024-04-04,2026-11-30,4270.32,INR,Monthly,BR0100,004,TX-C003-0000319,2026-11-04,LegacyLife,CLM-C003-000319,182897.05,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-492469,Thandi,Taylor,Group Life,Active,2016-07-25,2026-11-30,3742.03,INR,Annual,BR0097,005,TX-C003-0000320,2026-11-28,LegacyLife,,208332.56,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-573405,Mia,Jones,Endowment,Active,2023-12-12,2026-11-30,2597.50,INR,Quarterly,BR0125,025,TX-C003-0000321,2026-10-16,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-944533,Ethan,Chen,Group Life,Paid Up,2020-09-02,2026-11-30,6212.36,INR,Monthly,BR0073,021,TX-C003-0000322,2026-11-22,PolicyAdmin,,35048.60,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-749366,Aarav,Jones,Credit Life,Active,2020-10-12,2026-11-30,7173.36,INR,Quarterly,BR0047,045,TX-C003-0000323,2026-11-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-361834,Isla,Khan,Term Life,Active,2021-07-20,2026-11-30,2575.27,INR,Quarterly,BR0064,041,TX-C003-0000324,2026-10-11,PolicyAdmin,CLM-C003-000324,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-701595,Isla,Wilson,Whole Life,Active,2017-01-01,2026-11-30,7859.01,INR,Annual,BR0131,006,TX-C003-0000325,2026-10-04,BrokerPortal,,126015.08,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-362952,Aarav,Khan,Group Life,Active,2019-04-14,2026-11-30,6823.39,INR,Monthly,BR0107, 012,TX-C003-0000326,2026-10-16,LegacyLife,CLM-C003-000326,104038.54,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-714679,Zara,Mokoena,Universal Life,Active,2016-07-06,2026-11-30,8081.89,INR,Quarterly,BR0088,018,TX-C003-0000327,2026-11-28,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-965447,Amara,Dlamini,Credit Life,Active,2014-07-04,2026-11-30,2973.95,INR,Semi-Annual,BR0130,034,TX-C003-0000328,2026-10-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-683026,Aarav,Martin,Group Life,Active,2025-08-15,2026-11-30,1209.96,INR,Quarterly,BR0050,016,TX-C003-0000329,2026-11-24,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-610442,Arjun,Pillay,Endowment,Active,2019-11-25,2026-11-30,7618.41,INR,Annual,BR0082,007,TX-C003-0000330,2026-11-04,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-143739,Noah,Taylor,Group Life,Active,2020-06-30,2026-11-30,3379.60,INR,Monthly,BR0110,003,TX-C003-0000331,2026-10-21,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-628790,Zara,Adams,Term Life,Active,2020-08-17,2026-11-30,1608.34,INR,Monthly,BR0032,006,TX-C003-0000332,2026-10-06,ClientExtract,CLM-C003-000332,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-809718,Isla,Chen,Credit Life,Active,2013-11-19,2026-11-30,4654.89,INR,Semi-Annual,BR0118,031,TX-C003-0000333,2026-10-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-856897,Grace,Khan,Endowment,Pending,2019-10-14,2026-11-30,954.87,INR,Quarterly,BR0130,027,TX-C003-0000334,2026-11-05,ClientExtract,CLM-C003-000334,10584.57,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-684701,Daniel,Pillay,Universal Life,Pending,2015-07-24,2026-11-30,2426.30,INR,Monthly,BR0024,005,TX-C003-0000335,2026-11-05,BrokerPortal,,34123.18,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-887383,Thandi,Singh,Universal Life,Lapsed,2023-03-05,2026-11-30,4918.54,INR,Monthly,BR0077,030,TX-C003-0000336,2026-11-06,ClientExtract,,18334.11,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-855715,Mia,Singh,Credit Life,Lapsed,2022-01-31,2026-11-30,6164.20,INR,Monthly,BR0102,017,TX-C003-0000337,2026-10-17,ClientExtract,CLM-C003-000337,190741.43,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-281940,Arjun,Wilson,Group Life,In Force,2021-10-06,2026-11-30,2499.82,INR,Monthly,BR0106,019,TX-C003-0000338,2026-11-16,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-621683,Lucas,Clark,Group Life,Active,2017-03-23,2026-11-30,8195.70,INR,Quarterly,BR0099,042,TX-C003-0000339,2026-11-04,PolicyAdmin,,63600.37,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-852435,Liam,Adams,Endowment,Active,2025-11-25,2026-11-30,4167.09,INR,Monthly,BR0050,014,TX-C003-0000340,2026-11-29,PolicyAdmin,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-512169,Zara,Dlamini,Whole Life,Active,2017-07-10,2026-11-30,596.25,INR,Monthly,BR0133,040,TX-C003-0000341,2026-11-15,ClientExtract,CLM-C003-000341,245091.77,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-319236,Aisha,Pillay,Group Life,Pending,2017-07-04,2026-11-30,6743.89,INR,Semi-Annual,BR0046,040,TX-C003-0000342,2026-10-29,ClientExtract,CLM-C003-000342,144163.21,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-897641,Aarav,Pillay,Endowment,In Force,2022-02-17,2026-11-30,3939.60,INR,Monthly,BR0054,025,TX-C003-0000343,2026-10-23,ClientExtract,CLM-C003-000343,135146.00,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-677242,Priya,Clark,Whole Life,Paid Up,2013-09-04,2026-11-30,3693.40,INR,Semi-Annual,BR0042,027,TX-C003-0000344,2026-10-05,ClientExtract,CLM-C003-000344,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-106896,Aarav,Martin,Term Life,Active,2020-10-18,2026-11-30,4128.71,INR,Monthly,BR0069,020,TX-C003-0000345,2026-11-06,BrokerPortal,CLM-C003-000345,143201.33,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-761114,Lucas,Patel,Credit Life,Lapsed,2015-10-20,2026-11-30,1409.88,INR,Quarterly,BR0123,040,TX-C003-0000346,2026-11-05,BrokerPortal,CLM-C003-000346,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-844303,Lucas,Martin,Term Life,In Force,2022-01-04,2026-11-30,5043.99,INR,Quarterly,BR0126,002,TX-C003-0000347,2026-10-16,BrokerPortal,,20997.25,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-456397,Zara,Wilson,Endowment,Lapsed,2012-10-19,2026-11-30,349.55,INR,Annual,BR0110,036,TX-C003-0000348,2026-11-03,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-820001,Lucas,Jones,Credit Life,Active,2014-02-26,2026-11-30,309.16,INR,Monthly,BR0025,017,TX-C003-0000349,2026-10-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-536784,Amara,Pillay,Endowment,Lapsed,31/13/2024,2026-11-30,3257.94,INR,Annual,BR0059,019,TX-C003-0000350,2026-11-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-390041,Thandi,Jones,Term Life,Pending,2010-04-28,2026-11-30,2587.97,INR,Monthly,BR0096, 017,TX-C003-0000351,2026-10-18,BrokerPortal,CLM-C003-000351,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-662224,Zara,Pillay,Group Life,Pending,2021-01-21,2026-11-30,3434.35,INR,Quarterly,BR0141,008,TX-C003-0000352,2026-10-10,BrokerPortal,,236597.84,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-660768,Ethan,Patel,Term Life,In Force,2025-05-19,2026-11-30,3395.03,INR,Quarterly,BR0064,042,,2026-10-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-395123,Daniel,Brown,Universal Life,Active,2017-06-23,2026-11-30,332.25,INR,Quarterly,BR0118,032,TX-C003-0000354,2026-10-10,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-594768,Liam,Clark,Term Life,Active,2011-07-06,2026-11-30,7506.20,INR,Annual,BR0052,020,TX-C003-0000355,2026-10-23,BrokerPortal,CLM-C003-000355,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-435916,Oliver,Taylor,Whole Life,Active,2011-08-19,2026-11-30,3950.08,INR,Semi-Annual,BR0039,006,TX-C003-0000356,2026-11-11,PolicyAdmin,CLM-C003-000356,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-697858,Grace,Chen,Universal Life,Active,2020-03-28,2026-11-30,3667.20,INR,Quarterly,BR0034,027,TX-C003-0000357,2026-11-03,BrokerPortal,,248088.77,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-509297,Ethan,Wilson,Credit Life,In Force,2020-09-29,2026-11-30,377.26,INR,Semi-Annual,BR0118,031,TX-C003-0000358,2026-10-21,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-787147,Arjun,Singh,Group Life,Active,2011-04-17,2026-11-30,6931.83,INR,Annual,BR0132,012,TX-C003-0000359,2026-11-13,LegacyLife,,190284.37,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-183823,Mia,Chen,Whole Life,In Force,2012-05-11,2026-11-30,7781.02,INR,Monthly,BR0065,017,TX-C003-0000360,2026-10-09,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-656531,Grace,Clark,Endowment,Lapsed,2017-08-24,2026-11-30,6832.66,INR,Quarterly,BR0095,003,TX-C003-0000361,2026-11-27,PolicyAdmin,CLM-C003-000361,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-261409,Aarav,Naidoo,Endowment,In Force,2025-02-23,2026-11-30,978.31,INR,Monthly,BR0002,017,TX-C003-0000362,2026-11-09,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-865710,Isla,Brown,Term Life,Active,2023-02-28,2026-11-30,587.95,INR,Quarterly,BR0104,017,TX-C003-0000363,2026-11-26,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-128959,Lucas,Patel,Universal Life,Pending,2016-05-06,2026-11-30,3169.99,INR,Semi-Annual,BR0014, 025,TX-C003-0000364,2026-10-24,ClientExtract,CLM-C003-000364,165375.29,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-782491,Lucas,Smith,Term Life,Active,2012-04-15,2026-11-30,6385.81,INR,Quarterly,BR0010,021,TX-C003-0000365,2026-11-24,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-380077,Oliver,Singh,Term Life,Lapsed,2022-08-03,2026-11-30,3134.85,INR,Monthly,BR0013,016,TX-C003-0000366,2026-10-25,PolicyAdmin,,108339.81,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-841795,Noah,Wilson,Endowment,Active,2019-01-20,2026-11-30,748.73,INR,Quarterly,BR0081,036,TX-C003-0000367,2026-11-03,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-733607,Arjun,Smith,Credit Life,Active,2013-10-12,2026-11-30,,INR,Annual,BR0033,031,TX-C003-0000368,2026-11-08,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-686315,Noah,Taylor,Endowment,Active,2021-06-08,2026-11-30,4306.59,INR,Monthly,BR0094,012,TX-C003-0000369,2026-11-01,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-471886,Amara,Martin,Universal Life,Active,2025-01-13,2026-11-30,1363.73,INR,Monthly,BR0052,010,TX-C003-0000370,2026-11-25,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-810578,Priya,Singh,Universal Life,Pending,2018-06-14,2026-11-30,1135.05,INR,Semi-Annual,BR0060,041,TX-C003-0000371,2026-10-31,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-592495,Priya,Taylor,Whole Life,Active,2013-12-28,2026-11-30,2180.03,INR,Semi-Annual,BR0046,045,TX-C003-0000372,2026-11-26,PolicyAdmin,CLM-C003-000372,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-493026,Zara,Wilson,Group Life,Lapsed,2017-03-15,2026-11-30,6924.98,INR,Annual,BR0076,021,TX-C003-0000373,2026-10-02,BrokerPortal,CLM-C003-000373,64809.01,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-877914,Aisha,Patel,Endowment,Active,2022-12-21,2026-11-30,4594.32,INR,Annual,BR0033,043,TX-C003-0000374,2026-10-01,LegacyLife,,192784.46,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-336951,Isla,Martin,Group Life,Active,2011-04-02,2026-11-30,4737.40,INR,Annual,BR0064,037,TX-C003-0000375,2026-11-27,BrokerPortal,CLM-C003-000375,116533.45,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-929992,Mia,Wilson,Universal Life,Active,2011-09-13,2026-11-30,3744.36,INR,Semi-Annual,BR0027,031,TX-C003-0000376,2026-10-15,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-330730,Noah,Smith,Whole Life,In Force,2021-09-21,2026-11-30,2537.80,INR,Annual,BR0126,020,TX-C003-0000377,2026-10-31,BrokerPortal,,58230.09,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-502551,Liam,Chen,Universal Life,Active,2015-11-18,2026-11-30,4499.50,INR,Semi-Annual,BR0036,031,TX-C003-0000378,2026-10-23,ClientExtract,,63082.32,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-142866,Ethan,Martin,Group Life,Paid Up,2023-02-27,2026-11-30,2750.51,INR,Monthly,BR0116,040,TX-C003-0000379,2026-11-23,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-119532,Arjun,Taylor,Term Life,Active,2011-07-05,2026-11-30,8339.50,INR,Annual,BR0137,018,TX-C003-0000380,2026-10-04,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-379133,Ethan,Adams,Term Life,Active,2023-06-07,2026-11-30,5928.74,INR,Quarterly,BR0103,021,TX-C003-0000381,2026-10-03,LegacyLife,CLM-C003-000381,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-797948,Oliver,Clark,Whole Life,Active,2025-02-06,2026-11-30,5977.44,INR,Monthly,BR0125,025,TX-C003-0000382,2026-10-28,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-808102,Zara,Clark,Group Life,Active,2016-10-05,2026-11-30,3937.04,INR,Monthly,BR0013,042,TX-C003-0000383,2026-11-17,ClientExtract,CLM-C003-000383,73979.83,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-224975,Isla,Khan,Endowment,Active,2017-06-28,2026-11-30,6063.09,INR,Quarterly,BR0143,021,TX-C003-0000384,2026-10-24,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-697677,Zara,Martin,Endowment,Lapsed,2012-06-11,2026-11-30,8120.49,INR,Annual,BR0032,045,TX-C003-0000385,2026-10-08,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-175189,Mia,Jones,Credit Life,Active,2010-04-18,2026-11-30,3588.39,INR,Monthly,BR0128,016,TX-C003-0000386,2026-10-22,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-390652,Grace,Chen,Whole Life,Active,2010-03-31,2026-11-30,5598.21,INR,Monthly,BR0013,022,TX-C003-0000387,2026-11-24,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-661968,Mia,Dlamini,Universal Life,Active,2015-08-13,2026-11-30,383.99,INR,Semi-Annual,BR0078,016,TX-C003-0000388,2026-11-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-754690,Isla,Jones,Whole Life,Lapsed,2025-01-04,2026-11-30,1175.40,INR,Annual,BR0065,010,TX-C003-0000389,2026-10-18,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-646286,Liam,Smith,Group Life,Active,2017-03-28,2026-11-30,3219.71,INR,Semi-Annual,BR0019,007,TX-C003-0000390,2026-11-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-617205,Amara,Brown,Credit Life,Lapsed,2016-07-20,2026-11-30,6205.91,INR,Annual,BR0119,021,TX-C003-0000391,2026-11-14,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-702274,Oliver,Patel,Whole Life,Pending,2024-02-15,2026-11-30,5830.71,INR,Monthly,BR0022,021,TX-C003-0000392,2026-10-01,PolicyAdmin,,150748.63,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-490819,Mia,Patel,Term Life,Active,2021-03-02,2026-11-30,6641.49,INR,Monthly,BR0003,033,TX-C003-0000393,2026-11-23,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-447675,Isla,Mokoena,Endowment,Lapsed,2025-12-13,2026-11-30,328.32,INR,Semi-Annual,BR0089,036,TX-C003-0000394,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-296391,Isla,Pillay,Term Life,Active,2021-07-02,2026-11-30,7271.25,INR,Monthly,BR0049,041,TX-C003-0000395,2026-10-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-795333,Liam,Martin,Credit Life,Active,2012-01-24,2026-11-30,7433.40,INR,Quarterly,BR0009,026,TX-C003-0000396,2026-10-14,PolicyAdmin,CLM-C003-000396,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-282871,Zara,Patel,Endowment,Active,2016-08-17,2026-11-30,7051.51,INR,Annual,BR0051,004,TX-C003-0000397,2026-10-15,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-659043,Arjun,Smith,Universal Life,Active,2018-10-09,2026-11-30,8041.39,INR,Semi-Annual,BR0146,045,TX-C003-0000398,2026-11-10,PolicyAdmin,CLM-C003-000398,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-659179,Arjun,Pillay,Endowment,Surrendered,2025-09-19,2026-11-30,2707.72,INR,Monthly,BR0001,004,TX-C003-0000399,2026-11-26,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-228677,Mia,Chen,Group Life,Active,2010-02-14,2026-11-30,7524.13,INR,Monthly,BR0045,015,,2026-11-11,PolicyAdmin,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-294435,Isla,Brown,Universal Life,Active,2020-08-13,2026-11-30,6207.77,INR,Quarterly,BR0111,027,TX-C003-0000401,2026-11-09,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-383484,Zara,Singh,Group Life,Active,2019-04-09,2026-11-30,6634.92,INR,Monthly,BR0002,005,TX-C003-0000402,2026-10-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-152377,Arjun,Naidoo,Universal Life,In Force,2017-06-19,2026-11-30,8065.34,INR,Monthly,BR0087,017,TX-C003-0000403,2026-10-23,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-617885,Ethan,Patel,Credit Life,Active,2017-12-16,2026-11-30,7463.03,INR,Quarterly,BR0076,034,TX-C003-0000404,2026-11-13,ClientExtract,,143701.59,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-948368,Isla,Singh,Endowment,Active,2017-07-03,2026-11-30,4175.10,INR,Monthly,BR0043,038,TX-C003-0000405,2026-10-01,LegacyLife,CLM-C003-000405,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-183445,Zara,Brown,Whole Life,Active,2018-01-21,2026-11-30,6269.93,INR,Semi-Annual,BR0046,032,TX-C003-0000406,2026-11-24,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-717097,Daniel,Brown,Endowment,Pending,2017-01-23,2026-11-30,5591.15,INR,Annual,BR0069,006,TX-C003-0000407,2026-11-09,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-343925,Aarav,Martin,Credit Life,Active,2024-05-15,2026-11-30,1712.50,INR,Quarterly,BR0086,040,TX-C003-0000408,2026-10-28,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-561047,Daniel,Wilson,Term Life,Pending,2011-06-12,2026-11-30,3893.45,INR,Annual,BR0116,022,TX-C003-0000409,2026-11-04,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-276213,Aarav,Brown,Whole Life,In Force,2019-11-22,2026-11-30,5280.59,INR,Monthly,BR0145,005,TX-C003-0000410,2026-11-03,PolicyAdmin,,86391.75,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-383001,Aisha,Pillay,Universal Life,Active,2022-12-30,2026-11-30,267.70,INR,Annual,BR0065,006,TX-C003-0000411,2026-11-17,PolicyAdmin,CLM-C003-000411,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-317210,Priya,Pillay,Endowment,Active,2015-09-03,2026-11-30,3357.91,INR,Monthly,BR0070,023,TX-C003-0000412,2026-10-22,LegacyLife,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-594839,Lucas,Chen,Whole Life,Surrendered,2011-07-01,2026-11-30,318.97,INR,Semi-Annual,BR0073,009,TX-C003-0000413,2026-10-02,BrokerPortal,CLM-C003-000413,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-178595,Aisha,Smith,Endowment,Actve,2018-10-10,2026-11-30,911.97,INR,Semi-Annual,BR0113,024,TX-C003-0000414,2026-11-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-161632,Aisha,Jones,Universal Life,Active,2011-05-17,2026-11-30,5252.45,INR,Monthly,BR0054,035,TX-C003-0000415,2026-11-10,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-176520,Noah,Clark,Credit Life,In Force,2014-01-13,2026-11-30,5328.12,INR,Semi-Annual,BR0119,016,TX-C003-0000416,2026-10-01,ClientExtract,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-934273,Amara,Wilson,Universal Life,Active,2023-10-12,2026-11-30,6982.09,INR,Annual,BR0107,037,TX-C003-0000417,2026-10-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-520849,Aarav,Smith,Whole Life,Active,2025-04-05,2026-11-30,4563.16,INR,Monthly,BR0112,004,TX-C003-0000418,2026-11-02,LegacyLife,CLM-C003-000418,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-647114,Amara,Taylor,Whole Life,Active,2013-02-13,2026-11-30,2774.94,INR,Quarterly,BR0095,043,TX-C003-0000419,2026-11-29,BrokerPortal,,51298.42,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-625707,Lucas,Brown,Group Life,Active,2012-03-27,2026-11-30,1823.58,INR,Quarterly,BR0007,041,TX-C003-0000420,2026-10-17,LegacyLife,CLM-C003-000420,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-954002,Aisha,Singh,Term Life,In Force,2025-06-05,2026-11-30,1639.31,INR,Quarterly,BR0011,030,TX-C003-0000421,2026-10-12,LegacyLife,CLM-C003-000421,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-697221,Thandi,Martin,Term Life,Active,2021-09-12,2026-11-30,5136.69,INR,Quarterly,BR0089,006,TX-C003-0000422,2026-10-01,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-597509,Ethan,Naidoo,Endowment,Pending,2022-06-18,2026-11-30,1896.59,INR,Semi-Annual,BR0032,028,TX-C003-0000423,2026-10-17,LegacyLife,,195182.01,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-546454,Amara,Smith,Term Life,Pending,2015-06-10,2026-11-30,8051.58,INR,Monthly,BR0064,002,TX-C003-0000424,2026-11-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-667891,Daniel,Mokoena,Group Life,Paid Up,2014-01-25,2026-11-30,3455.07,INR,Semi-Annual,BR0107,028,TX-C003-0000425,2026-10-04,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-277112,Liam,Dlamini,Universal Life,Active,2016-08-28,2026-11-30,6490.17,INR,Semi-Annual,BR0055,042,TX-C003-0000426,2026-10-01,LegacyLife,CLM-C003-000426,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-372807,Arjun,Mokoena,Whole Life,Active,2022-01-01,2026-11-30,6123.66,INR,Monthly,BR0042,010,TX-C003-0000427,2026-10-13,BrokerPortal,,144197.53,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-624625,Liam,Taylor,Credit Life,Active,2025-02-02,2026-11-30,3315.10,INR,Quarterly,BR0051,012,TX-C003-0000428,2026-11-24,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-866240,Lucas,Wilson,Endowment,Pending,2022-01-06,2026-11-30,2067.94,INR,Semi-Annual,BR0025,007,TX-C003-0000429,2026-10-05,LegacyLife,CLM-C003-000429,157778.24,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-856067,Thandi,Martin,Credit Life,Paid Up,2021-12-27,2026-11-30,7398.67,INR,Monthly,BR0135,010,TX-C003-0000430,2026-10-27,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-668253,Thandi,Chen,Endowment,Active,2018-09-06,2026-11-30,4641.09,INR,Semi-Annual,BR0112,028,TX-C003-0000431,2026-11-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-334158,Amara,Adams,Universal Life,Paid Up,2012-05-24,2026-11-30,4083.68,INR,Quarterly,BR0097,022,TX-C003-0000432,2026-10-24,LegacyLife,,164715.91,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-307300,Daniel,Naidoo,Term Life,Paid Up,2021-12-25,2026-11-30,4195.64,INR,Monthly,BR0105,041,TX-C003-0000433,2026-10-26,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-498438,Daniel,Patel,Universal Life,Active,2017-12-12,2026-11-30,4134.31,INR,Monthly,BR0067,040,TX-C003-0000434,2026-10-31,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-437381,Amara,Martin,Group Life,Active,2017-03-10,2026-11-30,6594.64,INR,Semi-Annual,BR0004,008,TX-C003-0000435,2026-10-07,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-646456,Ethan,Naidoo,Group Life,In Force,2023-03-11,2026-11-30,2976.92,INR,Semi-Annual,BR0091,038,TX-C003-0000436,2026-11-27,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-109170,Noah,Pillay,Whole Life,Active,2023-12-31,2026-11-30,5554.11,INR,Annual,BR0122,042,TX-C003-0000437,2026-11-10,LegacyLife,CLM-C003-000437,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-952716,Thandi,Dlamini,Universal Life,Active,21/03/2023,2026-11-30,2866.51,INR,Semi-Annual,BR0029,037,TX-C003-0000438,2026-11-05,LegacyLife,CLM-C003-000438,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-730235,Zara,Naidoo,Credit Life,Active,2023-09-20,2026-11-30,1416.86,INR,Semi-Annual,BR0100,004,TX-C003-0000439,2026-10-05,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-189942,Aisha,Chen,Credit Life,Active,2018-11-20,2026-11-30,8438.01,INR,Quarterly,BR0049,001,TX-C003-0000440,2026-11-12,LegacyLife,CLM-C003-000440,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-438479,Lucas,Martin,Endowment,Lapsed,2018-07-29,2026-11-30,6603.91,INR,Annual,BR0087,031,TX-C003-0000441,2026-10-23,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-593235,Mia,Dlamini,Term Life,Active,2014-04-13,2026-11-30,2865.46,INR,Semi-Annual,BR0052,030,TX-C003-0000442,2026-10-22,PolicyAdmin,CLM-C003-000442,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-731224,Ethan,Adams,Credit Life,Active,2019-03-20,2026-11-30,5175.71,INR,Monthly,BR0090,034,TX-C003-0000443,2026-10-25,BrokerPortal,,136657.13,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-868888,Priya,Singh,Group Life,In Force,2017-05-11,2026-11-30,3899.51,INR,Semi-Annual,BR0111,032,TX-C003-0000444,2026-10-17,ClientExtract,CLM-C003-000444,29027.88,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-553633,Ethan,Clark,Endowment,Active,2011-01-30,2026-11-30,4805.91,INR,Quarterly,BR0106,022,TX-C003-0000445,2026-10-21,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-753208,Thandi,Mokoena,Endowment,Active,2017-04-24,2026-11-30,659.20,INR,Semi-Annual,BR0103,016,TX-C003-0000446,2026-10-04,BrokerPortal,,49364.07,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-515135,Mia,Smith,Term Life,Active,2021-11-22,2026-11-30,4204.09,INR,Monthly,BR0053,038,TX-C003-0000447,2026-11-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-769984,Amara,Chen,Group Life,Paid Up,2016-01-12,2026-11-30,785.36,INR,Monthly,BR0125,032,TX-C003-0000448,2026-10-17,LegacyLife,,123586.29,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-347063,Priya,Mokoena,Group Life,Active,2023-09-09,2026-11-30,5959.61,INR,Monthly,BR0078,037,TX-C003-0000449,2026-11-27,ClientExtract,,180088.92,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-941482,Mia,Pillay,Endowment,Lapsed,2013-02-22,2026-11-30,3685.58,INR,Semi-Annual,BR0145,025,TX-C003-0000450,2026-11-11,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-473992,Arjun,Pillay,Group Life,Active,2020-02-16,2026-11-30,5968.56,INR,Monthly,BR0104,003,TX-C003-0000451,2026-11-24,PolicyAdmin,CLM-C003-000451,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-218920,Zara,Mokoena,Endowment,Active,2016-06-17,2026-11-30,3051.21,INR,Annual,BR0031,027,TX-C003-0000452,2026-10-11,ClientExtract,,88967.02,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-720636,Priya,Clark,Term Life,Active,2014-07-10,2026-11-30,452.28,INR,Annual,BR0048,008,TX-C003-0000453,2026-11-18,LegacyLife,CLM-C003-000453,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-549472,Zara,Naidoo,Universal Life,Active,2024-04-05,2026-11-30,5065.03,INR,Quarterly,BR0116,034,TX-C003-0000454,2026-11-04,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-741641,Daniel,Pillay,Credit Life,Lapsed,2012-06-03,2026-11-30,7023.85,INR,Quarterly,BR0111,015,TX-C003-0000455,2026-11-22,ClientExtract,CLM-C003-000455,213570.83,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-978472,Oliver,Dlamini,Endowment,Active,2015-09-03,2026-11-30,4920.21,INR,Monthly,BR0023,016,TX-C003-0000456,2026-11-01,LegacyLife,,240598.91,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-740972,Aarav,Clark,Universal Life,Lapsed,2024-02-18,2026-11-30,5981.81,INR,Semi-Annual,BR0145,040,TX-C003-0000457,2026-11-02,ClientExtract,,133681.81,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-545872,Thandi,Clark,Credit Life,Active,2022-08-31,2026-11-30,6150.52,INR,Semi-Annual,BR0035,022,TX-C003-0000458,2026-10-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-585417,Arjun,Chen,Endowment,Pending,2014-02-27,2026-11-30,8146.65,INR,Annual,BR0064,043,TX-C003-0000459,2026-11-19,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-191903,Oliver,Jones,Group Life,Active,2018-03-08,2026-11-30,727.58,INR,Quarterly,BR0053,044,TX-C003-0000460,2026-11-12,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-946385,Grace,Taylor,Whole Life,Active,2011-02-10,2026-11-30,3426.25,INR,Monthly,BR0099,031,TX-C003-0000461,2026-10-06,ClientExtract,,76916.31,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-547493,Mia,Chen,Endowment,Paid Up,2015-10-08,2026-11-30,6534.15,INR,Semi-Annual,BR0119,027,TX-C003-0000462,2026-11-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-548068,Isla,Khan,Universal Life,In Force,2011-03-07,2026-11-30,1678.83,INR,Monthly,BR0007,011,TX-C003-0000463,2026-11-23,BrokerPortal,,30937.31,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-388375,Noah,Martin,Universal Life,Active,2012-03-15,2026-11-30,7232.14,INR,Semi-Annual,BR0049,033,TX-C003-0000464,2026-11-02,ClientExtract,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-423537,Grace,Khan,Group Life,Active,2018-06-30,2026-11-30,424.20,INR,Monthly,BR0123,002,TX-C003-0000465,2026-11-12,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-305607,Lucas,Martin,Term Life,Lapsed,2015-09-09,2026-11-30,"4,434.07",INR,Quarterly,BR0130,010,TX-C003-0000466,2026-10-11,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-333388,Lucas,Chen,Universal Life,Active,2012-11-04,2026-11-30,6548.44,INR,Annual,BR0098,040,TX-C003-0000467,2026-11-01,PolicyAdmin,CLM-C003-000467,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-103301,Amara,Patel,Endowment,Lapsed,2019-01-19,2026-11-30,5404.77,INR,Monthly,BR0045,037,TX-C003-0000468,2026-10-23,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-824560,Thandi,Clark,Whole Life,Pending,2011-01-13,2026-11-30,5855.28,INR,Semi-Annual,BR0115,012,TX-C003-0000469,2026-11-28,BrokerPortal,CLM-C003-000469,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-199677,Aisha,Chen,Term Life,Lapsed,2013-04-06,2026-11-30,1223.36,INR,Quarterly,BR0119,029,TX-C003-0000470,2026-10-14,PolicyAdmin,CLM-C003-000470,72956.61,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-412724,Arjun,Chen,Whole Life,Active,2019-07-27,2026-11-30,3817.58,INR,Quarterly,BR0024,039,TX-C003-0000471,2026-10-20,ClientExtract,,242737.95,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-556881,Mia,Smith,Endowment,Active,2012-12-22,2026-11-30,5057.61,INR,Annual,BR0044,035,TX-C003-0000472,2026-10-10,BrokerPortal,CLM-C003-000472,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-458155,Noah,Khan,Term Life,In Force,2022-09-20,2026-11-30,3034.57,INR,Semi-Annual,BR0064,036,TX-C003-0000473,2026-10-13,ClientExtract,CLM-C003-000473,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-958078,Liam,Taylor,Credit Life,Actve,2024-05-10,2026-11-30,7062.87,INR,Semi-Annual,BR0033,008,TX-C003-0000474,2026-10-27,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-540245,Aarav,Mokoena,Endowment,Active,2013-06-21,2026-11-30,2191.97,INR,Semi-Annual,BR0037,021,TX-C003-0000475,2026-10-28,ClientExtract,CLM-C003-000475,109982.83,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-654192,Oliver,Clark,Term Life,Active,2012-09-11,2026-11-30,604.79,INR,Semi-Annual,BR0014,005,TX-C003-0000476,2026-11-27,ClientExtract,CLM-C003-000476,44516.70,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-120657,Thandi,Dlamini,Whole Life,In Force,2015-10-22,2026-11-30,7294.53,INR,Quarterly,BR0122,010,TX-C003-0000477,2026-10-27,LegacyLife,CLM-C003-000477,105013.29,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-791711,Priya,Khan,Universal Life,Active,2021-03-23,2026-11-30,4517.94,INR,Semi-Annual,BR0089,018,TX-C003-0000478,2026-11-29,ClientExtract,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-112383,Daniel,Adams,Whole Life,Pending,2018-05-03,2026-11-30,7049.34,INR,Annual,BR0149, 025,TX-C003-0000479,2026-10-05,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-362309,Mia,Patel,Group Life,In Force,2025-05-29,2026-11-30,5094.53,INR,Quarterly,BR0076,040,TX-C003-0000480,2026-11-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-849969,Lucas,,Whole Life,Active,2020-05-31,2026-11-30,6964.26,INR,Annual,BR0018,012,TX-C003-0000481,2026-11-21,ClientExtract,CLM-C003-000481,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-353998,Priya,Naidoo,Whole Life,Active,2019-06-23,2026-11-30,8363.74,INR,Annual,BR0043,031,TX-C003-0000482,2026-10-14,ClientExtract,CLM-C003-000482,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-420459,Aisha,Martin,Whole Life,Active,2025-02-04,2026-11-30,1278.61,INR,Monthly,BR0107,021,TX-C003-0000483,2026-10-24,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-287705,Arjun,Martin,Group Life,In Force,2021-03-24,2026-11-30,7224.25,INR,Annual,BR0092,004,TX-C003-0000484,2026-11-08,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-151407,Aisha,Pillay,Universal Life,Paid Up,2023-03-04,2026-11-30,3766.68,INR,Monthly,BR0110,044,TX-C003-0000485,2026-10-11,ClientExtract,,20794.85,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-709136,Arjun,Taylor,Whole Life,Active,2013-02-17,2026-11-30,,INR,Quarterly,BR0138,043,TX-C003-0000486,2026-10-30,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-872068,Thandi,Adams,Term Life,Active,2014-12-27,2026-11-30,254.34,INR,Semi-Annual,BR0002,035,TX-C003-0000487,2026-10-07,PolicyAdmin,,202683.83,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-120061,Lucas,Brown,Group Life,Lapsed,2021-08-31,2026-11-30,4259.06,INR,Annual,BR0056,023,TX-C003-0000488,2026-10-03,PolicyAdmin,CLM-C003-000488,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-630947,Ethan,Naidoo,Universal Life,Paid Up,2016-09-07,2026-11-30,6194.28,INR,Annual,BR0107,001,TX-C003-0000489,2026-10-11,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-793534,Noah,Singh,Whole Life,Paid Up,2014-11-16,2026-11-30,3984.45,INR,Annual,BR0009,026,TX-C003-0000490,2026-11-03,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-264629,Ethan,Naidoo,Universal Life,Active,2011-07-29,2026-11-30,"3,969.42",INR,Quarterly,BR0112,034,TX-C003-0000491,2026-11-01,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-637374,Aarav,Naidoo,Universal Life,Active,2018-11-25,2026-11-30,2043.26,INR,Quarterly,BR0086,002,TX-C003-0000492,2026-10-16,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-331745,Aarav,Taylor,Term Life,Active,2024-08-24,2026-11-30,4033.20,INR,Semi-Annual,BR0012,027,TX-C003-0000493,2026-11-18,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-546303,Oliver,Patel,Endowment,Active,2013-09-24,2026-11-30,5709.70,INR,Monthly,BR0085,027,TX-C003-0000494,2026-11-27,PolicyAdmin,,175513.20,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-330965,Isla,Patel,Credit Life,Lapsed,2011-07-24,2026-11-30,7785.79,INR,Semi-Annual,BR0035,041,TX-C003-0000495,2026-11-14,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-833990,Oliver,Martin,Universal Life,Active,2011-04-23,2026-11-30,8151.13,INR,Monthly,BR0141,033,TX-C003-0000496,2026-11-09,ClientExtract,,137879.89,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-179469,Daniel,Singh,Whole Life,Active,2020-09-03,2026-11-30,6912.48,INR,Monthly,BR0131,024,TX-C003-0000497,2026-10-20,BrokerPortal,,220465.13,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-246559,Mia,Dlamini,Endowment,Active,2011-06-20,2026-11-30,1753.48,INR,Annual,BR0121,019,TX-C003-0000498,2026-11-30,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-343447,Zara,Mokoena,Whole Life,Active,2011-09-09,2026-11-30,7359.32,INR,Semi-Annual,BR0067,044,TX-C003-0000499,2026-10-06,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual, C003-767648 ,Mia,Khan,Group Life,Lapsed,2024-04-08,2026-11-30,7690.04,INR,Annual,BR0011,019,TX-C003-0000500,2026-10-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-792579,Grace,Naidoo,Whole Life,In Force,2024-11-11,2026-11-30,1026.22,INR,Monthly,BR0069,029,TX-C003-0000501,2026-10-10,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-209265,Aisha,Martin,Term Life,Active,2017-05-11,2026-11-30,7153.69,INR,Quarterly,BR0088,037,TX-C003-0000502,2026-10-16,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-885832,Aisha,Singh,Universal Life,Pending,2022-12-22,2026-11-30,5236.61,INR,Semi-Annual,BR0100,013,TX-C003-0000503,2026-10-10,ClientExtract,CLM-C003-000503,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-849864,Aarav,Jones,Term Life,Active,2013-12-27,2026-11-30,"5,267.75",INR,Monthly,BR0125,007,TX-C003-0000504,2026-10-03,LegacyLife,CLM-C003-000504,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-866299,Mia,Clark,Term Life,Active,2018-10-06,2026-11-30,763.18,INR,Monthly,BR0032,005,TX-C003-0000505,2026-10-01,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual, C003-441648 ,Liam,Martin,Term Life,Active,2017-09-28,2026-11-30,6715.20,INR,Monthly,BR0104,012,TX-C003-0000506,2026-10-09,LegacyLife,CLM-C003-000506,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-823242,Grace,Patel,Universal Life,Paid Up,2018-06-26,2026-11-30,1013.99,INR,Monthly,BR0096,027,TX-C003-0000507,2026-10-11,ClientExtract,CLM-C003-000507,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-638048,Thandi,Mokoena,Whole Life,In Force,2016-04-03,2026-11-30,8225.53,INR,Annual,BR0069,028,TX-C003-0000508,2026-10-16,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-203297,Liam,Clark,Term Life,In Force,2023-09-07,2026-11-30,6166.94,INR,Annual,BR0010,021,TX-C003-0000509,2026-11-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-602341,Aisha,Naidoo,Endowment,Active,2011-11-01,2026-11-30,5357.32,INR,Semi-Annual,BR0045,009,TX-C003-0000510,2026-11-14,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-433731,Arjun,Martin,Credit Life,Active,2025-04-10,2026-11-30,8015.57,INR,Annual,BR0024,004,TX-C003-0000511,2026-10-17,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-655858,Amara,Chen,Endowment,Active,2019-06-08,2026-11-30,4654.89,INR,Quarterly,BR0089,010,TX-C003-0000512,2026-10-11,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-725015,Zara,Mokoena,Universal Life,Active,2015-12-30,2026-11-30,8352.88,INR,Quarterly,BR0048,022,TX-C003-0000513,2026-10-13,ClientExtract,,154404.81,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-933645,Zara,Martin,Credit Life,Paid Up,2012-08-28,2026-11-30,5983.85,INR,Annual,BR0031,041,TX-C003-0000514,2026-11-17,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-242656,Thandi,Patel,Whole Life,Pending,2022-12-21,2026-11-30,663.36,INR,Quarterly,BR0016,011,TX-C003-0000515,2026-10-31,LegacyLife,,74784.88,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-520026,Grace,Adams,Universal Life,Active,2016-03-31,2026-11-30,4826.02,INR,Quarterly,BR0092,013,TX-C003-0000516,2026-11-16,ClientExtract,CLM-C003-000516,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-548613,Priya,Chen,Universal Life,Paid Up,2025-08-03,2026-11-30,6920.88,INR,Monthly,BR0136,038,TX-C003-0000517,2026-10-19,ClientExtract,CLM-C003-000517,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-900397,Aisha,Chen,Group Life,Active,2020-12-02,2026-11-30,7413.60,INR,Annual,BR0020,027,TX-C003-0000518,2026-11-23,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-232533,Amara,Pillay,Term Life,Active,2012-06-16,2026-11-30,7908.03,INR,Quarterly,BR0021,022,TX-C003-0000519,2026-11-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-220672,Mia,Adams,Universal Life,Paid Up,2023-07-06,2026-11-30,1607.25,INR,Annual,BR0133,030,TX-C003-0000520,2026-11-11,ClientExtract,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-162200,Daniel,Brown,Term Life,Active,22/11/2025,2026-11-30,5324.61,INR,Semi-Annual,BR0130,012,TX-C003-0000521,2026-10-07,ClientExtract,CLM-C003-000521,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-651541,Amara,Brown,Group Life,Paid Up,2015-03-28,2026-11-30,5351.46,INR,Quarterly,BR0129,018,TX-C003-0000522,2026-10-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-539663,Aarav,Wilson,Group Life,Active,2025-06-07,2026-11-30,7367.24,INR,Annual,BR0005,020,TX-C003-0000523,2026-10-08,LegacyLife,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-584680,Aisha,Wilson,Group Life,Active,2021-09-23,2026-11-30,5469.35,INR,Quarterly,BR0021,041,TX-C003-0000524,2026-11-06,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-945976,Aisha,Pillay,Term Life,Surrendered,2017-02-26,2026-11-30,353.16,INR,Monthly,BR0120,040,TX-C003-0000525,2026-11-26,LegacyLife,CLM-C003-000525,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-424428,Amara,Patel,Term Life,Lapsed,2024-03-15,2026-11-30,8435.97,INR,Monthly,BR0103,021,TX-C003-0000526,2026-11-23,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-484068,Ethan,Brown,Universal Life,Active,2019-06-25,2026-11-30,294.56,INR,Quarterly,BR0091,004,TX-C003-0000527,2026-10-15,PolicyAdmin,CLM-C003-000527,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-575370,Priya,Wilson,Credit Life,Active,2017-08-01,2026-11-30,1208.32,INR,Monthly,BR0089,031,TX-C003-0000528,2026-10-18,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-552360,Isla,Martin,Term Life,Paid Up,2025-12-15,2026-11-30,5877.65,INR,Monthly,BR0033,019,TX-C003-0000529,2026-10-23,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-453640,Lucas,Adams,Universal Life,Active,2023-11-15,2026-11-30,800.78,INR,Monthly,BR0032,024,TX-C003-0000530,2026-11-09,ClientExtract,CLM-C003-000530,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-930370,Lucas,Mokoena,Universal Life,Surrendered,2017-12-11,2026-11-30,5764.49,INR,Quarterly,BR0102,040,TX-C003-0000531,2026-10-13,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-956266,Zara,Wilson,Term Life,Active,2015-01-11,2026-11-30,1392.65,INR,Semi-Annual,BR0058,003,TX-C003-0000532,2026-10-06,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-671353,Aisha,Martin,Group Life,Active,2021-03-27,2026-11-30,3396.35,INR,Quarterly,BR0054,017,TX-C003-0000533,2026-10-19,LegacyLife,,113550.12,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-408640,Lucas,Adams,Term Life,Active,2025-10-05,2026-11-30,7036.34,INR,Monthly,BR0113,015,TX-C003-0000534,2026-11-08,ClientExtract,,209548.60,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-230898,Grace,Chen,Universal Life,Active,2017-02-07,2026-11-30,6765.68,INR,Semi-Annual,BR0080,032,TX-C003-0000535,2026-11-26,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-821634,Oliver,Mokoena,Credit Life,Active,2020-10-20,2026-11-30,5571.70,INR,Annual,BR0033,035,TX-C003-0000536,2026-10-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-775071,Mia,Mokoena,Universal Life,Paid Up,2020-09-14,2026-11-30,2778.47,INR,Annual,BR0131,008,TX-C003-0000537,2026-10-06,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-203818,Zara,Singh,Group Life,Active,2022-04-29,2026-11-30,4530.95,INR,Semi-Annual,BR0056,003,TX-C003-0000538,2026-10-19,LegacyLife,CLM-C003-000538,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-750006,Priya,Adams,Group Life,Active,2019-09-07,2026-11-30,7908.01,INR,Monthly,BR0106,018,TX-C003-0000539,2026-11-08,PolicyAdmin,,14487.03,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-975360,Mia,Dlamini,Term Life,Surrendered,2024-08-29,2026-11-30,4348.83,INR,Annual,BR0061,023,TX-C003-0000540,2026-10-10,PolicyAdmin,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-765722,Mia,Taylor,Group Life,Active,2018-08-20,2026-11-30,6438.42,INR,Annual,BR0093,025,TX-C003-0000541,2026-10-28,BrokerPortal,,126660.55,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-578627,Mia,Brown,Credit Life,In Force,2023-02-27,2026-11-30,"7,174.51",INR,Quarterly,BR0036,018,TX-C003-0000542,2026-11-07,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-920429,Lucas,Taylor,Credit Life,Lapsed,2011-05-24,2026-11-30,2443.11,INR,Semi-Annual,BR0112,039,TX-C003-0000543,2026-10-14,BrokerPortal,CLM-C003-000543,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-958241,Aisha,Dlamini,Whole Life,Active,2011-10-15,2026-11-30,4436.41,INR,Monthly,BR0010,004,TX-C003-0000544,2026-10-21,LegacyLife,CLM-C003-000544,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-432078,Lucas,Brown,Group Life,Pending,2022-01-26,2026-11-30,1957.82,INR,Monthly,BR0053,015,TX-C003-0000545,2026-11-23,LegacyLife,CLM-C003-000545,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-922495,Priya,Clark,Group Life,Pending,2010-12-04,2026-11-30,6144.55,INR,Semi-Annual,BR0066,037,TX-C003-0000546,2026-11-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-495029,Isla,Mokoena,Term Life,Surrendered,2019-04-25,2026-11-30,6067.75,INR,Monthly,BR0149,016,TX-C003-0000547,2026-11-19,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-631423,Mia,Smith,Whole Life,Active,2015-01-13,2026-11-30,5911.14,INR,Semi-Annual,BR0070,008,TX-C003-0000548,2026-11-19,PolicyAdmin,CLM-C003-000548,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-983467,Amara,Naidoo,Credit Life,Active,2018-02-15,2026-11-30,2600.45,INR,Monthly,BR0010,013,TX-C003-0000549,2026-10-27,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-976344,Aisha,Martin,Endowment,Active,2014-11-18,2026-11-30,3521.86,INR,Quarterly,BR0061,036,TX-C003-0000550,2026-11-13,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-688875,Isla,Adams,Endowment,Lapsed,2017-04-17,2026-11-30,7426.21,INR,Quarterly,BR0012,023,TX-C003-0000551,2026-10-07,ClientExtract,CLM-C003-000551,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-884226,Mia,Patel,Credit Life,Active,2015-04-25,2026-11-30,903.87,INR,Quarterly,BR0040,003,TX-C003-0000552,2026-11-11,LegacyLife,,5596.05,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-412915,Noah,Taylor,Term Life,Pending,2014-11-28,2026-11-30,4764.55,INR,Monthly,BR0010,021,TX-C003-0000553,2026-11-02,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-710735,Grace,Naidoo,Group Life,Active,2021-08-20,2026-11-30,3606.24,INR,Quarterly,BR0045,037,TX-C003-0000554,2026-10-21,BrokerPortal,,82100.05,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-832866,Thandi,Khan,Whole Life,Active,2012-12-18,2026-11-30,6616.57,INR,Semi-Annual,BR0118,044,TX-C003-0000555,2026-10-13,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-698564,Grace,Smith,Term Life,Active,2017-03-17,2026-11-30,4455.69,INR,Semi-Annual,BR0108,022,TX-C003-0000556,2026-11-21,LegacyLife,,75359.95,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-528577,Arjun,Patel,Whole Life,Active,2010-12-05,2026-11-30,1862.96,INR,Annual,BR0012,028,TX-C003-0000557,2026-11-23,PolicyAdmin,CLM-C003-000557,57137.66,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-228753,Liam,,Credit Life,Pending,2012-07-04,2026-11-30,6443.70,INR,Monthly,BR0024,045,TX-C003-0000558,2026-10-22,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-780300,Zara,Mokoena,Credit Life,In Force,2016-11-22,2026-11-30,8251.95,INR,Monthly,BR0070,035,TX-C003-0000559,2026-10-05,PolicyAdmin,,95325.69,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-485034,Daniel,Patel,Universal Life,Active,2021-05-24,2026-11-30,6566.27,INR,Semi-Annual,BR0109,008,TX-C003-0000560,2026-10-24,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-773357,Grace,Singh,Whole Life,Active,2012-06-25,2026-11-30,3487.76,INR,Quarterly,BR0039,028,TX-C003-0000561,2026-11-14,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-701355,Liam,Adams,Universal Life,Active,2018-03-27,2026-11-30,3336.87,INR,Monthly,BR0010,044,TX-C003-0000562,2026-10-06,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-328739,Lucas,Clark,Whole Life,Active,2013-10-27,2026-11-30,423.57,INR,Semi-Annual,BR0036,033,TX-C003-0000563,2026-10-05,LegacyLife,,47432.24,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-243434,Daniel,Taylor,Whole Life,Active,2010-06-29,2026-11-30,3726.63,INR,Monthly,BR0109,028,TX-C003-0000564,2026-10-07,PolicyAdmin,,83194.79,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-574345,Mia,Dlamini,Group Life,Surrendered,2017-05-22,2026-11-30,5160.23,INR,Monthly,BR0063,021,TX-C003-0000565,2026-11-14,PolicyAdmin,,201635.62,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-192726,Priya,Jones,Credit Life,Active,2013-04-13,2026-11-30,4059.66,INR,Monthly,BR0141,011,TX-C003-0000566,2026-11-24,ClientExtract,CLM-C003-000566,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-901326,Liam,Jones,Whole Life,Active,2017-01-01,2026-11-30,3313.26,INR,Semi-Annual,BR0014,033,TX-C003-0000567,2026-10-28,LegacyLife,CLM-C003-000567,139074.95,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-204251,Arjun,Singh,Whole Life,Active,2022-07-23,2026-11-30,5233.90,INR,Annual,BR0049,017,TX-C003-0000568,2026-11-07,LegacyLife,CLM-C003-000568,38818.98,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-598823,Amara,Pillay,Credit Life,Active,2013-11-09,2026-11-30,2246.51,INR,Annual,BR0140,004,TX-C003-0000569,2026-11-05,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-111301,Daniel,Jones,Endowment,Active,2020-03-19,2026-11-30,5776.70,INR,Monthly,BR0047,031,TX-C003-0000570,2026-11-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-190941,Liam,Adams,Endowment,Lapsed,2016-06-14,2026-11-30,3680.15,INR,Semi-Annual,BR0011,034,TX-C003-0000571,2026-10-20,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-819714,Grace,Taylor,Whole Life,Active,2023-03-11,2026-11-30,883.29,INR,Monthly,BR0105,013,TX-C003-0000572,2026-11-20,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-491505,Oliver,Clark,Whole Life,Active,2023-12-05,2026-11-30,444.25,INR,Monthly,BR0113,020,TX-C003-0000573,2026-10-16,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-584976,Lucas,Singh,Group Life,Active,2020-04-23,2026-11-30,5823.74,INR,Monthly,BR0122,030,TX-C003-0000574,2026-10-19,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-681046,Priya,Pillay,Whole Life,Pending,2023-11-03,2026-11-30,8136.76,INR,Quarterly,BR0146,022,TX-C003-0000575,2026-11-16,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-887682,Isla,Brown,Whole Life,Paid Up,2020-01-19,2026-11-30,8304.22,INR,Monthly,BR0070,042,TX-C003-0000576,2026-11-03,LegacyLife,,204765.79,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-819498,Oliver,Naidoo,Credit Life,Surrendered,2021-09-06,2026-11-30,8071.72,INR,Annual,BR0147,033,TX-C003-0000577,2026-10-05,ClientExtract,,223549.83,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-358714,Arjun,Martin,Group Life,Active,2011-02-17,2026-11-30,3140.23,INR,Quarterly,BR0110,036,TX-C003-0000578,2026-10-04,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-683300,Oliver,Patel,Term Life,Active,2016-07-28,2026-11-30,4899.54,INR,Quarterly,BR0046,002,TX-C003-0000579,2026-10-30,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-399945,Priya,Singh,Credit Life,Active,2015-11-21,2026-11-30,3296.03,INR,Monthly,BR0015,019,TX-C003-0000580,2026-10-30,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-694251,Zara,Jones,Term Life,Active,2022-12-05,2026-11-30,8165.17,INR,Semi-Annual,BR0015,001,TX-C003-0000581,2026-11-06,LegacyLife,,201549.61,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-767499,Liam,Mokoena,Term Life,Paid Up,2024-01-24,2026-11-30,5212.22,INR,Quarterly,BR0083,029,TX-C003-0000582,2026-11-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-865806,Grace,Taylor,Group Life,Paid Up,2021-10-30,2026-11-30,3515.59,INR,Semi-Annual,BR0068,001,TX-C003-0000583,2026-11-11,LegacyLife,,67827.78,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-784507,Mia,Singh,Endowment,Active,27/06/2010,2026-11-30,5517.32,INR,Quarterly,BR0094,008,TX-C003-0000584,2026-10-03,PolicyAdmin,,80472.26,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-625658,Amara,Jones,Endowment,Lapsed,2012-06-16,2026-11-30,5033.53,INR,Quarterly,BR0038,032,TX-C003-0000585,2026-11-16,LegacyLife,CLM-C003-000585,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-711533,Ethan,Martin,Term Life,Active,2011-10-11,2026-11-30,4291.55,INR,Quarterly,BR0038,030,TX-C003-0000586,2026-11-29,ClientExtract,CLM-C003-000586,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-908431,Amara,Wilson,Term Life,Active,2010-12-16,2026-11-30,1751.01,INR,Quarterly,BR0004,039,TX-C003-0000587,2026-10-29,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-925574,Aisha,Singh,Group Life,Active,2010-10-24,2026-11-30,3953.24,INR,Monthly,BR0081,006,TX-C003-0000588,2026-11-04,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-558588,Oliver,Martin,Endowment,Active,2019-08-26,2026-11-30,6778.89,INR,Annual,BR0033,013,TX-C003-0000589,2026-11-28,LegacyLife,CLM-C003-000589,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-497938,Aisha,Chen,Group Life,Active,2017-01-29,2026-11-30,2048.95,INR,Monthly,BR0062,030,TX-C003-0000590,2026-10-27,ClientExtract,,140107.53,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-730001,Liam,Singh,Credit Life,Active,2019-08-02,2026-11-30,730.51,INR,Monthly,BR0093,039,TX-C003-0000591,2026-11-15,LegacyLife,CLM-C003-000591,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-464271,Lucas,Chen,Group Life,Active,2014-01-08,2026-11-30,1162.83,INR,Monthly,BR0034,017,TX-C003-0000592,2026-11-13,BrokerPortal,CLM-C003-000592,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-109383,Daniel,Pillay,Credit Life,Active,2010-08-10,2026-11-30,4526.00,INR,Monthly,BR0139,041,TX-C003-0000593,2026-10-20,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-592284,Ethan,Brown,Term Life,Active,2018-02-23,2026-11-30,685.85,INR,Quarterly,BR0131,017,TX-C003-0000594,2026-10-27,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-668051,Priya,Martin,Group Life,Surrendered,2014-03-29,2026-11-30,6182.37,INR,Quarterly,BR0128,011,TX-C003-0000595,2026-11-15,BrokerPortal,,85802.13,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-243452,Amara,Martin,Universal Life,Active,2011-01-10,2026-11-30,7734.71,INR,Quarterly,BR0095,009,TX-C003-0000596,2026-10-11,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-294812,Thandi,Dlamini,Term Life,Active,2017-11-07,2026-11-30,5229.60,INR,Monthly,BR0144,040,TX-C003-0000597,2026-10-29,PolicyAdmin,,100487.27,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-583028,Amara,Chen,Credit Life,Pending,2016-04-28,2026-11-30,4970.56,INR,Annual,BR0053,039,TX-C003-0000598,2026-10-22,ClientExtract,,11030.08,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-366325,Noah,Patel,Whole Life,Active,2012-09-27,2026-11-30,1241.36,INR,Monthly,BR0097,045,TX-C003-0000599,2026-10-03,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-219796,Amara,Brown,Group Life,Lapsed,2011-12-10,2026-11-30,7614.70,INR,Monthly,BR0004,009,TX-C003-0000600,2026-10-09,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-607985,Amara,Chen,Endowment,Active,2023-11-08,2026-11-30,3131.72,INR,Quarterly,BR0080,008,TX-C003-0000601,2026-11-11,BrokerPortal,CLM-C003-000601,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-276714,Amara,Clark,Universal Life,Active,2019-04-19,2026-11-30,1350.17,INR,Monthly,BR0067,004,TX-C003-0000602,2026-11-01,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-122454,Amara,Taylor,Endowment,Active,2017-11-04,2026-11-30,7428.96,INR,Annual,BR0021,011,TX-C003-0000603,2026-10-11,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-812751,Arjun,Martin,Term Life,Active,2014-01-08,2026-11-30,8089.49,INR,Semi-Annual,BR0030,008,TX-C003-0000604,2026-11-06,LegacyLife,,33513.65,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-773573,Priya,Brown,Credit Life,In Force,31/13/2024,2026-11-30,5388.12,INR,Quarterly,BR0136,003,TX-C003-0000605,2026-10-11,ClientExtract,,218282.15,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-362992,Isla,Dlamini,Universal Life,Pending,2025-07-25,2026-11-30,1542.24,INR,Semi-Annual,BR0013,029,TX-C003-0000606,2026-11-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-407214,Mia,Wilson,Whole Life,In Force,2016-10-18,2026-11-30,4364.82,INR,Quarterly,BR0050,023,TX-C003-0000607,2026-11-04,ClientExtract,,133396.93,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-638898,Ethan,Taylor,Credit Life,Active,2025-03-13,2026-11-30,5457.67,INR,Monthly,BR0098,033,TX-C003-0000608,2026-10-14,PolicyAdmin,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-502372,Arjun,Brown,Whole Life,Active,2018-03-12,2026-11-30,667.98,INR,Monthly,BR0014,039,TX-C003-0000609,2026-11-04,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-854447,Lucas,Patel,Universal Life,Active,2025-12-25,2026-11-30,7847.45,INR,Quarterly,BR0013,018,TX-C003-0000610,2026-11-23,ClientExtract,CLM-C003-000610,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-407962,Priya,Smith,Group Life,Active,2015-06-06,2026-11-30,4397.09,INR,Annual,BR0131,033,TX-C003-0000611,2026-10-17,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-356073,Grace,Khan,Group Life,Active,2012-08-13,2026-11-30,2750.26,INR,Semi-Annual,BR0004, 043,TX-C003-0000612,2026-10-18,ClientExtract,,88875.42,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-568826,Thandi,Taylor,Group Life,Paid Up,2024-10-28,2026-11-30,1660.39,INR,Semi-Annual,BR0142,007,TX-C003-0000613,2026-11-11,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-532324,Grace,Naidoo,Universal Life,Active,2010-03-19,2026-11-30,6330.38,INR,Quarterly,BR0097,015,TX-C003-0000614,2026-10-12,BrokerPortal,CLM-C003-000614,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-262826,Amara,,Universal Life,Lapsed,2014-12-16,2026-11-30,2250.44,INR,Monthly,BR0007,002,TX-C003-0000615,2026-10-27,BrokerPortal,,173809.66,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-279611,Mia,Clark,Universal Life,Pending,2010-07-12,2026-11-30,6072.71,INR,Quarterly,BR0007, 025,TX-C003-0000616,2026-10-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-332025,Amara,Chen,Term Life,Active,2014-08-20,2026-11-30,3538.93,INR,Semi-Annual,BR0037,001,TX-C003-0000617,2026-10-06,LegacyLife,CLM-C003-000617,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-245412,Isla,Pillay,Whole Life,Active,2019-06-02,2026-11-30,3140.54,INR,Monthly,BR0108,009,TX-C003-0000618,2026-10-07,PolicyAdmin,,97362.05,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-598034,Noah,Chen,Whole Life,Paid Up,2014-11-17,2026-11-30,8398.72,INR,Monthly,BR0103,002,TX-C003-0000619,2026-10-16,ClientExtract,,192824.60,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-436385,Mia,,Group Life,Surrendered,2013-12-02,2026-11-30,7320.10,INR,Quarterly,BR0006,036,TX-C003-0000620,2026-10-08,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-815850,Oliver,Pillay,Endowment,Actve,2025-11-07,2026-11-30,1533.93,INR,Annual,BR0103,036,TX-C003-0000621,2026-10-14,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-201580,Mia,Dlamini,Term Life,Paid Up,2022-07-21,2026-11-30,1021.62,INR,Monthly,BR0023,020,TX-C003-0000622,2026-10-29,PolicyAdmin,,170297.69,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-493166,Priya,Adams,Universal Life,Active,2013-04-17,2026-11-30,714.85,INR,Quarterly,BR0134,026,TX-C003-0000623,2026-11-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-707495,Ethan,Chen,Whole Life,Paid Up,2010-10-25,2026-11-30,1558.68,INR,Quarterly,BR0148,027,TX-C003-0000624,2026-11-30,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-472351,Daniel,Jones,Term Life,In Force,2013-03-14,2026-11-30,7757.11,INR,Quarterly,BR0026,016,TX-C003-0000625,2026-10-22,LegacyLife,CLM-C003-000625,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-155937,Liam,Chen,Group Life,Active,2016-05-01,2026-11-30,6100.76,INR,Semi-Annual,BR0084,027,TX-C003-0000626,2026-10-17,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-419581,Mia,Chen,Credit Life,Active,2021-12-05,2026-11-30,7005.47,INR,Quarterly,BR0123,041,TX-C003-0000627,2026-10-22,BrokerPortal,CLM-C003-000627,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-940901,Lucas,Mokoena,Group Life,Active,2017-01-04,2026-11-30,910.50,INR,Semi-Annual,BR0136,042,TX-C003-0000628,2026-10-22,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-100495,Mia,Clark,Whole Life,Surrendered,2021-09-11,2026-11-30,6238.86,INR,Quarterly,BR0117,012,TX-C003-0000629,2026-11-05,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-792350,Noah,Adams,Universal Life,Active,2024-09-23,2026-11-30,1752.92,INR,Semi-Annual,BR0092,024,TX-C003-0000630,2026-11-30,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-672910,Ethan,Khan,Term Life,Paid Up,2011-08-08,2026-11-30,978.40,INR,Monthly,BR0010,027,TX-C003-0000631,2026-10-23,BrokerPortal,CLM-C003-000631,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-454288,Priya,Martin,Group Life,Active,2023-12-27,2026-11-30,3247.68,INR,Monthly,BR0030,037,TX-C003-0000632,2026-11-21,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-353919,Liam,Patel,Term Life,Lapsed,2025-07-10,2026-11-30,1721.97,INR,Monthly,BR0107,007,TX-C003-0000633,2026-11-06,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-978121,Aisha,Mokoena,Endowment,Active,2010-08-11,2026-11-30,7544.91,INR,Annual,BR0052,020,TX-C003-0000634,2026-10-10,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-799130,Zara,Brown,Credit Life,Active,2011-07-04,2026-11-30,5506.66,INR,Quarterly,BR0118,007,TX-C003-0000635,2026-10-16,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-962100,Aisha,Jones,Endowment,Active,2022-08-26,2026-11-30,5138.68,INR,Semi-Annual,BR0042,006,TX-C003-0000636,2026-11-04,LegacyLife,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-599988,Aarav,Singh,Term Life,Lapsed,2012-08-08,2026-11-30,5610.71,INR,Semi-Annual,BR0085,022,TX-C003-0000637,2026-11-10,BrokerPortal,,211128.50,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-120024,Arjun,Smith,Universal Life,Active,2018-11-10,2026-11-30,4882.92,INR,Monthly,BR0135,042,TX-C003-0000638,2026-11-25,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-330707,Aisha,Chen,Whole Life,In Force,2019-01-10,2026-11-30,5288.29,INR,Monthly,BR0093,029,TX-C003-0000639,2026-11-08,BrokerPortal,,162187.01,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-617050,Aisha,Singh,Credit Life,Active,2011-11-01,2026-11-30,7902.43,INR,Annual,BR0067,018,TX-C003-0000640,2026-11-27,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-164843,Zara,Patel,Universal Life,Lapsed,2024-01-29,2026-11-30,6267.40,INR,Semi-Annual,BR0124,041,TX-C003-0000641,2026-11-11,PolicyAdmin,CLM-C003-000641,156364.18,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-684576,Daniel,,Endowment,Active,2020-04-25,2026-11-30,3626.81,INR,Monthly,BR0002,019,TX-C003-0000642,2026-10-25,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-722218,Liam,Taylor,Whole Life,Active,2010-11-21,2026-11-30,2188.89,INR,Semi-Annual,BR0007,035,TX-C003-0000643,2026-11-08,BrokerPortal,CLM-C003-000643,176331.32,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-730327,Aarav,Patel,Term Life,Active,2017-04-18,2026-11-30,8408.13,INR,Annual,BR0015,031,TX-C003-0000644,2026-10-02,PolicyAdmin,,200143.91,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-340242,Zara,Clark,Universal Life,Lapsed,2019-11-05,2026-11-30,1583.78,INR,Semi-Annual,BR0136,036,TX-C003-0000645,2026-10-15,ClientExtract,CLM-C003-000645,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-916692,Aisha,Khan,Term Life,Active,2018-11-16,2026-11-30,7294.96,INR,Quarterly,BR0144,033,TX-C003-0000646,2026-10-05,BrokerPortal,CLM-C003-000646,139993.14,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-632025,Liam,Mokoena,Whole Life,In Force,2018-02-18,2026-11-30,7708.89,INR,Annual,BR0065,028,TX-C003-0000647,2026-10-07,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-482396,Amara,Dlamini,Term Life,Active,2020-04-21,2026-11-30,4175.58,INR,Annual,BR0070,036,TX-C003-0000648,2026-11-05,BrokerPortal,CLM-C003-000648,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-199720,Grace,Adams,Whole Life,Paid Up,2020-10-30,2026-11-30,347.22,INR,Annual,BR0094,022,TX-C003-0000649,2026-10-25,LegacyLife,CLM-C003-000649,186166.80,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-385205,Daniel,Patel,Credit Life,Active,2024-06-02,2026-11-30,6237.46,INR,Monthly,BR0078,030,TX-C003-0000650,2026-11-29,PolicyAdmin,,197306.86,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-359648,Priya,Chen,Term Life,Active,2012-07-15,2026-11-30,6011.95,INR,Monthly,BR0059,037,TX-C003-0000651,2026-10-10,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-872918,Lucas,Khan,Whole Life,Actve,2017-06-01,2026-11-30,2289.66,INR,Annual,BR0107,019,TX-C003-0000652,2026-11-30,PolicyAdmin,CLM-C003-000652,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-889817,Aarav,Dlamini,Universal Life,Pending,2017-05-16,2026-11-30,2906.08,INR,Monthly,BR0103,027,TX-C003-0000653,2026-10-10,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-340018,Grace,Dlamini,Term Life,Surrendered,2011-10-15,2026-11-30,4065.93,INR,Annual,BR0128,002,TX-C003-0000654,2026-10-04,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-387013,Aarav,Dlamini,Term Life,Paid Up,2014-06-29,2026-11-30,7185.24,INR,Annual,BR0031,013,TX-C003-0000655,2026-11-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-914390,Noah,Dlamini,Credit Life,Active,2010-03-10,2026-11-30,7505.67,INR,Monthly,BR0138,021,TX-C003-0000656,2026-10-10,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-432845,Aarav,Martin,Group Life,Active,2025-12-09,2026-11-30,6969.53,INR,Quarterly,BR0080,028,TX-C003-0000657,2026-11-07,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-287755,Priya,Jones,Whole Life,Paid Up,2024-03-05,2026-11-30,,INR,Quarterly,BR0131,040,TX-C003-0000658,2026-10-24,PolicyAdmin,,171430.11,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-456956,Zara,Brown,Universal Life,In Force,2010-05-27,2026-11-30,1909.08,INR,Monthly,BR0036,032,TX-C003-0000659,2026-10-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-845383,Lucas,Taylor,Universal Life,Paid Up,2013-08-26,2026-11-30,7289.27,INR,Monthly,BR0099,030,TX-C003-0000660,2026-11-26,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-969185,Noah,Smith,Group Life,Paid Up,2017-05-27,2026-11-30,1346.06,INR,Annual,BR0059,025,TX-C003-0000661,2026-11-04,ClientExtract,CLM-C003-000661,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-334795,Amara,Singh,Credit Life,Active,2012-04-14,2026-11-30,3439.47,INR,Quarterly,BR0045,019,TX-C003-0000662,2026-10-18,ClientExtract,CLM-C003-000662,39979.02,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-196552,Oliver,Khan,Whole Life,Active,2012-01-12,2026-11-30,2199.48,INR,Semi-Annual,BR0086,011,TX-C003-0000663,2026-10-12,ClientExtract,CLM-C003-000663,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-459114,Liam,Martin,Term Life,Active,2017-07-25,2026-11-30,6731.78,INR,Annual,BR0018,014,TX-C003-0000664,2026-11-01,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-590374,Priya,Mokoena,Term Life,Active,2023-10-12,2026-11-30,7515.93,INR,Quarterly,BR0129,036,TX-C003-0000665,2026-11-14,LegacyLife,,81719.26,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-287918,Grace,Naidoo,Endowment,Active,2021-09-10,2026-11-30,8226.23,INR,Monthly,BR0073,018,TX-C003-0000666,2026-11-28,ClientExtract,,179833.28,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-379350,Liam,Wilson,Term Life,Paid Up,2021-12-31,2026-11-30,7377.85,INR,Quarterly,BR0054,008,TX-C003-0000667,2026-11-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-815804,Priya,Martin,Whole Life,Active,2021-09-12,2026-11-30,8290.93,INR,Quarterly,BR0060,045,TX-C003-0000668,2026-10-07,BrokerPortal,,145183.32,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-351452,Zara,Taylor,Whole Life,Pending,2020-03-18,2026-11-30,"INR 5,767.71",INR,Annual,BR0009,020,TX-C003-0000669,2026-11-30,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-655184,Isla,Smith,Credit Life,Active,2018-02-07,2026-11-30,6993.25,INR,Annual,BR0106,008,TX-C003-0000670,2026-11-07,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-743560,Mia,Taylor,Whole Life,Paid Up,2011-04-22,2026-11-30,1307.27,INR,Annual,BR0092,045,TX-C003-0000671,2026-10-22,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-242600,Aisha,Khan,Credit Life,Active,2016-07-21,2026-11-30,3238.07,INR,Semi-Annual,BR0143,038,TX-C003-0000672,2026-11-15,PolicyAdmin,,50693.79,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-218558,Isla,Khan,Endowment,Active,2012-06-15,2026-11-30,5490.22,INR,Quarterly,BR0096,009,TX-C003-0000673,2026-11-28,LegacyLife,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-716291,Daniel,Dlamini,Whole Life,In Force,2021-08-06,2026-11-30,4786.60,INR,Monthly,BR0054,026,TX-C003-0000674,2026-11-24,PolicyAdmin,CLM-C003-000674,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-141587,Arjun,Mokoena,Endowment,Active,2024-02-15,2026-11-30,787.46,INR,Monthly,BR0079,039,TX-C003-0000675,2026-10-22,BrokerPortal,,240987.50,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-845225,Amara,Singh,Term Life,Pending,2022-04-28,2026-11-30,4445.25,INR,Annual,BR0071,017,TX-C003-0000676,2026-10-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-809772,Aisha,Brown,Credit Life,Paid Up,2019-08-16,2026-11-30,3065.17,INR,Semi-Annual,BR0145,002,TX-C003-0000677,2026-11-03,LegacyLife,CLM-C003-000677,139294.75,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-974490,Isla,Singh,Universal Life,In Force,2014-06-26,2026-11-30,5178.56,INR,Monthly,BR0138,003,TX-C003-0000678,2026-11-21,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-317129,Oliver,Adams,Universal Life,Active,2014-03-20,2026-11-30,7538.88,INR,Annual,BR0060,044,TX-C003-0000679,2026-10-24,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-242716,Arjun,Martin,Group Life,Active,2017-09-29,2026-11-30,5843.77,INR,Monthly,BR0068,002,TX-C003-0000680,2026-11-29,BrokerPortal,CLM-C003-000680,186934.71,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-129403,Zara,Martin,Credit Life,Active,2012-12-02,2026-11-30,3036.50,INR,Monthly,BR0150,040,TX-C003-0000681,2026-11-14,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-515909,Amara,Martin,Credit Life,Pending,2015-10-02,2026-11-30,6784.88,INR,Quarterly,BR0098,038,TX-C003-0000682,2026-11-28,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-966553,Aisha,Khan,Credit Life,Paid Up,2020-06-05,2026-11-30,7342.64,INR,Quarterly,BR0068,007,TX-C003-0000683,2026-11-09,BrokerPortal,,85667.64,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-976560,Priya,Jones,Credit Life,Active,2024-01-02,2026-11-30,345.05,INR,Annual,BR0115,025,TX-C003-0000684,2026-10-21,BrokerPortal,CLM-C003-000684,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-579530,Zara,Patel,Term Life,Lapsed,2014-09-09,2026-11-30,6766.37,INR,Semi-Annual,BR0052,007,TX-C003-0000685,2026-11-24,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-272371,Zara,Adams,Term Life,Active,2021-09-28,2026-11-30,935.94,INR,Monthly,BR0145,044,TX-C003-0000686,2026-10-06,ClientExtract,CLM-C003-000686,54524.56,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-432485,Grace,Mokoena,Endowment,Active,2022-03-05,2026-11-30,767.33,INR,Semi-Annual,BR0106,003,TX-C003-0000687,2026-11-21,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-105464,Thandi,Wilson,Endowment,Lapsed,2023-07-23,2026-11-30,4497.35,INR,Semi-Annual,BR0132,008,TX-C003-0000688,2026-11-29,LegacyLife,CLM-C003-000688,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-740331,Isla,Brown,Group Life,Pending,2012-10-28,2026-11-30,694.53,INR,Quarterly,BR0107,006,TX-C003-0000689,2026-11-09,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-663618,Isla,,Universal Life,Surrendered,2017-08-13,2026-11-30,324.67,INR,Monthly,BR0146,043,TX-C003-0000690,2026-10-31,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-912843,Noah,Khan,Term Life,Active,2024-05-05,2026-11-30,335.49,INR,Quarterly,BR0125,014,TX-C003-0000691,2026-11-07,PolicyAdmin,CLM-C003-000691,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-951893,Aarav,Naidoo,Term Life,Active,2019-09-21,2026-11-30,1888.27,INR,Annual,BR0004,035,TX-C003-0000692,2026-10-26,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-373988,Daniel,Patel,Term Life,Lapsed,2020-10-07,2026-11-30,746.28,INR,Quarterly,BR0082,039,TX-C003-0000693,2026-10-20,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-665394,Oliver,Taylor,Whole Life,Surrendered,2022-02-15,2026-11-30,6640.09,INR,Quarterly,BR0101,028,TX-C003-0000694,2026-11-03,BrokerPortal,CLM-C003-000694,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-737325,Priya,Khan,Endowment,Paid Up,2017-10-24,2026-11-30,3455.57,INR,Quarterly,BR0018,027,TX-C003-0000695,2026-11-19,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-493763,Isla,Chen,Group Life,Active,2010-12-23,2026-11-30,7187.52,INR,Monthly,BR0002,021,TX-C003-0000696,2026-10-15,BrokerPortal,,226733.65,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-674112,Liam,Smith,Term Life,Active,2011-11-27,2026-11-30,8198.59,INR,Annual,BR0065,015,TX-C003-0000697,2026-10-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-460892,Mia,Adams,Whole Life,Active,2024-12-25,2026-11-30,1714.51,INR,Semi-Annual,BR0087,022,TX-C003-0000698,2026-10-13,PolicyAdmin,CLM-C003-000698,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-489874,Liam,Martin,Whole Life,Paid Up,2016-12-15,2026-11-30,3623.12,INR,Quarterly,BR0027,030,TX-C003-0000699,2026-11-02,PolicyAdmin,CLM-C003-000699,4732.82,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-779008,Priya,Chen,Whole Life,Active,2015-01-04,2026-11-30,688.05,INR,Quarterly,BR0112,031,TX-C003-0000700,2026-11-07,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-824190,Thandi,Patel,Whole Life,Active,2022-02-10,2026-11-30,777.56,INR,Quarterly,BR0057,044,TX-C003-0000701,2026-11-05,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-602613,Aarav,Khan,Endowment,Pending,2020-11-03,2026-11-30,2884.81,INR,Annual,BR0055,002,TX-C003-0000702,2026-11-28,BrokerPortal,CLM-C003-000702,129234.88,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-549129,Aarav,Adams,Universal Life,Paid Up,2019-04-02,2026-11-30,7118.71,INR,Annual,BR0030,040,TX-C003-0000703,2026-11-29,ClientExtract,,209487.70,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-713145,Amara,Smith,Term Life,Active,2024-04-30,2026-11-30,4906.47,INR,Monthly,BR0076,028,TX-C003-0000704,2026-11-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-394571,Liam,Khan,Whole Life,Pending,2020-09-17,2026-11-30,436.99,INR,Annual,BR0031,028,TX-C003-0000705,2026-10-10,LegacyLife,CLM-C003-000705,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-827306,Priya,Mokoena,Whole Life,Paid Up,2024-10-05,2026-11-30,5529.87,INR,Monthly,BR0039,024,TX-C003-0000706,2026-11-23,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-713777,Lucas,Mokoena,Group Life,Active,2014-10-10,2026-11-30,2997.55,INR,Quarterly,BR0073,017,TX-C003-0000707,2026-10-17,BrokerPortal,CLM-C003-000707,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-812853,Aisha,Clark,Term Life,Active,2023-06-16,2026-11-30,2569.79,INR,Monthly,BR0134,010,TX-C003-0000708,2026-10-26,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-657706,Oliver,Clark,Whole Life,Lapsed,2021-06-13,2026-11-30,3469.40,INR,Monthly,BR0076,026,TX-C003-0000709,2026-11-09,PolicyAdmin,,80725.57,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-779635,Daniel,Dlamini,Whole Life,Pending,2011-04-07,2026-11-30,6783.71,INR,Quarterly,BR0072,009,TX-C003-0000710,2026-10-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-264938,Oliver,Wilson,Credit Life,Active,2013-04-01,2026-11-30,6834.31,INR,Monthly,BR0002,035,TX-C003-0000711,2026-10-09,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-430306,Lucas,Clark,Universal Life,Lapsed,2016-07-07,2026-11-30,7159.16,INR,Quarterly,BR0065,013,TX-C003-0000712,2026-10-25,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-933258,Daniel,Chen,Endowment,Active,2012-04-09,2026-11-30,5528.65,INR,Quarterly,BR0075,012,TX-C003-0000713,2026-11-01,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-616762,Mia,Khan,Credit Life,Lapsed,2023-10-17,2026-11-30,1414.12,INR,Quarterly,BR0145,039,TX-C003-0000714,2026-11-12,BrokerPortal,CLM-C003-000714,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-520984,Mia,Patel,Whole Life,Active,2014-12-23,2026-11-30,2840.18,INR,Monthly,BR0071,019,TX-C003-0000715,2026-11-20,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-145646,Daniel,Pillay,Group Life,Active,2018-08-27,2026-11-30,7149.03,INR,Semi-Annual,BR0122,019,TX-C003-0000716,2026-10-24,LegacyLife,CLM-C003-000716,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-315505,Oliver,Pillay,Universal Life,Active,2019-08-26,2026-11-30,4519.42,INR,Annual,BR0081,037,TX-C003-0000717,2026-10-22,LegacyLife,CLM-C003-000717,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-378780,Daniel,Mokoena,Universal Life,Active,2019-05-13,2026-11-30,4744.43,INR,Monthly,BR0111, 026,TX-C003-0000718,2026-11-17,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-132903,Amara,Chen,Group Life,In Force,2012-07-18,2026-11-30,3555.42,INR,Monthly,BR0065,034,TX-C003-0000719,2026-10-08,PolicyAdmin,,224027.05,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-400033,Ethan,Chen,Term Life,Active,2012-06-22,2026-11-30,6284.79,INR,Quarterly,BR0129,036,TX-C003-0000720,2026-11-12,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-467075,Lucas,Clark,Term Life,Paid Up,2022-06-19,2026-11-30,6509.50,INR,Quarterly,BR0036,037,TX-C003-0000721,2026-11-12,ClientExtract,CLM-C003-000721,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-280078,Mia,Naidoo,Credit Life,Surrendered,2021-07-23,2026-11-30,4424.73,INR,Semi-Annual,BR0032,032,TX-C003-0000722,2026-11-27,ClientExtract,CLM-C003-000722,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-559408,Isla,Singh,Term Life,Paid Up,2011-10-22,2026-11-30,6631.59,INR,Monthly,BR0067,031,TX-C003-0000723,2026-10-27,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-729867,Aarav,Wilson,Group Life,Pending,2010-08-18,2026-11-30,7669.83,INR,Monthly,BR0140,031,TX-C003-0000724,2026-10-27,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-116824,Arjun,Adams,Universal Life,Active,2021-01-14,2026-11-30,5497.37,INR,Semi-Annual,BR0082,023,TX-C003-0000725,2026-11-26,BrokerPortal,,158673.52,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-113277,Arjun,Jones,Endowment,Active,2024-11-07,2026-11-30,2061.99,INR,Quarterly,BR0035,004,TX-C003-0000726,2026-11-20,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-228431,Amara,Patel,Whole Life,Active,2015-05-07,2026-11-30,1658.42,INR,Monthly,BR0013,030,TX-C003-0000727,2026-10-15,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-381210,Aarav,Khan,Whole Life,In Force,2022-02-28,2026-11-30,1659.28,INR,Annual,BR0127,022,TX-C003-0000728,2026-10-28,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-768744,Liam,Dlamini,Whole Life,Active,2014-06-20,2026-11-30,6013.98,INR,Semi-Annual,BR0137,002,TX-C003-0000729,2026-11-20,BrokerPortal,,230988.41,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-110696,Priya,Naidoo,Whole Life,Active,2020-06-27,2026-11-30,8171.45,INR,Annual,BR0107,041,TX-C003-0000730,2026-10-27,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-592302,Daniel,Pillay,Credit Life,Active,2020-02-25,2026-11-30,6977.09,INR,Semi-Annual,BR0108,044,TX-C003-0000731,2026-11-14,LegacyLife,,121171.57,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-539060,Noah,Mokoena,Credit Life,Active,2010-11-28,2026-11-30,5049.36,INR,Semi-Annual,BR0102,017,TX-C003-0000732,2026-11-17,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-275017,Thandi,Brown,Term Life,Active,2019-04-16,2026-11-30,7135.38,INR,Annual,BR0030,028,TX-C003-0000733,2026-10-09,ClientExtract,,154874.44,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-964005,Grace,Khan,Universal Life,In Force,2023-05-17,2026-11-30,1801.39,INR,Monthly,BR0099,045,TX-C003-0000734,2026-10-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-939861,Thandi,Jones,Group Life,Active,2017-02-17,2026-11-30,6709.53,INR,Semi-Annual,BR0148,034,TX-C003-0000735,2026-11-09,BrokerPortal,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-718055,Ethan,Brown,Whole Life,Pending,2025-05-11,2026-11-30,6847.74,INR,Monthly,BR0038,025,TX-C003-0000736,2026-10-24,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-174233,Aarav,Jones,Whole Life,Active,2010-06-14,2026-11-30,966.86,INR,Monthly,BR0129,033,TX-C003-0000737,2026-10-01,PolicyAdmin,CLM-C003-000737,113529.88,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-858272,Zara,Brown,Whole Life,Active,2012-11-17,2026-11-30,6583.58,INR,Annual,BR0107,036,TX-C003-0000738,2026-11-11,PolicyAdmin,CLM-C003-000738,138241.56,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-850248,Amara,Dlamini,Universal Life,Paid Up,2011-09-09,2026-11-30,5101.95,INR,Monthly,BR0018,044,TX-C003-0000739,2026-10-17,PolicyAdmin,,87731.37,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-882132,Lucas,Adams,Term Life,Paid Up,2012-09-20,2026-11-30,1783.08,INR,Monthly,BR0082,011,TX-C003-0000740,2026-10-05,PolicyAdmin,CLM-C003-000740,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-633903,Zara,Patel,Credit Life,Paid Up,2023-07-03,2026-11-30,335.14,INR,Semi-Annual,BR0116,001,TX-C003-0000741,2026-11-28,PolicyAdmin,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-806524,Isla,Clark,Group Life,Active,2013-06-28,2026-11-30,2755.33,INR,Monthly,BR0001,019,TX-C003-0000742,2026-10-06,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-123581,Liam,Dlamini,Whole Life,Active,2020-06-23,2026-11-30,5484.62,INR,Annual,BR0032,038,TX-C003-0000743,2026-11-27,PolicyAdmin,CLM-C003-000743,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-161387,Liam,Patel,Universal Life,Active,2019-07-16,2026-11-30,5141.11,INR,Semi-Annual,BR0066,021,TX-C003-0000744,2026-11-16,BrokerPortal,CLM-C003-000744,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-199360,Mia,Pillay,Term Life,Active,2016-12-24,2026-11-30,4810.36,INR,Annual,BR0075,038,TX-C003-0000745,2026-10-24,BrokerPortal,CLM-C003-000745,126589.57,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-179680,Ethan,Jones,Whole Life,Lapsed,2012-06-23,2026-11-30,6049.19,INR,Semi-Annual,BR0045,006,TX-C003-0000746,2026-10-29,ClientExtract,,82431.47,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-540047,Lucas,Naidoo,Term Life,Active,2010-11-26,2026-11-30,6475.28,INR,Monthly,BR0136,008,TX-C003-0000747,2026-11-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-737868,Grace,Wilson,Endowment,Paid Up,2010-01-26,2026-11-30,4199.09,INR,Quarterly,BR0022,043,TX-C003-0000748,2026-11-29,LegacyLife,CLM-C003-000748,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-251801,Liam,Clark,Whole Life,Surrendered,2010-09-29,2026-11-30,1426.24,INR,Annual,BR0062,004,TX-C003-0000749,2026-10-30,LegacyLife,,238850.66,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-996846,Isla,Brown,Credit Life,Active,2011-11-18,2026-11-30,5092.85,INR,Monthly,BR0134,034,TX-C003-0000750,2026-11-16,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-415660,Mia,Taylor,Endowment,Active,2019-01-29,2026-11-30,1027.89,INR,Monthly,BR0083,013,TX-C003-0000751,2026-10-17,LegacyLife,,95775.00,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-359209,Mia,Martin,Group Life,Paid Up,2023-09-22,2026-11-30,5851.43,INR,Monthly,BR0088,041,TX-C003-0000752,2026-11-17,LegacyLife,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-940679,Oliver,Wilson,Whole Life,Active,2012-05-05,2026-11-30,1710.24,INR,Monthly,BR0128,008,TX-C003-0000753,2026-11-06,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-711559,Aisha,Mokoena,Term Life,Active,2014-10-29,2026-11-30,7270.28,INR,Monthly,BR0099,019,TX-C003-0000754,2026-11-17,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-500974,Daniel,Smith,Group Life,Active,2022-02-10,2026-11-30,8446.96,INR,Annual,BR0021,018,TX-C003-0000755,2026-10-31,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-884469,Isla,Wilson,Endowment,Active,2014-11-18,2026-11-30,4780.40,INR,Monthly,BR0005,038,TX-C003-0000756,2026-10-16,BrokerPortal,CLM-C003-000756,36630.92,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-120355,Aarav,Brown,Universal Life,Active,2012-02-03,2026-11-30,698.01,INR,Monthly,BR0015,042,TX-C003-0000757,2026-11-04,BrokerPortal,CLM-C003-000757,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-777849,Amara,Khan,Endowment,In Force,2018-05-04,2026-11-30,4129.96,INR,Quarterly,BR0046,004,TX-C003-0000758,2026-10-09,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-323482,Aisha,Adams,Endowment,Active,31/13/2024,2026-11-30,4426.42,INR,Quarterly,BR0108,035,TX-C003-0000759,2026-10-27,PolicyAdmin,CLM-C003-000759,24167.68,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-783491,Arjun,Martin,Endowment,Active,2024-11-02,2026-11-30,1741.44,INR,Semi-Annual,BR0040, 007,TX-C003-0000760,2026-10-31,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-309565,Arjun,Smith,Whole Life,Active,2025-01-15,2026-11-30,4988.29,INR,Semi-Annual,BR0133,012,TX-C003-0000761,2026-10-17,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-568954,Lucas,Dlamini,Whole Life,Surrendered,2018-07-09,2026-11-30,7237.75,INR,Monthly,BR0106,022,TX-C003-0000762,2026-11-19,ClientExtract,CLM-C003-000762,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-151007,Zara,Adams,Whole Life,Active,2020-03-22,2026-11-30,7716.57,INR,Semi-Annual,BR0010,036,TX-C003-0000763,2026-10-15,LegacyLife,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-301735,Lucas,Taylor,Credit Life,Pending,2010-12-07,2026-11-30,3473.83,INR,Semi-Annual,BR0018,014,TX-C003-0000764,2026-11-01,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-997809,Thandi,Patel,Endowment,Active,2013-12-24,2026-11-30,2795.79,INR,Semi-Annual,BR0032,014,TX-C003-0000765,2026-10-06,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-297125,Oliver,Adams,Universal Life,Active,2019-12-24,2026-11-30,7807.09,INR,Quarterly,BR0072,007,TX-C003-0000766,2026-11-03,BrokerPortal,,237944.40,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-140549,Thandi,Smith,Universal Life,Lapsed,2020-12-13,2026-11-30,6623.54,INR,Monthly,BR0011,005,TX-C003-0000767,2026-11-03,LegacyLife,,178903.33,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-526969,Isla,Patel,Whole Life,Paid Up,2022-08-19,2026-11-30,5546.05,INR,Monthly,BR0111,009,TX-C003-0000768,2026-11-24,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-546019,Grace,Martin,Endowment,In Force,2024-12-30,2026-11-30,7490.34,INR,Monthly,BR0022,035,TX-C003-0000769,2026-10-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-448152,Isla,Mokoena,Endowment,Active,2023-02-16,2026-11-30,7516.22,INR,Annual,BR0122,028,TX-C003-0000770,2026-11-24,PolicyAdmin,CLM-C003-000770,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-790386,Arjun,Smith,Term Life,Lapsed,2016-04-09,2026-11-30,623.98,INR,Semi-Annual,BR0119,002,TX-C003-0000771,2026-11-20,LegacyLife,,227343.18,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-343258,Ethan,Chen,Credit Life,Active,2024-04-03,2026-11-30,,INR,Monthly,BR0034,042,TX-C003-0000772,2026-10-13,ClientExtract,,10735.18,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-559602,Zara,Jones,Group Life,Active,2011-03-18,2026-11-30,4122.12,INR,Annual,BR0140,037,TX-C003-0000773,2026-11-11,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-208363,Oliver,Patel,Endowment,In Force,2023-06-18,2026-11-30,3322.88,INR,Semi-Annual,BR0124,029,TX-C003-0000774,2026-11-03,ClientExtract,,186637.78,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-693108,Zara,Brown,Group Life,Lapsed,2010-02-25,2026-11-30,6729.68,INR,Annual,BR0123,023,TX-C003-0000775,2026-10-22,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-338129,Aisha,Clark,Group Life,Active,24/04/2015,2026-11-30,1225.77,INR,Semi-Annual,BR0058,004,TX-C003-0000776,2026-11-22,PolicyAdmin,,37430.45,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-381978,Thandi,Taylor,Term Life,Pending,2025-02-21,2026-11-30,,INR,Monthly,BR0047,002,TX-C003-0000777,2026-11-11,PolicyAdmin,CLM-C003-000777,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-880418,Liam,Jones,Group Life,Lapsed,2011-04-04,2026-11-30,6598.70,INR,Annual,BR0066,041,TX-C003-0000778,2026-11-15,ClientExtract,CLM-C003-000778,202530.31,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-507794,Ethan,Wilson,Universal Life,Active,2016-11-08,2026-11-30,561.63,INR,Semi-Annual,BR0091,026,TX-C003-0000779,2026-11-30,BrokerPortal,,217715.96,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-215625,Daniel,Clark,Whole Life,Active,2012-05-12,2026-11-30,2339.00,INR,Quarterly,BR0036,013,TX-C003-0000780,2026-10-13,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-147104,Daniel,Adams,Group Life,Surrendered,2019-09-12,2026-11-30,6062.46,INR,Semi-Annual,BR0056,002,TX-C003-0000781,2026-10-27,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-515066,Grace,Martin,Endowment,Active,2024-07-24,2026-11-30,3145.68,INR,Semi-Annual,BR0121,042,TX-C003-0000782,2026-10-19,PolicyAdmin,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-352897,Oliver,Clark,Universal Life,Lapsed,2015-04-25,2026-11-30,4530.49,INR,Semi-Annual,BR0141,012,TX-C003-0000783,2026-11-06,BrokerPortal,CLM-C003-000783,204971.55,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-740534,Daniel,Dlamini,Group Life,Active,2010-04-21,2026-11-30,3273.96,INR,Quarterly,BR0093,026,TX-C003-0000784,2026-11-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-355125,Noah,Brown,Credit Life,Active,2024-06-25,2026-11-30,7479.76,INR,Monthly,BR0055,031,TX-C003-0000785,2026-11-11,BrokerPortal,,3529.28,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-838751,Thandi,Brown,Universal Life,Active,2015-04-26,2026-11-30,2226.81,INR,Monthly,BR0079,015,TX-C003-0000786,2026-11-18,ClientExtract,CLM-C003-000786,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-677388,Amara,Martin,Group Life,Paid Up,2020-12-20,2026-11-30,3938.74,INR,Monthly,BR0080,021,TX-C003-0000787,2026-10-02,PolicyAdmin,CLM-C003-000787,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-786862,Aarav,Wilson,Whole Life,Pending,2010-12-25,2026-11-30,2367.92,INR,Semi-Annual,BR0018,012,TX-C003-0000788,2026-10-03,BrokerPortal,CLM-C003-000788,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-934146,Zara,Jones,Endowment,Active,2018-11-25,2026-11-30,7165.15,INR,Semi-Annual,BR0057,037,TX-C003-0000789,2026-10-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-944527,Ethan,Dlamini,Universal Life,Active,2013-01-16,2026-11-30,6917.39,INR,Monthly,BR0140,004,TX-C003-0000790,2026-10-24,LegacyLife,,246427.15,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-668881,Priya,Wilson,Credit Life,Active,2024-01-06,2026-11-30,5192.58,INR,Quarterly,BR0028,044,TX-C003-0000791,2026-11-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-466144,Noah,Brown,Whole Life,Pending,2020-02-14,2026-11-30,410.99,INR,Monthly,BR0101,027,TX-C003-0000792,2026-11-11,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-136642,Ethan,Naidoo,Whole Life,In Force,2022-10-14,2026-11-30,8172.05,INR,Annual,BR0089,029,TX-C003-0000793,2026-11-24,PolicyAdmin,,21563.16,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-764757,Lucas,Singh,Credit Life,Active,2010-09-21,2026-11-30,5677.91,INR,Semi-Annual,BR0108,006,TX-C003-0000794,2026-11-24,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-461889,Thandi,Brown,Endowment,In Force,2018-08-13,2026-11-30,3985.96,INR,Annual,BR0129,038,TX-C003-0000795,2026-10-22,ClientExtract,CLM-C003-000795,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-986007,Isla,Pillay,Group Life,Active,2014-12-07,2026-11-30,2056.30,INR,Quarterly,BR0143,039,TX-C003-0000796,2026-10-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-606285,Noah,Taylor,Whole Life,Active,2025-06-13,2026-11-30,7773.62,INR,Semi-Annual,BR0085, 018,TX-C003-0000797,2026-11-30,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-538795,Priya,Jones,Endowment,Active,2018-09-15,2026-11-30,3191.03,INR,Quarterly,BR0022,012,TX-C003-0000798,2026-10-27,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-815715,Zara,Mokoena,Group Life,In Force,2025-05-06,2026-11-30,1115.67,INR,Semi-Annual,BR0019,029,TX-C003-0000799,2026-10-10,PolicyAdmin,,204201.95,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-372570,Grace,Patel,Universal Life,Active,2025-01-07,2026-11-30,2024.76,INR,Semi-Annual,BR0002,008,TX-C003-0000800,2026-10-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-543997,Grace,Brown,Term Life,Active,2023-11-27,2026-11-30,2753.89,INR,Monthly,BR0051,012,TX-C003-0000801,2026-11-03,ClientExtract,CLM-C003-000801,225547.64,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-179795,Daniel,Taylor,Endowment,Pending,2013-10-07,2026-11-30,6844.25,INR,Semi-Annual,BR0035,015,TX-C003-0000802,2026-11-19,LegacyLife,CLM-C003-000802,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-691436,Arjun,Adams,Group Life,Active,2020-05-30,2026-11-30,7701.32,INR,Semi-Annual,BR0052,007,TX-C003-0000803,2026-10-06,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-727433,Ethan,Mokoena,Whole Life,Active,2014-05-21,2026-11-30,1376.69,INR,Semi-Annual,BR0056,009,TX-C003-0000804,2026-11-01,PolicyAdmin,,183004.74,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-870298,Daniel,Smith,Credit Life,Lapsed,2020-07-12,2026-11-30,7309.47,INR,Annual,BR0086,045,TX-C003-0000805,2026-11-28,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-274862,Isla,Naidoo,Endowment,Active,2010-02-11,2026-11-30,4656.65,INR,Annual,BR0012,014,TX-C003-0000806,2026-10-03,LegacyLife,,219967.68,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-722293,Ethan,Pillay,Credit Life,Active,2013-10-27,2026-11-30,1922.82,INR,Quarterly,BR0093,026,TX-C003-0000807,2026-10-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-677416,Aisha,Khan,Endowment,Lapsed,2010-06-10,2026-11-30,4935.31,INR,Monthly,BR0139,019,TX-C003-0000808,2026-10-11,BrokerPortal,CLM-C003-000808,228437.96,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-370124,Oliver,Wilson,Credit Life,Active,2012-09-27,2026-11-30,3707.78,INR,Semi-Annual,BR0061,044,TX-C003-0000809,2026-11-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-314578,Aarav,Clark,Endowment,Paid Up,2017-06-13,2026-11-30,7316.61,INR,Quarterly,BR0034,039,TX-C003-0000810,2026-10-11,ClientExtract,CLM-C003-000810,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-124228,Priya,Adams,Whole Life,Active,2023-12-25,2026-11-30,2450.94,INR,Semi-Annual,BR0108,004,TX-C003-0000811,2026-11-01,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-919208,Thandi,Singh,Term Life,Active,2016-02-04,2026-11-30,2380.31,INR,Monthly,BR0106,021,TX-C003-0000812,2026-10-24,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-502560,Arjun,Martin,Term Life,Actve,2020-02-25,2026-11-30,7875.53,INR,Semi-Annual,BR0112,031,TX-C003-0000813,2026-11-29,LegacyLife,CLM-C003-000813,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-908075,Ethan,Taylor,Endowment,Surrendered,2014-05-03,2026-11-30,5585.59,INR,Semi-Annual,BR0022,029,TX-C003-0000814,2026-11-13,BrokerPortal,CLM-C003-000814,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-597937,Oliver,Clark,Endowment,Surrendered,2024-12-12,2026-11-30,5859.04,INR,Annual,BR0012,014,TX-C003-0000815,2026-11-07,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-261583,Mia,Martin,Group Life,Active,2012-04-02,2026-11-30,,INR,Semi-Annual,BR0062,002,TX-C003-0000816,2026-10-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-644975,Daniel,Martin,Whole Life,Active,2014-12-04,2026-11-30,6898.14,INR,Annual,BR0082,014,TX-C003-0000817,2026-10-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-358865,Grace,Wilson,Universal Life,In Force,2012-08-22,2026-11-30,2097.87,INR,Quarterly,BR0019,001,TX-C003-0000818,2026-11-19,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-235643,Mia,Wilson,Group Life,Lapsed,2018-06-01,2026-11-30,4474.11,INR,Semi-Annual,BR0049,038,TX-C003-0000819,2026-11-17,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-893537,Priya,Jones,Whole Life,Active,2025-05-19,2026-11-30,7260.81,INR,Quarterly,BR0132,010,TX-C003-0000820,2026-11-07,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-148638,Aarav,Pillay,Universal Life,Pending,2016-08-16,2026-11-30,5569.72,INR,Monthly,BR0024,017,TX-C003-0000821,2026-10-28,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-273541,Aarav,Naidoo,Universal Life,Pending,2013-12-06,2026-11-30,2833.87,INR,Quarterly,BR0043,039,TX-C003-0000822,2026-10-07,ClientExtract,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-738336,Lucas,Martin,Group Life,Active,2013-06-26,2026-11-30,7549.02,INR,Monthly,BR0023,022,TX-C003-0000823,2026-10-22,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-113412,Priya,Jones,Whole Life,Lapsed,2011-04-29,2026-11-30,3343.56,INR,Monthly,BR0112,003,TX-C003-0000824,2026-11-09,LegacyLife,,57606.30,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-853573,Ethan,Pillay,Group Life,Active,2023-09-08,2026-11-30,6340.30,INR,Semi-Annual,BR0102,032,TX-C003-0000825,2026-11-09,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-174418,Mia,Brown,Term Life,Active,2015-10-14,2026-11-30,935.98,INR,Semi-Annual,BR0083,021,TX-C003-0000826,2026-11-30,PolicyAdmin,,121628.25,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-202427,Zara,Dlamini,Group Life,Active,2025-02-27,2026-11-30,5717.48,INR,Quarterly,BR0150,008,TX-C003-0000827,2026-10-28,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-715453,Daniel,Smith,Credit Life,Active,2012-01-23,2026-11-30,4525.21,INR,Semi-Annual,BR0015,027,TX-C003-0000828,2026-11-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-462906,Lucas,Dlamini,Credit Life,Lapsed,2017-12-10,2026-11-30,811.64,INR,Monthly,BR0018,015,TX-C003-0000829,2026-11-24,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-287276,Aisha,Khan,Term Life,Active,2016-07-15,2026-11-30,2220.39,INR,Quarterly,BR0043,002,TX-C003-0000830,2026-10-09,ClientExtract,,178863.04,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-334519,Aarav,Mokoena,Endowment,Active,2023-10-22,2026-11-30,3211.07,INR,Semi-Annual,BR0118,038,TX-C003-0000831,2026-11-11,BrokerPortal,CLM-C003-000831,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-480477,Aisha,Pillay,Universal Life,Active,2021-01-12,2026-11-30,348.10,INR,Quarterly,BR0127,035,TX-C003-0000832,2026-11-12,PolicyAdmin,CLM-C003-000832,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-752560,Lucas,Martin,Term Life,Active,2013-05-09,2026-11-30,3090.58,INR,Quarterly,BR0029,042,TX-C003-0000833,2026-11-23,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-347072,Mia,Pillay,Whole Life,Lapsed,2024-07-26,2026-11-30,7829.49,INR,Quarterly,BR0126,002,TX-C003-0000834,2026-10-31,ClientExtract,,104979.90,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-504559,Mia,Patel,Whole Life,Active,2016-10-27,2026-11-30,260.09,INR,Semi-Annual,BR0027,001,TX-C003-0000835,2026-11-23,PolicyAdmin,CLM-C003-000835,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-656203,Daniel,Wilson,Term Life,Lapsed,2020-04-24,2026-11-30,4355.78,INR,Semi-Annual,BR0014,023,TX-C003-0000836,2026-11-27,ClientExtract,,206976.26,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-448036,Ethan,Martin,Group Life,Paid Up,2025-08-18,2026-11-30,968.45,INR,Monthly,BR0029,021,TX-C003-0000837,2026-10-14,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-944921,Amara,Dlamini,Credit Life,Active,2016-03-22,2026-11-30,8192.36,INR,Monthly,BR0144,009,TX-C003-0000838,2026-10-14,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-621711,Arjun,Patel,Group Life,Active,2012-09-24,2026-11-30,2061.29,INR,Annual,BR0043,025,TX-C003-0000839,2026-10-05,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-304423,Isla,Naidoo,Universal Life,Lapsed,2016-04-22,2026-11-30,4662.12,INR,Annual,BR0013,023,TX-C003-0000840,2026-11-02,LegacyLife,,212992.63,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-845576,Isla,Naidoo,Group Life,Paid Up,2017-01-29,2026-11-30,5804.40,INR,Annual,BR0138,024,TX-C003-0000841,2026-10-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-965835,Grace,Smith,Credit Life,Lapsed,2016-11-10,2026-11-30,3666.07,INR,Semi-Annual,BR0018,039,TX-C003-0000842,2026-11-20,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-965005,Aisha,Smith,Universal Life,Active,2022-01-16,2026-11-30,4747.05,INR,Quarterly,BR0125,020,TX-C003-0000843,2026-11-10,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-127585,Grace,Pillay,Group Life,Pending,2017-02-04,2026-11-30,6377.73,INR,Annual,BR0051,011,TX-C003-0000844,2026-11-19,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-852029,Amara,Taylor,Group Life,Lapsed,2011-10-26,2026-11-30,4561.77,INR,Semi-Annual,BR0041,014,TX-C003-0000845,2026-11-17,BrokerPortal,CLM-C003-000845,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-863853,Noah,Mokoena,Group Life,Active,2021-08-18,2026-11-30,2243.87,INR,Monthly,BR0110,010,TX-C003-0000846,2026-11-02,PolicyAdmin,,86740.08,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-476894,Daniel,Mokoena,Universal Life,Active,2019-04-14,2026-11-30,6705.95,INR,Semi-Annual,BR0137,045,TX-C003-0000847,2026-10-06,PolicyAdmin,CLM-C003-000847,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-833927,Isla,Chen,Whole Life,Active,2020-07-29,2026-11-30,6074.73,INR,Quarterly,BR0144,003,TX-C003-0000848,2026-11-07,ClientExtract,CLM-C003-000848,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-904650,Amara,Brown,Group Life,Active,2021-06-18,2026-11-30,7871.48,INR,Annual,BR0086,032,TX-C003-0000849,2026-10-06,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-435709,Aarav,Brown,Group Life,Paid Up,2016-09-21,2026-11-30,7682.95,INR,Monthly,BR0054,017,TX-C003-0000850,2026-10-08,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-112228,Liam,Khan,Term Life,In Force,01/08/2016,2026-11-30,2977.08,INR,Quarterly,BR0030,012,TX-C003-0000851,2026-10-03,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-675264,Isla,Brown,Universal Life,Paid Up,2015-12-08,2026-11-30,7231.04,INR,Semi-Annual,BR0038,036,TX-C003-0000852,2026-10-30,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-843646,Zara,Pillay,Credit Life,Pending,2011-11-12,2026-11-30,5492.01,INR,Annual,BR0047,045,TX-C003-0000853,2026-10-31,BrokerPortal,CLM-C003-000853,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-949558,Arjun,Dlamini,Credit Life,Active,2013-05-29,2026-11-30,6147.22,INR,Quarterly,BR0019,038,TX-C003-0000854,2026-11-15,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-897432,Grace,Jones,Credit Life,Pending,2017-07-10,2026-11-30,3358.96,INR,Annual,BR0003,027,TX-C003-0000855,2026-11-20,BrokerPortal,CLM-C003-000855,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-771213,Amara,Taylor,Whole Life,In Force,2023-11-06,2026-11-30,8249.89,INR,Annual,BR0053,025,TX-C003-0000856,2026-11-07,PolicyAdmin,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-702223,Thandi,Brown,Group Life,Active,2013-11-29,2026-11-30,6511.76,INR,Annual,BR0047,018,TX-C003-0000857,2026-10-25,BrokerPortal,,200507.13,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-718200,Aisha,Dlamini,Group Life,Active,31/13/2024,2026-11-30,769.66,INR,Semi-Annual,BR0037,003,TX-C003-0000858,2026-10-21,BrokerPortal,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-368440,Ethan,Singh,Universal Life,Pending,2021-07-09,2026-11-30,1551.43,INR,Semi-Annual,BR0051,014,TX-C003-0000859,2026-11-01,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-248804,Noah,Chen,Whole Life,Active,2025-12-28,2026-11-30,452.89,INR,Annual,BR0084,032,TX-C003-0000860,2026-10-25,LegacyLife,,118418.74,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-759508,Liam,Singh,Endowment,Surrendered,2016-11-30,2026-11-30,5404.49,INR,Annual,BR0147,009,TX-C003-0000861,2026-11-03,LegacyLife,CLM-C003-000861,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-423290,Priya,Adams,Group Life,In Force,2023-11-22,2026-11-30,6992.40,INR,Monthly,BR0022,033,TX-C003-0000862,2026-11-28,ClientExtract,CLM-C003-000862,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-566511,Isla,Taylor,Credit Life,Active,31/13/2024,2026-11-30,1360.67,INR,Semi-Annual,BR0133,039,TX-C003-0000863,2026-11-17,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-668068,Aarav,Wilson,Universal Life,Active,2014-01-31,2026-11-30,1329.57,INR,Semi-Annual,BR0147,021,TX-C003-0000864,2026-11-17,ClientExtract,,108546.36,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-532770,Noah,Taylor,Term Life,Active,2012-02-04,2026-11-30,5467.81,INR,Monthly,BR0065,003,TX-C003-0000865,2026-11-11,ClientExtract,CLM-C003-000865,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-161027,Thandi,Naidoo,Whole Life,Paid Up,2012-01-17,2026-11-30,5665.40,INR,Semi-Annual,BR0027,015,TX-C003-0000866,2026-10-19,LegacyLife,,143899.83,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-441690,Ethan,Dlamini,Credit Life,Active,2019-07-14,2026-11-30,3556.62,INR,Monthly,BR0024,020,TX-C003-0000867,2026-10-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-805496,Lucas,Singh,Endowment,Active,2025-01-31,2026-11-30,3778.56,INR,Quarterly,BR0105,021,TX-C003-0000868,2026-10-27,PolicyAdmin,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-525698,Daniel,Khan,Endowment,Pending,2021-09-20,2026-11-30,6003.85,INR,Monthly,BR0007,029,TX-C003-0000869,2026-11-12,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-120699,Oliver,Chen,Whole Life,Active,2013-03-01,2026-11-30,294.29,INR,Quarterly,BR0142,028,TX-C003-0000870,2026-11-14,BrokerPortal,,77224.46,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-870006,Aisha,Pillay,Credit Life,Active,2012-08-05,2026-11-30,5560.10,INR,Quarterly,BR0065,017,TX-C003-0000871,2026-10-25,PolicyAdmin,CLM-C003-000871,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-917245,Zara,Jones,Term Life,Active,2010-06-23,2026-11-30,"INR 5,950.10",INR,Monthly,BR0034,019,TX-C003-0000872,2026-11-18,BrokerPortal,,25810.46,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-731631,Thandi,Jones,Endowment,Active,2017-05-24,2026-11-30,917.79,INR,Annual,BR0132,011,TX-C003-0000873,2026-11-03,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-351082,Ethan,Adams,Universal Life,Active,2022-01-16,2026-11-30,5109.84,INR,Monthly,BR0143,045,TX-C003-0000874,2026-10-08,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-720304,Arjun,Chen,Universal Life,Paid Up,2024-05-06,2026-11-30,5389.20,INR,Semi-Annual,BR0082,016,TX-C003-0000875,2026-10-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-282211,Arjun,Naidoo,Universal Life,Active,2024-10-21,2026-11-30,,INR,Quarterly,BR0128,001,TX-C003-0000876,2026-11-25,PolicyAdmin,CLM-C003-000876,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-168693,Daniel,Khan,Endowment,Active,2013-03-04,2026-11-30,3678.80,INR,Semi-Annual,BR0083,031,TX-C003-0000877,2026-11-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-711036,Mia,Pillay,Term Life,Active,2025-10-18,2026-11-30,2717.59,INR,Quarterly,BR0002,006,TX-C003-0000878,2026-11-07,ClientExtract,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-656582,Liam,Brown,Universal Life,In Force,2013-12-08,2026-11-30,3319.47,INR,Quarterly,BR0100,029,TX-C003-0000879,2026-10-09,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-730686,Daniel,Mokoena,Endowment,Active,2016-08-21,2026-11-30,4652.91,INR,Annual,BR0057,027,TX-C003-0000880,2026-10-10,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-581719,Arjun,Naidoo,Term Life,Surrendered,2013-06-07,2026-11-30,5681.07,INR,Annual,BR0050,043,,2026-11-24,BrokerPortal,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-906254,Priya,Martin,Universal Life,Active,2010-08-04,2026-11-30,,INR,Quarterly,BR0041,011,TX-C003-0000882,2026-11-03,BrokerPortal,CLM-C003-000882,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-383333,Oliver,Taylor,Whole Life,Lapsed,2011-09-10,2026-11-30,306.95,INR,Semi-Annual,BR0011,030,TX-C003-0000883,2026-11-14,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-482397,Priya,Singh,Endowment,Active,2021-04-03,2026-11-30,6166.72,INR,Semi-Annual,BR0012,029,TX-C003-0000884,2026-10-22,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-347907,Grace,Dlamini,Universal Life,Active,2020-02-05,2026-11-30,6556.20,INR,Monthly,BR0099,014,TX-C003-0000885,2026-11-11,LegacyLife,,161809.34,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-735179,Ethan,Taylor,Credit Life,Active,2021-05-20,2026-11-30,7792.26,INR,Monthly,BR0130,018,TX-C003-0000886,2026-11-06,BrokerPortal,CLM-C003-000886,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-298136,Ethan,Chen,Group Life,Active,2010-10-21,2026-11-30,4133.44,INR,Quarterly,BR0031,022,TX-C003-0000887,2026-11-29,BrokerPortal,CLM-C003-000887,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-930549,Grace,Chen,Whole Life,Active,2025-02-27,2026-11-30,7666.08,INR,Semi-Annual,BR0016,040,TX-C003-0000888,2026-11-04,LegacyLife,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-971599,Grace,Patel,Term Life,Paid Up,2020-06-05,2026-11-30,8160.67,INR,Annual,BR0104,023,TX-C003-0000889,2026-10-22,LegacyLife,CLM-C003-000889,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-409990,Priya,Adams,Whole Life,Active,2010-10-21,2026-11-30,6519.53,INR,Quarterly,BR0080,044,TX-C003-0000890,2026-10-18,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-696381,Aarav,Khan,Universal Life,Lapsed,2020-04-15,2026-11-30,1868.51,INR,Semi-Annual,BR0078,038,TX-C003-0000891,2026-11-21,PolicyAdmin,,67006.61,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-744495,Ethan,Pillay,Credit Life,Active,2014-05-31,2026-11-30,7307.75,INR,Semi-Annual,BR0031,019,TX-C003-0000892,2026-10-26,LegacyLife,CLM-C003-000892,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-512218,Mia,Adams,Group Life,Active,2018-08-19,2026-11-30,990.92,INR,Annual,BR0070,005,TX-C003-0000893,2026-11-24,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-753010,Priya,Singh,Endowment,Active,2025-06-07,2026-11-30,653.06,INR,Quarterly,BR0108,010,TX-C003-0000894,2026-10-31,LegacyLife,CLM-C003-000894,161175.24,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-549384,Isla,Khan,Group Life,Pending,2013-09-28,2026-11-30,4571.68,INR,Quarterly,BR0057,037,TX-C003-0000895,2026-11-05,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-413161,Arjun,Clark,Endowment,Active,2018-12-14,2026-11-30,5602.94,INR,Semi-Annual,BR0106,009,TX-C003-0000896,2026-10-18,LegacyLife,,135485.32,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-963938,Mia,Chen,Credit Life,Active,2017-03-13,2026-11-30,4391.21,INR,Annual,BR0059,006,TX-C003-0000897,2026-10-18,BrokerPortal,CLM-C003-000897,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-636060,Liam,Naidoo,Endowment,Active,2013-10-23,2026-11-30,1067.31,INR,Semi-Annual,BR0116,008,TX-C003-0000898,2026-10-18,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-536563,Oliver,Jones,Credit Life,Active,2019-09-28,2026-11-30,6636.72,INR,Quarterly,BR0134,033,TX-C003-0000899,2026-11-23,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-871020,Amara,Dlamini,Term Life,Active,2012-03-29,2026-11-30,5516.52,INR,Annual,BR0110,006,TX-C003-0000900,2026-10-21,BrokerPortal,,6459.03,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-758780,Noah,Khan,Group Life,Active,2013-08-12,2026-11-30,628.87,INR,Annual,BR0145,004,TX-C003-0000901,2026-10-28,BrokerPortal,CLM-C003-000901,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-863789,Mia,Wilson,Endowment,Pending,02/12/2016,2026-11-30,2811.34,INR,Semi-Annual,BR0113,018,TX-C003-0000902,2026-10-16,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-601446,Grace,Brown,Group Life,Active,2019-03-23,2026-11-30,6812.08,INR,Semi-Annual,BR0033,035,TX-C003-0000903,2026-10-04,LegacyLife,,53948.04,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-949693,Amara,Smith,Whole Life,Paid Up,2020-01-10,2026-11-30,408.58,INR,Monthly,BR0047,020,TX-C003-0000904,2026-10-11,LegacyLife,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-295859,Isla,Taylor,Whole Life,Pending,2011-06-27,2026-11-30,6120.68,INR,Quarterly,BR0148,014,TX-C003-0000905,2026-10-30,ClientExtract,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-305557,Liam,Khan,Whole Life,Pending,2022-10-06,2026-11-30,4780.90,INR,Monthly,BR0002,038,TX-C003-0000906,2026-10-13,PolicyAdmin,,167371.22,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-180459,Daniel,Brown,Term Life,Active,2024-11-04,2026-11-30,6922.71,INR,Quarterly,BR0090,044,TX-C003-0000907,2026-10-19,PolicyAdmin,,192977.05,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-176624,Zara,Mokoena,Credit Life,Pending,2019-07-01,2026-11-30,4096.93,INR,Quarterly,BR0052,040,TX-C003-0000908,2026-11-29,PolicyAdmin,,204351.17,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-732218,Lucas,Dlamini,Term Life,Lapsed,2018-06-07,2026-11-30,1230.72,INR,Quarterly,BR0150,028,TX-C003-0000909,2026-10-23,PolicyAdmin,CLM-C003-000909,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-106501,Aarav,Khan,Whole Life,Surrendered,2017-04-27,2026-11-30,1728.90,INR,Quarterly,BR0005,002,TX-C003-0000910,2026-11-04,LegacyLife,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-534452,Oliver,Clark,Term Life,Actve,2019-10-04,2026-11-30,1261.05,INR,Monthly,BR0095,028,TX-C003-0000911,2026-11-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-543819,Noah,Singh,Universal Life,Active,2013-12-15,2026-11-30,5462.56,INR,Annual,BR0112,029,TX-C003-0000912,2026-10-04,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-926083,Arjun,Clark,Group Life,In Force,2017-07-28,2026-11-30,7010.32,INR,Monthly,BR0015,018,TX-C003-0000913,2026-10-24,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-926127,Mia,Adams,Endowment,Active,2011-04-06,2026-11-30,5714.26,INR,Semi-Annual,BR0028,016,TX-C003-0000914,2026-11-15,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-603865,Mia,Taylor,Universal Life,Active,2023-07-08,2026-11-30,3955.20,INR,Quarterly,BR0039,004,TX-C003-0000915,2026-11-24,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-132546,Arjun,Martin,Whole Life,Active,2010-11-04,2026-11-30,2718.92,INR,Quarterly,BR0073,036,TX-C003-0000916,2026-11-12,LegacyLife,,123308.80,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-791183,Daniel,Brown,Term Life,Active,2025-10-12,2026-11-30,6946.21,INR,Monthly,BR0137,017,TX-C003-0000917,2026-11-09,LegacyLife,CLM-C003-000917,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-902058,Isla,Clark,Credit Life,Active,2017-03-31,2026-11-30,6274.62,INR,Monthly,BR0003,017,TX-C003-0000918,2026-10-01,ClientExtract,CLM-C003-000918,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-695412,Isla,Patel,Universal Life,Active,2010-05-30,2026-11-30,5391.71,INR,Annual,BR0073,043,TX-C003-0000919,2026-10-30,BrokerPortal,,115272.76,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-560693,Ethan,Khan,Group Life,Active,2017-02-08,2026-11-30,4768.04,INR,Quarterly,BR0101,002,TX-C003-0000920,2026-11-17,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-462207,Noah,Taylor,Endowment,Active,2016-02-08,2026-11-30,6493.60,INR,Semi-Annual,BR0034,033,TX-C003-0000921,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-259846,Zara,Naidoo,Term Life,Pending,2018-10-14,2026-11-30,612.00,INR,Quarterly,BR0108,023,TX-C003-0000922,2026-10-10,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-511491,Zara,Khan,Endowment,Active,2012-05-31,2026-11-30,681.17,INR,Semi-Annual,BR0117,001,TX-C003-0000923,2026-11-25,LegacyLife,CLM-C003-000923,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-265564,Ethan,Brown,Group Life,Active,2011-05-11,2026-11-30,929.50,INR,Quarterly,BR0134,045,TX-C003-0000924,2026-11-23,ClientExtract,,189771.00,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-877929,Isla,Smith,Term Life,Active,2021-12-15,2026-11-30,685.83,INR,Annual,BR0141,045,TX-C003-0000925,2026-11-21,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-352900,Zara,Patel,Credit Life,In Force,2012-09-29,2026-11-30,1266.24,INR,Semi-Annual,BR0008,010,TX-C003-0000926,2026-10-21,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-897711,Aarav,Naidoo,Endowment,Paid Up,2019-07-28,2026-11-30,4582.51,INR,Semi-Annual,BR0105,034,TX-C003-0000927,2026-11-14,ClientExtract,CLM-C003-000927,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-948568,Thandi,Adams,Term Life,Surrendered,2025-06-29,2026-11-30,5398.15,INR,Annual,BR0088,013,TX-C003-0000928,2026-10-30,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-100489,Aarav,Martin,Endowment,Lapsed,2017-07-05,2026-11-30,1341.19,INR,Quarterly,BR0129,039,TX-C003-0000929,2026-10-21,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-379431,Ethan,Khan,Credit Life,Active,2014-05-06,2026-11-30,6376.63,INR,Quarterly,BR0138,016,TX-C003-0000930,2026-11-11,PolicyAdmin,,66957.88,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-292603,Lucas,Khan,Group Life,Lapsed,2022-10-04,2026-11-30,1361.31,INR,Annual,BR0101,014,TX-C003-0000931,2026-10-02,BrokerPortal,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-157908,Amara,Adams,Endowment,Active,2013-10-06,2026-11-30,,INR,Quarterly,BR0024,035,TX-C003-0000932,2026-10-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-955368,Aisha,Jones,Credit Life,Active,2013-10-24,2026-11-30,8455.58,INR,Annual,BR0025,037,TX-C003-0000933,2026-11-11,PolicyAdmin,,103451.40,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-891087,Mia,Dlamini,Group Life,Pending,2011-08-18,2026-11-30,1259.88,INR,Monthly,BR0081,032,TX-C003-0000934,2026-10-06,BrokerPortal,CLM-C003-000934,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-253865,Priya,Adams,Group Life,Paid Up,2019-11-06,2026-11-30,2965.57,INR,Monthly,BR0029,040,TX-C003-0000935,2026-11-08,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-196839,Daniel,Dlamini,Endowment,Active,2016-11-14,2026-11-30,2005.67,INR,Monthly,BR0034, 029,TX-C003-0000936,2026-10-03,ClientExtract,CLM-C003-000936,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-485174,Aisha,Patel,Credit Life,Active,2025-09-11,2026-11-30,545.18,INR,Annual,BR0121,018,TX-C003-0000937,2026-11-26,LegacyLife,CLM-C003-000937,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-122733,Liam,Chen,Group Life,Active,2020-09-16,2026-11-30,3277.22,INR,Quarterly,BR0098,016,TX-C003-0000938,2026-10-16,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-775157,Arjun,,Credit Life,Paid Up,2016-09-09,2026-11-30,327.30,INR,Annual,BR0131,009,TX-C003-0000939,2026-10-02,PolicyAdmin,CLM-C003-000939,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-172911,Mia,Pillay,Credit Life,Active,2024-05-20,2026-11-30,2819.46,INR,Quarterly,BR0109,039,TX-C003-0000940,2026-10-12,BrokerPortal,,18051.03,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-482276,Noah,Adams,Group Life,Active,2019-11-03,2026-11-30,7875.22,INR,Monthly,BR0050,019,TX-C003-0000941,2026-10-13,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-460847,Grace,Wilson,Term Life,Surrendered,2018-04-14,2026-11-30,6822.61,INR,Semi-Annual,BR0130,016,TX-C003-0000942,2026-10-13,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-391812,Mia,Dlamini,Group Life,Paid Up,2014-11-21,2026-11-30,3149.70,INR,Monthly,BR0008,011,TX-C003-0000943,2026-11-17,ClientExtract,,126008.51,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-400138,Lucas,Adams,Endowment,Surrendered,2021-08-09,2026-11-30,6224.61,INR,Semi-Annual,BR0116,021,TX-C003-0000944,2026-10-20,PolicyAdmin,CLM-C003-000944,19708.84,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-540447,Noah,Clark,Group Life,Pending,2013-03-26,2026-11-30,5137.15,INR,Monthly,BR0123,003,TX-C003-0000945,2026-11-21,PolicyAdmin,CLM-C003-000945,140107.81,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-986585,Mia,Jones,Universal Life,Active,2019-03-26,2026-11-30,6144.51,INR,Quarterly,BR0051,017,TX-C003-0000946,2026-11-23,PolicyAdmin,,191385.33,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-399611,Aisha,Dlamini,Group Life,Active,2025-04-18,2026-11-30,2779.16,INR,Annual,BR0098, 018,TX-C003-0000947,2026-11-03,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-483053,Lucas,Brown,Group Life,Pending,2017-12-26,2026-11-30,8182.08,INR,Semi-Annual,BR0092,033,TX-C003-0000948,2026-11-20,ClientExtract,,64210.62,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-371886,Amara,Naidoo,Term Life,Active,2023-12-26,2026-11-30,1187.43,INR,Monthly,BR0030,018,TX-C003-0000949,2026-11-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-415293,Mia,Jones,Whole Life,Active,2019-03-10,2026-11-30,3746.04,INR,Quarterly,BR0048,005,TX-C003-0000950,2026-10-06,PolicyAdmin,CLM-C003-000950,102299.76,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-539646,Amara,Dlamini,Universal Life,In Force,2021-01-11,2026-11-30,732.88,INR,Quarterly,BR0150, 029,TX-C003-0000951,2026-10-16,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-451970,Priya,Martin,Endowment,Active,2017-10-17,2026-11-30,2902.24,INR,Semi-Annual,BR0112,041,TX-C003-0000952,2026-10-11,BrokerPortal,CLM-C003-000952,53736.22,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-383467,Amara,Clark,Group Life,Active,2015-11-02,2026-11-30,7476.79,INR,Monthly,BR0111,021,TX-C003-0000953,2026-11-11,BrokerPortal,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-554289,Aarav,Jones,Universal Life,Lapsed,2011-05-18,2026-11-30,3721.37,INR,Semi-Annual,BR0053,024,TX-C003-0000954,2026-11-11,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-878144,Oliver,Patel,Term Life,Pending,2012-02-20,2026-11-30,8198.19,INR,Quarterly,BR0018,011,TX-C003-0000955,2026-11-06,LegacyLife,CLM-C003-000955,236375.93,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-427041,Thandi,Dlamini,Group Life,Paid Up,2021-05-29,2026-11-30,1910.38,INR,Monthly,BR0119,026,TX-C003-0000956,2026-11-08,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-271650,Arjun,Clark,Term Life,Active,2018-04-17,2026-11-30,5440.34,INR,Semi-Annual,BR0130,044,TX-C003-0000957,2026-10-07,PolicyAdmin,,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-290234,Thandi,Dlamini,Universal Life,Active,2013-07-29,2026-11-30,1889.85,INR,Quarterly,BR0034,034,TX-C003-0000958,2026-10-07,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-779109,Aisha,Brown,Endowment,Active,2022-06-20,2026-11-30,5588.24,INR,Semi-Annual,BR0046,035,TX-C003-0000959,2026-11-12,ClientExtract,,32412.79,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-338100,Grace,Singh,Term Life,Active,2018-06-06,2026-11-30,318.28,INR,Annual,BR0063,030,TX-C003-0000960,2026-10-09,LegacyLife,,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-552327,Priya,Clark,Whole Life,Active,02/11/2025,2026-11-30,1627.96,INR,Quarterly,BR0100,001,TX-C003-0000961,2026-10-29,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-626282,Lucas,Khan,Credit Life,Active,2023-06-17,2026-11-30,8055.71,INR,Semi-Annual,BR0106,016,TX-C003-0000962,2026-11-27,ClientExtract,,143602.65,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-387316,Amara,Khan,Universal Life,Active,2021-07-09,2026-11-30,6270.98,INR,Semi-Annual,BR0027,043,TX-C003-0000963,2026-11-16,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-699986,Arjun,Smith,Group Life,Lapsed,2025-05-12,2026-11-30,6716.47,INR,Annual,BR0148,037,TX-C003-0000964,2026-10-08,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-173945,Oliver,Wilson,Universal Life,Active,2021-02-08,2026-11-30,7839.17,INR,Monthly,BR0086,016,TX-C003-0000965,2026-10-12,ClientExtract,,80552.94,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-479803,Amara,Patel,Endowment,Paid Up,2025-07-08,2026-11-30,6129.09,INR,Quarterly,BR0004,005,TX-C003-0000966,2026-11-30,PolicyAdmin,,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-553620,Mia,Brown,Credit Life,Active,2024-07-20,2026-11-30,2385.60,INR,Semi-Annual,BR0149,006,TX-C003-0000967,2026-11-26,LegacyLife,,154004.97,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-647732,Priya,Wilson,Credit Life,Active,2025-11-22,2026-11-30,6713.13,INR,Monthly,BR0034,032,TX-C003-0000968,2026-10-15,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-881398,Priya,Mokoena,Whole Life,In Force,2020-09-17,2026-11-30,3059.34,INR,Semi-Annual,BR0016,032,TX-C003-0000969,2026-10-24,PolicyAdmin,CLM-C003-000969,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-592156,Thandi,Wilson,Credit Life,Active,2015-04-14,2026-11-30,8437.90,INR,Semi-Annual,BR0122,020,TX-C003-0000970,2026-11-12,BrokerPortal,,148127.75,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-147401,Lucas,Adams,Term Life,Active,2021-06-20,2026-11-30,1791.43,INR,Annual,BR0114,016,TX-C003-0000971,2026-11-15,ClientExtract,,65785.90,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-860379,Arjun,Taylor,Term Life,Active,2020-11-23,2026-11-30,3672.78,INR,Monthly,BR0023,013,TX-C003-0000972,2026-11-14,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-647377,Daniel,Jones,Endowment,Active,2013-07-09,2026-11-30,5513.83,INR,Annual,BR0063,010,TX-C003-0000973,2026-10-01,LegacyLife,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-517635,Oliver,Brown,Universal Life,Pending,2016-06-03,2026-11-30,7512.93,INR,Semi-Annual,BR0147,043,TX-C003-0000974,2026-11-20,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-468071,Ethan,Taylor,Whole Life,Lapsed,2021-12-13,2026-11-30,1772.09,INR,Semi-Annual,BR0140,015,TX-C003-0000975,2026-11-12,LegacyLife,,101783.96,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-469508,Isla,Pillay,Whole Life,Active,2014-05-01,2026-11-30,8040.67,INR,Annual,BR0061,045,TX-C003-0000976,2026-10-21,BrokerPortal,CLM-C003-000976,77321.33,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-921040,Isla,Naidoo,Endowment,Active,2024-09-02,2026-11-30,6818.25,INR,Monthly,BR0076,035,TX-C003-0000977,2026-11-08,BrokerPortal,CLM-C003-000977,110484.75,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-644712,Aisha,Patel,Term Life,Paid Up,2018-05-25,2026-11-30,3990.82,INR,Annual,BR0133,043,TX-C003-0000978,2026-10-21,ClientExtract,CLM-C003-000978,,Under Review,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-189661,Liam,Naidoo,Credit Life,Active,2016-05-20,2026-11-30,3963.31,INR,Semi-Annual,BR0139,023,TX-C003-0000979,2026-11-10,BrokerPortal,,26528.89,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-674554,Aarav,Brown,Universal Life,Active,2022-01-18,2026-11-30,3633.53,INR,Monthly,BR0104,024,TX-C003-0000980,2026-11-05,ClientExtract,,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-960884,Mia,Clark,Term Life,Active,2015-03-30,2026-11-30,4089.07,INR,Annual,BR0069,013,TX-C003-0000981,2026-10-20,LegacyLife,CLM-C003-000981,190903.91,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-279575,Thandi,Wilson,Whole Life,Lapsed,2015-12-15,2026-11-30,5463.63,INR,Annual,BR0106,025,TX-C003-0000982,2026-11-04,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-195171,Noah,Martin,Endowment,In Force,2022-03-07,2026-11-30,3180.17,INR,Monthly,BR0048,026,TX-C003-0000983,2026-10-16,ClientExtract,CLM-C003-000983,,Paid,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-706032,Mia,Martin,Endowment,Paid Up,2020-12-06,2026-11-30,2796.39,INR,Annual,BR0089,024,TX-C003-0000984,2026-11-22,ClientExtract,CLM-C003-000984,,Declined,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-211277,Grace,Martin,Endowment,Active,2020-02-14,2026-11-30,4884.68,INR,Quarterly,BR0094,018,TX-C003-0000985,2026-10-02,LegacyLife,,188490.38,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-266185,Aisha,Clark,Whole Life,Active,2013-12-03,2026-11-30,5168.86,INR,Monthly,BR0139,044,TX-C003-0000986,2026-10-18,LegacyLife,CLM-C003-000986,66729.96,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-809585,Isla,Mokoena,Group Life,Active,2024-03-13,2026-11-30,8442.58,INR,Semi-Annual,BR0073,025,TX-C003-0000987,2026-11-21,BrokerPortal,CLM-C003-000987,216208.28,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-632746,Noah,Mokoena,Credit Life,In Force,2010-11-28,2026-11-30,7303.94,INR,Annual,BR0078, 014,TX-C003-0000988,2026-11-07,LegacyLife,CLM-C003-000988,,Registered,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-467351,Ethan,Jones,Term Life,Lapsed,2023-09-28,2026-11-30,2187.15,INR,Annual,BR0109,006,TX-C003-0000989,2026-10-14,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-898463,Lucas,Patel,Endowment,Active,2013-09-07,2026-11-30,2778.42,INR,Annual,BR0060,035,TX-C003-0000990,2026-11-03,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-251742,Priya,Pillay,Endowment,Paid Up,2022-08-09,2026-11-30,8013.27,INR,Annual,BR0027,018,TX-C003-0000991,2026-11-28,LegacyLife,CLM-C003-000991,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-501969,Oliver,Dlamini,Endowment,Lapsed,2019-09-19,2026-11-30,2653.54,INR,Monthly,BR0102,029,TX-C003-0000992,2026-11-29,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-587572,Thandi,Naidoo,Endowment,Active,2021-10-07,2026-11-30,5921.79,INR,Semi-Annual,BR0105,028,TX-C003-0000993,2026-10-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-994938,Noah,Taylor,Universal Life,Active,2010-01-04,2026-11-30,4683.35,INR,Monthly,BR0026,025,TX-C003-0000994,2026-10-27,PolicyAdmin,,111495.70,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-845582,Grace,Chen,Whole Life,Surrendered,2010-07-04,2026-11-30,4196.89,INR,Annual,BR0048,041,TX-C003-0000995,2026-11-02,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-447256,Noah,Naidoo,Whole Life,Active,15/05/2019,2026-11-30,,INR,Annual,BR0060,021,TX-C003-0000996,2026-11-01,PolicyAdmin,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-771331,Daniel,Chen,Universal Life,Lapsed,2020-06-20,2026-11-30,1588.46,INR,Annual,BR0123,044,TX-C003-0000997,2026-11-12,BrokerPortal,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-281081,Grace,Pillay,Term Life,Active,2024-12-23,2026-11-30,3893.01,INR,Semi-Annual,BR0127,021,TX-C003-0000998,2026-11-26,ClientExtract,,,,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-602743,Lucas,Jones,Term Life,Active,2025-01-01,2026-11-30,1232.61,INR,Semi-Annual,BR0011,038,TX-C003-0000999,2026-10-01,LegacyLife,,,Approved,C003_ClaimsRegister_2026-11
+C003,Cedar Mutual,C003-933020,Isla,Brown,Group Life,Surrendered,2022-12-21,2026-11-30,,INR,Quarterly,BR0144,004,TX-C003-0001000,2026-10-21,BrokerPortal,CLM-C003-001000,78460.42,Under Review,C003_ClaimsRegister_2026-11
